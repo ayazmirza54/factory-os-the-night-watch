@@ -183,7 +183,7 @@ def main():
     n = 0
     for cls in CLASSES:
         for k in range(5):
-            job = job_names[n % len(job_names)]
+            job = "CDR_DAILY_LOAD" if (cls, k) == ("DB_TIMEOUT", 0) else job_names[n % len(job_names)]  # demo opener
             j = JOBS[job]
             iid = f"INC-{n + 1:03d}"
             kind = hard.get((cls, k))

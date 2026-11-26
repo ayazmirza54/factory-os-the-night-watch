@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #0b0f14; --panel: #121821; --line: #1f2a37; --ink: #e6edf3; --mute: #8b98a5;
+  --red: #ef4444; --yellow: #eab308; --teal: #14b8a6; --green: #22c55e;
+}
+body { background: var(--bg); color: var(--ink); font-family: ui-sans-serif, system-ui, sans-serif; }
+.mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }

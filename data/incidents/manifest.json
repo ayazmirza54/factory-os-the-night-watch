@@ -73,7 +73,7 @@
     },
     {
       "incident_id": "INC-011",
-      "job": "KYC_REFRESH",
+      "job": "CDR_DAILY_LOAD",
       "class": "DB_TIMEOUT",
       "hard_case": null,
       "log_lines": 658

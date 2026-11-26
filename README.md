@@ -3,8 +3,8 @@
 Voice decision agent for overnight data-pipeline failure triage. Routine low-risk fixes flow through; anything uncertain
 stops at a human who approves by voice (Hindi, English or both). All data is **synthetic**.
 
-Status: milestones 1-2 (skeleton, verified docs, seed data, intake → collector → prefilter → triage → gate → executor → audit,
-eval harness, unit tests). Control Room UI, voice gate, briefing, metrics page and deploy steps come next.
+Status: milestones 1-3 (skeleton, verified docs, seed data, intake → collector → prefilter → triage → gate → executor → audit,
+eval harness, unit tests, Control Room UI). Voice gate, briefing, metrics page and deploy steps come next.
 
 ## Run
 
@@ -15,9 +15,11 @@ make test        # gate branches, evidence check, action map, confirm phrases, i
 make eval        # 30-incident eval -> data/eval_results.json
 make calibrate   # eval + fit isotonic map into config/calibration.json if ECE > 0.1
 make api         # FastAPI on :8000  (POST /demo/trigger/INC-011, /webhooks/job-failure, GET /incidents, /audit)
+cd frontend && npm install && cd ..
+make ui          # Control Room on :3000; proxies /api/* to FastAPI (NIGHTWATCH_API, default localhost:8000)
 ```
 
-Set `GEMINI_API_KEY` (see `.env.example`) to triage with Gemini. Without it, triage falls back to a **keyword baseline**
+Put `GEMINI_API_KEY` in `.env` (see `.env.example`; the Makefile loads it) to triage with Gemini. Without it, triage falls back to a **keyword baseline**
 that is labelled as such everywhere and writes `data/eval_results_baseline.json` instead.
 
 Model IDs come from env vars (`TRIAGE_MODEL`, `PREFILTER_MODEL`, `LIVE_MODEL`, `TRANSCRIBE_MODEL`); see `docs/VERIFIED.md`.

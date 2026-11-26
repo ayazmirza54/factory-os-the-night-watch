@@ -7,7 +7,7 @@ from . import config, intake
 from .collector import load_seed
 from .executor import NotReleased
 from .pipeline import NightWatch
-from .store import verify_chain
+from .store import MemoryStore, verify_chain
 
 app = FastAPI(title="Factory OS: Night Watch")
 nw = NightWatch()
@@ -35,6 +35,23 @@ def demo_trigger(seed_ref: str):
     except (ValueError, FileNotFoundError):
         raise HTTPException(404, seed_ref)
     return nw.handle_alert({"job": meta["job"], "step": meta["step"], "host": meta["host"], "failed_at": meta["failed_at"], "log_ref": seed_ref})
+
+
+@app.get("/seed")
+def seed_list():
+    """Seeded incidents for the demo picker. `label` is the seeded ground truth, shown only so the demo can pick a scenario."""
+    import json
+    m = json.loads((config.DATA / "incidents" / "manifest.json").read_text())["incidents"]
+    return [{"incident_id": x["incident_id"], "job": x["job"], "label": x["class"], "hard": bool(x["hard_case"])} for x in m]
+
+
+@app.post("/demo/reset")
+def demo_reset():
+    global nw
+    if not isinstance(nw.store, MemoryStore):
+        raise HTTPException(409, "reset only clears the in-memory store")
+    nw = NightWatch(store=MemoryStore())
+    return {"ok": True}
 
 
 @app.get("/incidents")

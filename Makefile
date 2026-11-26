@@ -1,5 +1,8 @@
-.PHONY: seed eval calibrate test api
+.PHONY: seed eval calibrate test api ui
 PY ?= python3
+# Load KEY=value lines from .env (GEMINI_API_KEY, model IDs) if the file exists
+-include .env
+export
 
 seed:
 	$(PY) scripts/seed.py
@@ -15,3 +18,6 @@ test:
 
 api:
 	cd backend && uvicorn nightwatch.main:app --reload --port 8000
+
+ui:
+	cd frontend && npm run dev

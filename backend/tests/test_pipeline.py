@@ -43,20 +43,20 @@ def test_late_file_auto_executes(nw):
 
 
 def test_gate_incident_waits_then_button_approve(nw):
-    inc = nw.handle_alert(alert("INC-011", "KYC_REFRESH"))  # DB_TIMEOUT
+    inc = nw.handle_alert(alert("INC-011", "CDR_DAILY_LOAD"))  # DB_TIMEOUT
     assert inc["state"] == "GATE" and inc["executed"] is None
     inc = nw.human_decision(inc["id"], "approve", action="RERUN_FROM_CHECKPOINT")
-    assert inc["state"] == "DONE" and nw.sim.jobs["KYC_REFRESH"]["status"] == "RUNNING"
+    assert inc["state"] == "DONE" and nw.sim.jobs["CDR_DAILY_LOAD"]["status"] == "RUNNING"
 
 
 def test_approve_wrong_action_refused(nw):
-    inc = nw.handle_alert(alert("INC-011", "KYC_REFRESH"))
+    inc = nw.handle_alert(alert("INC-011", "CDR_DAILY_LOAD"))
     with pytest.raises(executor.NotReleased):
         nw.human_decision(inc["id"], "approve", action="CLEAR_TEMP_SPACE")
 
 
 def test_voice_approve_needs_confirm_phrase(nw):
-    inc = nw.handle_alert(alert("INC-011", "KYC_REFRESH"))
+    inc = nw.handle_alert(alert("INC-011", "CDR_DAILY_LOAD"))
     with pytest.raises(executor.NotReleased):
         nw.human_decision(inc["id"], "approve", channel="voice", transcript="haan rerun kar do")
     assert nw.store.get("incidents", inc["id"])["executed"] is None
@@ -69,14 +69,14 @@ def test_cannot_approve_escalated_or_twice(nw):
     assert red["state"] == "HUMAN" and red["routed_to"].endswith("example.invalid")
     with pytest.raises(executor.NotReleased):
         nw.human_decision(red["id"], "approve")
-    inc = nw.handle_alert(alert("INC-011", "KYC_REFRESH"))
+    inc = nw.handle_alert(alert("INC-011", "CDR_DAILY_LOAD"))
     nw.human_decision(inc["id"], "approve")
     with pytest.raises(executor.NotReleased):
         nw.human_decision(inc["id"], "approve")
 
 
 def test_hold_then_approve(nw):
-    inc = nw.handle_alert(alert("INC-011", "KYC_REFRESH"))
+    inc = nw.handle_alert(alert("INC-011", "CDR_DAILY_LOAD"))
     assert nw.human_decision(inc["id"], "hold", until="09:00")["state"] == "HELD"
     assert nw.human_decision(inc["id"], "approve")["state"] == "DONE"
 
