@@ -13,9 +13,21 @@ class Simulator:
         self.db = {d: {"in_use": 40, "max": 200} for d in ("sim-db-01", "sim-db-02")}
         self.arrivals = {}
         self.runs = {k: [] for k in self.jobs}
-        self.logs = {}
 
-    def load_incident(self, meta, log_lines):
+    FIELDS = ("jobs", "disk", "db", "arrivals", "runs")
+
+    def to_state(self):
+        return {f: getattr(self, f) for f in self.FIELDS}
+
+    @classmethod
+    def from_state(cls, state):
+        sim = cls()
+        for f in cls.FIELDS:
+            if state and f in state:
+                getattr(sim, f).update(state[f])
+        return sim
+
+    def load_incident(self, meta):
         """Put the simulated world into the state the incident describes."""
         c = meta["context"]
         self.disk.update(c["disk_usage_pct"])
@@ -23,7 +35,6 @@ class Simulator:
         self.arrivals.update(c["upstream_arrivals"])
         self.runs[meta["job"]] = c["recent_runs"]
         self.jobs[meta["job"]]["status"] = "FAILED"
-        self.logs[meta["incident_id"]] = log_lines
 
     # --- the three allowlisted actions ---
     def rerun_from_checkpoint(self, job, checkpoint):

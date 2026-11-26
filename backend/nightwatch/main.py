@@ -1,15 +1,20 @@
+import csv
+import hmac
+import json
+import os
 import statistics
 
-from fastapi import FastAPI, HTTPException
+from fastapi import APIRouter, FastAPI, Header, HTTPException
 from pydantic import BaseModel
 
-from . import config, intake
+from . import config, intake, push, voice
 from .collector import load_seed
 from .executor import NotReleased
 from .pipeline import NightWatch
 from .store import MemoryStore, verify_chain
 
-app = FastAPI(title="Factory OS: Night Watch")
+app = FastAPI(title="Factory OS: Night Watch", docs_url="/api/docs", openapi_url="/api/openapi.json")
+api = APIRouter(prefix="/api")
 nw = NightWatch()
 
 
@@ -20,7 +25,41 @@ class HumanDecision(BaseModel):
     note: str | None = None
 
 
-@app.post("/webhooks/job-failure")
+class TokenReq(BaseModel):
+    mode: str = "gate"  # gate | briefing
+    incident_id: str | None = None
+
+
+class ToolReq(BaseModel):
+    session_id: str
+    name: str
+    args: dict = {}
+    transcript: str = ""  # engineer's latest utterance, as transcribed by the Live API
+
+
+class EndReq(BaseModel):
+    session_id: str
+    transcript: list[dict] = []
+    metrics: dict = {}
+
+
+def pct(xs, q):
+    xs = sorted(xs)
+    return xs[min(len(xs) - 1, int(round(q * (len(xs) - 1))))] if xs else None
+
+
+def p50_p95(xs):
+    return {"p50": pct(xs, 0.5), "p95": pct(xs, 0.95), "n": len(xs)}
+
+
+@api.get("/health")
+def health():
+    return {"ok": True, "store": type(nw.store).__name__, "gemini": bool(os.getenv("GEMINI_API_KEY") or os.getenv("GOOGLE_API_KEY")),
+            "push": bool(push.public_key()), "models": {"triage": config.TRIAGE_MODEL, "prefilter": config.PREFILTER_MODEL,
+                                                       "live": config.LIVE_MODEL}}
+
+
+@api.post("/webhooks/job-failure")
 def job_failure(payload: dict):
     try:
         return nw.handle_alert(payload)
@@ -28,7 +67,7 @@ def job_failure(payload: dict):
         raise HTTPException(422, str(e))
 
 
-@app.post("/demo/trigger/{seed_ref}")
+@api.post("/demo/trigger/{seed_ref}")
 def demo_trigger(seed_ref: str):
     try:
         meta, _ = load_seed(seed_ref)
@@ -37,29 +76,27 @@ def demo_trigger(seed_ref: str):
     return nw.handle_alert({"job": meta["job"], "step": meta["step"], "host": meta["host"], "failed_at": meta["failed_at"], "log_ref": seed_ref})
 
 
-@app.get("/seed")
+@api.post("/demo/reset")
+def demo_reset():
+    if not (isinstance(nw.store, MemoryStore) or os.getenv("DEMO_MODE") == "1"):
+        raise HTTPException(409, "reset is only allowed in demo mode")
+    nw.reset()
+    return {"ok": True}
+
+
+@api.get("/seed")
 def seed_list():
     """Seeded incidents for the demo picker. `label` is the seeded ground truth, shown only so the demo can pick a scenario."""
-    import json
     m = json.loads((config.DATA / "incidents" / "manifest.json").read_text())["incidents"]
     return [{"incident_id": x["incident_id"], "job": x["job"], "label": x["class"], "hard": bool(x["hard_case"])} for x in m]
 
 
-@app.post("/demo/reset")
-def demo_reset():
-    global nw
-    if not isinstance(nw.store, MemoryStore):
-        raise HTTPException(409, "reset only clears the in-memory store")
-    nw = NightWatch(store=MemoryStore())
-    return {"ok": True}
-
-
-@app.get("/incidents")
+@api.get("/incidents")
 def incidents():
     return sorted(nw.store.list("incidents"), key=lambda i: i["timeline"]["alert_received"], reverse=True)
 
 
-@app.get("/incidents/{incident_id}")
+@api.get("/incidents/{incident_id}")
 def incident(incident_id: str):
     inc = nw.store.get("incidents", incident_id)
     if not inc:
@@ -67,7 +104,7 @@ def incident(incident_id: str):
     return inc
 
 
-@app.post("/incidents/{incident_id}/decision")
+@api.post("/incidents/{incident_id}/decision")
 def decide(incident_id: str, body: HumanDecision):
     try:
         return nw.human_decision(incident_id, body.choice, "button", body.until, body.note, action=body.action)
@@ -77,13 +114,84 @@ def decide(incident_id: str, body: HumanDecision):
         raise HTTPException(409, str(e))
 
 
-@app.get("/audit")
+@api.get("/audit")
 def audit():
     entries = sorted(nw.store.list("audit"), key=lambda e: e["seq"])
     return {"chain_valid": verify_chain(entries), "entries": entries}
 
 
-@app.get("/metrics/live")
+@api.get("/simulator")
+def simulator():
+    s = nw.sim
+    return {"jobs": s.jobs, "disk_usage_pct": s.disk, "db_connections": s.db}
+
+
+# ---------- push ----------
+
+@api.get("/push/key")
+def push_key():
+    return {"public_key": push.public_key()}
+
+
+@api.post("/push/subscribe")
+def push_subscribe(sub: dict):
+    try:
+        push.subscribe(nw.store, sub)
+    except ValueError as e:
+        raise HTTPException(422, str(e))
+    return {"ok": True}
+
+
+# ---------- voice ----------
+
+@api.post("/voice/token")
+def voice_token(req: TokenReq):
+    if req.mode not in voice.SESSION_CAP_S:
+        raise HTTPException(422, "mode must be gate or briefing")
+    try:
+        return voice.mint_token(nw, req.mode, req.incident_id)
+    except KeyError:
+        raise HTTPException(404, "no such incident")
+    except ValueError as e:
+        raise HTTPException(409, str(e))
+    except RuntimeError as e:
+        raise HTTPException(503, str(e))
+
+
+@api.post("/voice/tool")
+def voice_tool(req: ToolReq):
+    return voice.run_tool(nw, req.session_id, req.name, req.args, req.transcript)
+
+
+@api.post("/voice/end")
+def voice_end(req: EndReq):
+    try:
+        return voice.end_session(nw, req.session_id, req.transcript, req.metrics)
+    except KeyError:
+        raise HTTPException(404)
+
+
+# ---------- briefing ----------
+
+@api.get("/briefing")
+def briefing():
+    return voice.briefing_pack(nw)
+
+
+@api.get("/cron/briefing")
+def cron_briefing(authorization: str | None = Header(None)):
+    """Shift-start trigger (Vercel Cron here; Cloud Scheduler on GCP). Builds and audits the briefing pack."""
+    secret = os.getenv("CRON_SECRET")
+    if not secret or not hmac.compare_digest(authorization or "", f"Bearer {secret}"):
+        raise HTTPException(401)
+    pack = voice.briefing_pack(nw)
+    nw.audit.append("briefing_built", None, {"totals": pack["totals"], "sla": pack["sla"]}, actor="scheduler")
+    return pack
+
+
+# ---------- metrics ----------
+
+@api.get("/metrics/live")
 def live_metrics():
     tri = [i["stations"]["triage"] for i in nw.store.list("incidents") if "triage" in i.get("stations", {})]
     lat = [t["latency_ms"] for t in tri]
@@ -91,7 +199,52 @@ def live_metrics():
             "triage_model": tri[-1]["model"] if tri else config.TRIAGE_MODEL}
 
 
-@app.get("/simulator")
-def simulator():
-    s = nw.sim
-    return {"jobs": s.jobs, "disk_usage_pct": s.disk, "db_connections": s.db}
+def _eval_results():
+    for name in ("eval_results.json", "eval_results_baseline.json"):
+        p = config.DATA / name
+        if p.exists():
+            return json.loads(p.read_text())
+    return None
+
+
+def _manual_baseline():
+    rows = list(csv.DictReader((config.DATA / "baseline.csv").open()))
+    timed = [r for r in rows if (r.get("seconds_to_diagnose") or "").strip()]
+    secs = [float(r["seconds_to_diagnose"]) for r in timed]
+    graded = [r for r in timed if (r.get("correct_yes_no") or "").strip().lower() in ("yes", "no")]
+    return {"filled": len(timed), "total": len(rows),
+            "minutes_per_incident_mean": statistics.mean(secs) / 60 if secs else None,
+            "minutes_per_incident_p50": statistics.median(secs) / 60 if secs else None,
+            "accuracy": sum(r["correct_yes_no"].strip().lower() == "yes" for r in graded) / len(graded) if graded else None}
+
+
+@api.get("/metrics")
+def metrics():
+    incs = nw.store.list("incidents")
+    tl = [i["timeline"] for i in incs]
+    gated_done = [i["timeline"] for i in incs if i.get("executed") and str(i["executed"]["by"]).startswith("human")]
+    sessions = [s for s in nw.store.list("voice") if s.get("metrics")]
+    vm = lambda k: [x for s in sessions for x in s["metrics"].get(k, [])]
+    tri = [i["stations"]["triage"] for i in incs if "triage" in i.get("stations", {})]
+    return {
+        "eval": _eval_results(),
+        "manual_baseline": _manual_baseline(),
+        "live": {
+            "incidents": len(incs),
+            "triage_ms": p50_p95([t["latency_ms"] for t in tri]),
+            "alert_to_push_ms": p50_p95([(t["push_sent"] - t["alert_received"]) * 1000 for t in tl if "push_sent" in t]),
+            "alert_to_gated_action_s": p50_p95([t["action_executed"] - t["alert_received"] for t in gated_done]),
+            "eos_to_first_audio_ms": p50_p95(vm("eos_to_first_audio_ms")),
+            "interrupt_to_stop_ms": p50_p95(vm("interrupt_to_stop_ms")),
+            "onset_to_stop_ms": p50_p95(vm("onset_to_stop_ms")),
+            "voice_sessions": len(sessions),
+            "triage_cost_usd_mean": statistics.mean([t.get("cost_usd") or 0 for t in tri]) if tri else None,
+            "triage_model": tri[-1]["model"] if tri else config.TRIAGE_MODEL,
+        },
+        "targets": {"triage_p95_ms": 10000, "alert_to_push_ms": 15000, "eos_to_first_audio_ms": 800,
+                    "interrupt_to_stop_ms": 300, "alert_to_gated_action_s": 180},
+        "prices": config.PRICES,
+    }
+
+
+app.include_router(api)

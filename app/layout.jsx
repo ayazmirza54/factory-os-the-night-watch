@@ -3,6 +3,7 @@ import { GeistSans } from "geist/font/sans";
 import { GeistMono } from "geist/font/mono";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { Toaster } from "@/components/ui/sonner";
+import { DotPattern } from "@/components/ui/dot-pattern";
 import { cn } from "@/lib/utils";
 
 export const metadata = {
@@ -16,6 +17,7 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en" className={cn("dark", GeistSans.variable, GeistMono.variable)}>
       <body className="min-h-screen bg-background font-sans text-foreground antialiased">
+        <DotPattern className="fixed inset-0 -z-10 text-foreground/10 [mask-image:radial-gradient(700px_circle_at_top,white,transparent)]" />
         <TooltipProvider delayDuration={150}>{children}</TooltipProvider>
         <Toaster theme="dark" position="bottom-right" />
       </body>

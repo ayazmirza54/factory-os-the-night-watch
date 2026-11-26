@@ -86,6 +86,7 @@ def test_audit_chain_detects_tampering(nw):
     nw.handle_alert(alert("INC-021", "USAGE_ROLLUP"))
     entries = nw.store.list("audit")
     assert len(entries) >= 4 and verify_chain(entries)
+    entries = [dict(e) for e in entries]
     entries[1]["payload"] = {"tampered": True}
     assert not verify_chain(entries)
 

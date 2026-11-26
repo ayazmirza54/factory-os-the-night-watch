@@ -1,8 +1,6 @@
+# Runtime (Vercel function + Cloud Run). Dev/test extras: requirements-dev.txt
 google-genai>=3.6
 fastapi>=0.115
-uvicorn>=0.30
 pydantic>=2.8
-google-cloud-firestore>=2.19
-numpy>=1.26
-pytest>=8
-httpx>=0.27
+psycopg[binary]>=3.2
+pywebpush>=2.0

@@ -1,0 +1,208 @@
+"""Voice gate + shift briefing over the Gemini Live API.
+
+The browser connects to Live directly with a single-use EPHEMERAL token minted here. The token locks the model,
+system instruction, tools and VAD settings, so the browser can't change them, and the real API key never
+leaves the server. (A WebSocket proxy isn't possible on Vercel functions; on Cloud Run it would also work.)
+
+Every tool the model calls comes back to the server through /api/voice/tool. approve_action only executes when
+the deterministic gate agrees: pending action matches AND the engineer's latest transcript has a confirm phrase.
+"""
+import datetime as dt
+import json
+import time
+
+from . import config, llm
+from .executor import NotReleased
+
+SYSTEM = (
+    "You are Night Watch, an on-call assistant for data pipeline failures. Reply in the same mix of Hindi and English "
+    "the engineer uses. Keep job names, table names and numbers in English. Use short sentences. Never state a number "
+    "you did not get from a tool. To approve an action, read it back and ask for the exact confirm phrase. If you are "
+    "unsure what the engineer wants, ask one short question."
+)
+GATE_TASK = (
+    "\n\nStart by speaking a summary of 20 seconds or less: job, what failed, the evidence, the proposed action and "
+    "confidence. Then ask what to do. The engineer can interrupt at any time; stop and answer. "
+    "Confirm phrases: 'confirm rerun' (rerun), 'confirm wait' (extend file wait), 'confirm clear' (clear temp space), "
+    "or 'haan confirm' / 'confirm kar do' for any action. Only call approve_action right after the engineer says one. "
+    "If approve_action is refused, read the action back again and ask for the confirm phrase. "
+    "After a decision (approved, held or escalated), say one short closing line."
+)
+BRIEFING_TASK = (
+    "\n\nThis is the 09:00 shift briefing. Speak a summary of 2 minutes or less from the briefing pack: what failed "
+    "overnight, what was fixed automatically, what humans decided, what is still open, and SLA status. Then take "
+    "follow-up questions (for example 'Teal wala kya hua?' means the HELD incidents). Use tools for any detail not in "
+    "the pack. You cannot approve actions in the briefing."
+)
+
+TOOLS_READ = [
+    {"name": "get_incident_details", "description": "Diagnosis, evidence, gate decision and state for one incident.",
+     "parameters": {"type": "OBJECT", "properties": {"incident_id": {"type": "STRING"}}, "required": ["incident_id"]}},
+    {"name": "get_disk_usage", "description": "Current disk usage percent for a host (e.g. sim-etl-01).",
+     "parameters": {"type": "OBJECT", "properties": {"host": {"type": "STRING"}}, "required": ["host"]}},
+    {"name": "get_recent_runs", "description": "Last 7 runs of a job.",
+     "parameters": {"type": "OBJECT", "properties": {"job": {"type": "STRING"}}, "required": ["job"]}},
+    {"name": "get_db_connections", "description": "Connections in use / max for a database host (e.g. sim-db-02).",
+     "parameters": {"type": "OBJECT", "properties": {"host": {"type": "STRING"}}, "required": ["host"]}},
+]
+TOOLS_DECIDE = [
+    {"name": "approve_action", "description": "Execute the pending action. Only after the engineer said the confirm phrase.",
+     "parameters": {"type": "OBJECT", "properties": {"incident_id": {"type": "STRING"}, "action": {"type": "STRING",
+                    "enum": ["RERUN_FROM_CHECKPOINT", "EXTEND_FILE_WAIT", "CLEAR_TEMP_SPACE"]}},
+                    "required": ["incident_id", "action"]}},
+    {"name": "hold_incident", "description": "Hold the incident until a time (e.g. '09:00').",
+     "parameters": {"type": "OBJECT", "properties": {"incident_id": {"type": "STRING"}, "until": {"type": "STRING"}},
+                    "required": ["incident_id", "until"]}},
+    {"name": "escalate_incident", "description": "Escalate to the job owner with a short note.",
+     "parameters": {"type": "OBJECT", "properties": {"incident_id": {"type": "STRING"}, "note": {"type": "STRING"}},
+                    "required": ["incident_id", "note"]}},
+]
+DECIDING = {"approve_action", "hold_incident", "escalate_incident"}
+
+SESSION_CAP_S = {"gate": 180, "briefing": 360}
+
+
+def incident_view(inc):
+    """What the model may see about an incident: no raw logs, only the validated decision."""
+    d = inc.get("decision") or {}
+    return {
+        "incident_id": inc["id"], "job": inc["job"], "host": inc.get("host"), "state": inc["state"],
+        "failure_class": d.get("failure_class"), "confidence": round(inc["gate"]["confidence"], 2),
+        "gate_tier": inc["gate"]["tier"], "gate_reasons": inc["gate"]["reasons"],
+        "proposed_action": d.get("proposed_action"), "action_params": d.get("action_params"), "risk": d.get("risk"),
+        "evidence": d.get("evidence", [])[:3], "summary_en": d.get("summary_en"), "summary_hi": d.get("summary_hi"),
+        "executed": inc.get("executed"), "held_until": inc.get("held_until"), "routed_to": inc.get("routed_to"),
+    }
+
+
+def briefing_pack(nw):
+    incidents = sorted(nw.store.list("incidents"), key=lambda i: i["timeline"]["alert_received"])
+    rows = [incident_view(i) for i in incidents if i.get("gate")]
+    open_ = [r for r in rows if r["state"] in ("GATE", "HELD", "HUMAN")]
+    by_state = {}
+    for r in rows:
+        by_state[r["state"]] = by_state.get(r["state"], 0) + 1
+    breached = [r["job"] for r in open_ if r["state"] == "HUMAN"]
+    return {
+        "window": "since 18:00 yesterday",
+        "generated_at": dt.datetime.now(dt.timezone.utc).isoformat(),
+        "totals": {"incidents": len(rows), **by_state},
+        "incidents": rows,
+        "still_open": [r["incident_id"] for r in open_],
+        # shortcut: SLA = every failed job recovered by 06:00; synthetic clock, so open escalations count as breached
+        "sla": {"due": "06:00", "status": "MET" if not open_ else "AT_RISK" if not breached else "BREACHED",
+                "breached_jobs": breached, "at_risk_jobs": [r["job"] for r in open_ if r["state"] != "HUMAN"]},
+    }
+
+
+def live_config(mode, context):
+    from google.genai import types
+    task = GATE_TASK if mode == "gate" else BRIEFING_TASK
+    tools = TOOLS_READ + (TOOLS_DECIDE if mode == "gate" else [])
+    return types.LiveConnectConfig(
+        response_modalities=["AUDIO"],
+        system_instruction=SYSTEM + task + "\n\nContext (JSON):\n" + json.dumps(context, default=str),
+        tools=[types.Tool(function_declarations=tools)],
+        input_audio_transcription=types.AudioTranscriptionConfig(),
+        output_audio_transcription=types.AudioTranscriptionConfig(),
+        realtime_input_config=types.RealtimeInputConfig(
+            automatic_activity_detection=types.AutomaticActivityDetection(
+                disabled=False,
+                start_of_speech_sensitivity=types.StartSensitivity.START_SENSITIVITY_HIGH,  # fast barge-in
+                end_of_speech_sensitivity=types.EndSensitivity.END_SENSITIVITY_LOW,  # "haan..." pauses don't end the turn
+                prefix_padding_ms=20,
+                silence_duration_ms=800,
+            )),
+    )
+
+
+def mint_token(nw, mode, incident_id=None):
+    """Single-use ephemeral token with the whole Live config locked in."""
+    if not llm.available():
+        raise RuntimeError("GEMINI_API_KEY is not set on the server")
+    if mode == "gate":
+        inc = nw.store.get("incidents", incident_id or "")
+        if not inc:
+            raise KeyError(incident_id)
+        if inc["state"] not in ("GATE", "HELD"):
+            raise ValueError(f"incident is {inc['state']}, not waiting at the gate")
+        context = {"incident": incident_view(inc)}
+    else:
+        context = {"briefing_pack": briefing_pack(nw)}
+    from google import genai
+    client = genai.Client(http_options={"api_version": "v1alpha"})
+    now = dt.datetime.now(dt.timezone.utc)
+    token = client.auth_tokens.create(config={
+        "uses": 1,
+        "expire_time": now + dt.timedelta(seconds=SESSION_CAP_S[mode] + 60),
+        "new_session_expire_time": now + dt.timedelta(minutes=1),
+        "live_connect_constraints": {"model": config.LIVE_MODEL, "config": live_config(mode, context)},
+        "http_options": {"api_version": "v1alpha"},
+    })
+    session_id = f"VS-{int(time.time() * 1000)}"
+    nw.store.set("voice", session_id, {"id": session_id, "mode": mode, "incident_id": incident_id, "started": time.time(),
+                                       "status": "open"})
+    if mode == "gate":
+        _stamp(nw, incident_id, "voice_session_start")
+    return {"token": token.name, "model": config.LIVE_MODEL, "session_id": session_id, "cap_s": SESSION_CAP_S[mode]}
+
+
+def _stamp(nw, incident_id, key):
+    with nw.store.locked():
+        inc = nw.store.get("incidents", incident_id)
+        if inc and key not in inc["timeline"]:
+            inc["timeline"][key] = time.time()
+            nw.save(inc)
+
+
+def run_tool(nw, session_id, name, args, transcript):
+    """Execute one model tool call server-side. Returns the JSON the model gets back."""
+    sess = nw.store.get("voice", session_id)
+    if not sess or sess["status"] != "open":
+        return {"error": "voice session is not open"}
+    if name in DECIDING and sess["mode"] != "gate":
+        return {"error": "decisions are not allowed in the briefing"}
+    sim = nw.sim
+    try:
+        if name == "get_incident_details":
+            inc = nw.store.get("incidents", args.get("incident_id", ""))
+            return incident_view(inc) if inc else {"error": "no such incident"}
+        if name == "get_disk_usage":
+            h = args.get("host", "")
+            return {"host": h, "disk_used_pct": sim.disk[h]} if h in sim.disk else {"error": f"unknown host; known: {sorted(sim.disk)}"}
+        if name == "get_db_connections":
+            h = args.get("host", "")
+            return {"host": h, **sim.db[h]} if h in sim.db else {"error": f"unknown db host; known: {sorted(sim.db)}"}
+        if name == "get_recent_runs":
+            j = args.get("job", "")
+            return {"job": j, "runs": sim.runs[j]} if j in sim.runs else {"error": f"unknown job; known: {sorted(sim.runs)}"}
+        # decisions: only for the incident this session was opened for
+        if args.get("incident_id") != sess["incident_id"]:
+            return {"error": f"this session can only decide {sess['incident_id']}"}
+        if name == "approve_action":
+            inc = nw.human_decision(sess["incident_id"], "approve", channel="voice", transcript=transcript, action=args.get("action"))
+            return {"ok": True, "executed": inc["executed"]}
+        if name == "hold_incident":
+            nw.human_decision(sess["incident_id"], "hold", channel="voice", until=args.get("until"), transcript=transcript)
+            return {"ok": True, "state": "HELD", "until": args.get("until")}
+        if name == "escalate_incident":
+            inc = nw.human_decision(sess["incident_id"], "escalate", channel="voice", note=args.get("note"), transcript=transcript)
+            return {"ok": True, "routed_to": inc["routed_to"]}
+    except NotReleased as e:
+        return {"ok": False, "refused": str(e), "hint": "read the action back and ask for the exact confirm phrase"}
+    return {"error": f"unknown tool {name}"}
+
+
+def end_session(nw, session_id, transcript, metrics):
+    """Close the session and audit the full transcript plus measured voice latencies."""
+    sess = nw.store.get("voice", session_id)
+    if not sess:
+        raise KeyError(session_id)
+    clean = {k: [float(x) for x in v][:200] for k, v in (metrics or {}).items()
+             if k in ("eos_to_first_audio_ms", "interrupt_to_stop_ms", "onset_to_stop_ms") and isinstance(v, list)}
+    sess.update(status="closed", ended=time.time(), metrics=clean, turns=len(transcript or []))
+    nw.store.set("voice", session_id, sess)
+    nw.audit.append("voice_session", sess.get("incident_id"), {"session_id": session_id, "mode": sess["mode"],
+                                                              "transcript": (transcript or [])[:200], "metrics": clean},
+                    actor="human:voice")
+    return sess

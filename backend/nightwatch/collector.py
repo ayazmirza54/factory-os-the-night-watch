@@ -17,7 +17,7 @@ def build(alert: dict, sim) -> dict:
     meta, log = load_seed(alert["log_ref"])
     if meta["job"] != alert["job"]:
         raise ValueError(f"log_ref {alert['log_ref']} belongs to {meta['job']}, not {alert['job']}")
-    sim.load_incident(meta, log)
+    sim.load_incident(meta)
     job = sim.jobs[alert["job"]]
     tail_start = max(0, len(log) - TAIL)
     return {

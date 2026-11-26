@@ -1,36 +1,21 @@
 "use client";
 import { useCallback, useEffect, useState } from "react";
 import { toast } from "sonner";
-import {
-  ArrowUpRight, Check, CheckCircle2, CircleDot, Clock, Database, FileClock, Gauge, Hand, MoonStar, Pause,
-  Play, RotateCcw, ShieldAlert, ShieldCheck, Siren, Bug, Zap,
-} from "lucide-react";
+import { CheckCircle2, Clock, Database, FileClock, Gauge, Hand, MoonStar, Pause, Play, RotateCcw, ShieldAlert, ShieldCheck, Siren, Bug, Zap } from "lucide-react";
 
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
-import { Progress } from "@/components/ui/progress";
 import { ScrollArea } from "@/components/ui/scroll-area";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Separator } from "@/components/ui/separator";
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
-import { BorderBeam } from "@/components/ui/border-beam";
 import { NumberTicker } from "@/components/ui/number-ticker";
-import { DotPattern } from "@/components/ui/dot-pattern";
-import { AnimatedShinyText } from "@/components/ui/animated-shiny-text";
-import SpotlightCard from "@/components/SpotlightCard";
+import { IncidentCard, TIER, tierOf, clock } from "@/components/incident-card";
+import { SiteHeader } from "@/components/site-header";
 import { cn } from "@/lib/utils";
 
 const POLL_MS = 1500;
-
-// Gate tier -> colour name and Tailwind token. HELD overrides the tier to teal.
-const TIER = {
-  ESCALATE: { name: "RED", label: "Needs owner", text: "text-tier-red", bg: "bg-tier-red", bar: "[&>[data-slot=progress-indicator]]:bg-tier-red", hex: "#f05252" },
-  GATE: { name: "YELLOW", label: "Awaiting approval", text: "text-tier-yellow", bg: "bg-tier-yellow", bar: "[&>[data-slot=progress-indicator]]:bg-tier-yellow", hex: "#f5c542" },
-  HELD: { name: "TEAL", label: "Held", text: "text-tier-teal", bg: "bg-tier-teal", bar: "[&>[data-slot=progress-indicator]]:bg-tier-teal", hex: "#2dd4bf" },
-  AUTO: { name: "GREEN", label: "Auto-resolved", text: "text-tier-green", bg: "bg-tier-green", bar: "[&>[data-slot=progress-indicator]]:bg-tier-green", hex: "#34d399" },
-};
-const STATE = { AUTO: "AUTO", GATE: "GATE", HELD: "HELD", HUMAN: "HUMAN", DONE: "DONE" };
 
 const SCENARIOS = [
   { ref: "INC-011", title: "DB timeout", sub: "CDR_DAILY_LOAD · 03:07", icon: Database },
@@ -42,78 +27,6 @@ async function api(path, opts) {
   const r = await fetch(`/api${path}`, { cache: "no-store", ...opts });
   if (!r.ok) throw new Error((await r.json().catch(() => ({}))).detail || r.statusText);
   return r.json();
-}
-
-const tierOf = (inc) => (inc.state === "HELD" ? "HELD" : inc.gate?.tier || "ESCALATE");
-const clock = (t) => new Date(t * 1000).toLocaleTimeString([], { hour: "2-digit", minute: "2-digit", second: "2-digit" });
-
-function describeResult(action, r) {
-  if (!r) return "";
-  if (action === "RERUN_FROM_CHECKPOINT") return `Rerun from checkpoint ${r.from_checkpoint} · ${r.status}`;
-  if (action === "EXTEND_FILE_WAIT") return `File wait extended to +${r.file_wait_extra_min} min · ${r.status}`;
-  if (action === "CLEAR_TEMP_SPACE") return `${r.host} /tmp ${r.disk_pct_before}% → ${r.disk_pct_after}%`;
-  return JSON.stringify(r);
-}
-
-/* ---------- header ---------- */
-
-function LiveBadge({ live }) {
-  const p50 = live?.triage_p50_ms;
-  const baseline = live?.triage_model?.includes("baseline");
-  return (
-    <Tooltip>
-      <TooltipTrigger asChild>
-        <div className="flex h-8 items-center gap-2 rounded-full border bg-card/60 px-3 text-xs">
-          <span className="relative flex size-2">
-            <span className="absolute inline-flex size-full animate-ping rounded-full bg-tier-green opacity-60" />
-            <span className="relative inline-flex size-2 rounded-full bg-tier-green" />
-          </span>
-          <AnimatedShinyText className="mx-0 text-xs font-medium">Live</AnimatedShinyText>
-          <Separator orientation="vertical" className="h-3" />
-          <span className="whitespace-nowrap text-muted-foreground"><span className="hidden sm:inline">triage </span>p50</span>
-          <span className="whitespace-nowrap font-mono tabular-nums">
-            {p50 == null ? "—" : p50 >= 1000
-              ? <><NumberTicker value={p50 / 1000} decimalPlaces={1} className="text-foreground" /> s</>
-              : <><NumberTicker value={Math.round(p50)} className="text-foreground" /> ms</>}
-          </span>
-          {baseline && <Badge variant="outline" className="h-5 px-1.5 text-[10px] text-tier-yellow">baseline</Badge>}
-        </div>
-      </TooltipTrigger>
-      <TooltipContent className="font-mono text-xs">
-        {live?.triage_model ?? "…"} · measured over {live?.n ?? 0} incidents
-      </TooltipContent>
-    </Tooltip>
-  );
-}
-
-function Header({ live, onReset, busy }) {
-  return (
-    <header className="sticky top-0 z-40 border-b bg-background/70 backdrop-blur-xl">
-      <div className="mx-auto flex h-14 max-w-7xl items-center gap-3 px-4">
-        <div className="flex items-center gap-2">
-          <div className="grid size-7 place-items-center rounded-md bg-foreground text-background">
-            <MoonStar className="size-4" />
-          </div>
-          <span className="whitespace-nowrap text-sm font-semibold tracking-tight">Night Watch</span>
-        </div>
-        <span className="hidden text-muted-foreground/50 md:inline">/</span>
-        <span className="hidden truncate font-mono md:inline text-xs uppercase tracking-[0.2em] text-muted-foreground">
-          The Office Line · 09:00
-        </span>
-        <div className="ml-auto flex items-center gap-2">
-          <LiveBadge live={live} />
-          <Tooltip>
-            <TooltipTrigger asChild>
-              <Button variant="ghost" size="icon-sm" onClick={onReset} disabled={busy} aria-label="Reset demo">
-                <RotateCcw />
-              </Button>
-            </TooltipTrigger>
-            <TooltipContent>Reset demo</TooltipContent>
-          </Tooltip>
-        </div>
-      </div>
-    </header>
-  );
 }
 
 /* ---------- stats ---------- */
@@ -190,103 +103,6 @@ function Simulate({ seed, onTrigger, busy }) {
   );
 }
 
-/* ---------- incident card ---------- */
-
-function IncidentCard({ inc, onDecide, busy }) {
-  const tierKey = tierOf(inc);
-  const t = TIER[tierKey];
-  const d = inc.decision;
-  const tri = inc.stations?.triage;
-  const waiting = inc.state === "GATE" || inc.state === "HELD";
-  const conf = inc.gate.confidence;
-
-  return (
-    <SpotlightCard theme="dark" spotlightColor={t.hex} intensity={0.08} borderGlow={0.35}
-      className="rounded-xl border p-0 [box-shadow:none]">
-      {inc.state === "GATE" && <BorderBeam size={90} duration={7} colorFrom={t.hex} colorTo="#ffffff" />}
-      <div className="p-5">
-        <div className="flex items-center justify-between gap-3">
-          <div className="flex items-center gap-2">
-            <span className={cn("size-2 rounded-full", t.bg)} />
-            <span className={cn("font-mono text-[11px] font-medium tracking-widest", t.text)}>{t.name}</span>
-            <Badge variant="outline" className="h-5 font-mono text-[10px]">{STATE[inc.state] ?? inc.state}</Badge>
-          </div>
-          <span className="font-mono text-[11px] text-muted-foreground">{inc.id} · {clock(inc.timeline.alert_received)}</span>
-        </div>
-
-        <h3 className="mt-3 font-mono text-lg font-medium tracking-tight">{inc.job}</h3>
-        <div className="mt-2 flex flex-wrap items-center gap-1.5">
-          <Badge variant="secondary" className="font-mono text-[11px]">{d?.failure_class ?? "TRIAGE INVALID"}</Badge>
-          {d && d.proposed_action !== "NONE" && (
-            <Badge variant="outline" className="font-mono text-[11px] text-muted-foreground">
-              <ArrowUpRight className="size-3" /> {d.proposed_action}
-            </Badge>
-          )}
-          {d?.risk && <Badge variant="outline" className="font-mono text-[11px] text-muted-foreground">risk {d.risk}</Badge>}
-        </div>
-
-        <div className="mt-4 flex items-center gap-3">
-          <Progress value={conf * 100}
-            className={cn("h-1 flex-1", t.bar)} />
-          <span className="font-mono text-xs tabular-nums">P={conf.toFixed(2)}</span>
-        </div>
-
-        {d && (
-          <div className="mt-4 space-y-1">
-            <p className="text-sm leading-relaxed">{d.summary_en}</p>
-            <p className="text-sm leading-relaxed text-muted-foreground" lang="hi">{d.summary_hi}</p>
-          </div>
-        )}
-
-        <ul className="mt-3 space-y-1">
-          {inc.gate.reasons.map((r) => (
-            <li key={r} className="flex items-start gap-2 text-xs text-muted-foreground">
-              <CircleDot className="mt-0.5 size-3 shrink-0" /> {r}
-            </li>
-          ))}
-        </ul>
-
-        {inc.executed && (
-          <div className="mt-4 flex items-center gap-2 rounded-lg border border-tier-green/20 bg-tier-green/5 px-3 py-2 text-xs">
-            <CheckCircle2 className="size-4 shrink-0 text-tier-green" />
-            <span className="font-mono">{describeResult(d?.proposed_action, inc.executed.result)}</span>
-            <span className="ml-auto shrink-0 text-muted-foreground">by {inc.executed.by}</span>
-          </div>
-        )}
-        {inc.routed_to && (
-          <div className="mt-4 flex items-center gap-2 rounded-lg border border-tier-red/20 bg-tier-red/5 px-3 py-2 text-xs">
-            <ShieldAlert className="size-4 shrink-0 text-tier-red" />
-            <span>Escalated with diagnosis pack to</span>
-            <span className="truncate font-mono">{inc.routed_to}</span>
-          </div>
-        )}
-      </div>
-
-      <div className="flex flex-wrap items-center gap-2 border-t px-5 py-3">
-        <span className="flex items-center gap-1.5 font-mono text-[11px] text-muted-foreground">
-          <Gauge className="size-3" /> {tri ? `${tri.latency_ms.toFixed(0)} ms` : "—"} · {tri?.model}
-        </span>
-        {waiting && (
-          <div className="ml-auto flex gap-1.5">
-            <Button size="sm" disabled={busy} onClick={() => onDecide(inc.id, { choice: "approve", action: d.proposed_action })}>
-              <Check /> Approve
-            </Button>
-            {inc.state !== "HELD" && (
-              <Button size="sm" variant="outline" disabled={busy} onClick={() => onDecide(inc.id, { choice: "hold", until: "09:00" })}>
-                <Pause /> Hold
-              </Button>
-            )}
-            <Button size="sm" variant="destructive" disabled={busy}
-              onClick={() => onDecide(inc.id, { choice: "escalate", note: "escalated from Control Room" })}>
-              <Siren /> Escalate
-            </Button>
-          </div>
-        )}
-      </div>
-    </SpotlightCard>
-  );
-}
-
 /* ---------- audit ---------- */
 
 const KIND = {
@@ -349,15 +165,14 @@ function AuditLog({ audit }) {
 export default function ControlRoom() {
   const [incidents, setIncidents] = useState([]);
   const [audit, setAudit] = useState(null);
-  const [live, setLive] = useState(null);
   const [seed, setSeed] = useState([]);
   const [busy, setBusy] = useState(false);
   const [offline, setOffline] = useState(false);
 
   const refresh = useCallback(async () => {
     try {
-      const [i, a, l] = await Promise.all([api("/incidents"), api("/audit"), api("/metrics/live")]);
-      setIncidents(i); setAudit(a); setLive(l); setOffline(false);
+      const [i, a] = await Promise.all([api("/incidents"), api("/audit")]);
+      setIncidents(i); setAudit(a); setOffline(false);
     } catch {
       setOffline(true);
     }
@@ -396,8 +211,16 @@ export default function ControlRoom() {
 
   return (
     <div className="relative isolate min-h-screen">
-      <DotPattern className="fixed inset-0 -z-10 text-foreground/10 [mask-image:radial-gradient(700px_circle_at_top,white,transparent)]" />
-      <Header live={live} onReset={reset} busy={busy} />
+      <SiteHeader>
+        <Tooltip>
+          <TooltipTrigger asChild>
+            <Button variant="ghost" size="icon-sm" onClick={reset} disabled={busy} aria-label="Reset demo">
+              <RotateCcw />
+            </Button>
+          </TooltipTrigger>
+          <TooltipContent>Reset demo</TooltipContent>
+        </Tooltip>
+      </SiteHeader>
 
       <main className="mx-auto max-w-7xl space-y-6 px-4 py-8">
         <div className="flex flex-wrap items-end justify-between gap-3">

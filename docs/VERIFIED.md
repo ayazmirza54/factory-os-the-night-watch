@@ -79,3 +79,16 @@ realtime_input_config = types.RealtimeInputConfig(
 - **Collector vs prefilter:** the collector keeps "last 200 lines", so the prefilter would never trigger on 200 lines alone.
   We prefilter the **full** log when it is over 200 lines. The context pack holds the last 200 lines plus the prefiltered
   lines, each with its original line number. Without this, a root cause near the top of a long log is lost.
+
+## Added during the build
+
+- **Ephemeral tokens (Live API, `v1alpha`)**: `client.auth_tokens.create(config={uses, expire_time, new_session_expire_time,
+  live_connect_constraints: {model, config}})`. Checked against the installed SDK (`types.CreateAuthTokenConfig`,
+  `types.LiveConnectConstraints`). The browser connects with `new GoogleGenAI({apiKey: token.name, httpOptions:{apiVersion:"v1alpha"}})`.
+  This replaces the planned FastAPI WebSocket proxy on Vercel, where functions can't hold WebSockets. The key still never reaches the browser.
+- **JS SDK** `@google/genai` 3.6.1: `ai.live.connect({model, config, callbacks})`, `session.sendRealtimeInput({audio:{data, mimeType}})`,
+  `sendRealtimeInput({audioStreamEnd:true})`, `sendToolResponse({functionResponses})`, `serverContent.interrupted /
+  inputTranscription / outputTranscription / turnComplete`, `toolCall.functionCalls` (checked in `genai.d.ts`).
+- **Latency target conflict**: the build prompt asks for "end of user speech → first model audio < 800 ms" and also
+  `silence_duration_ms` ≈ 800 ms. The server can't answer before its silence window closes, so measured latency will
+  be ~800 ms + model time. Tune against the voice eval: lower silence for English, keep it for Hinglish fillers.
