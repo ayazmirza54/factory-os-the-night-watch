@@ -1,0 +1,7 @@
+{
+  "_note": "USD per 1M tokens, paid tier. Copied from Google's pricing page on 2026-11-26 (see docs/VERIFIED.md). Re-check before quoting; flash doubles on 2027-01-01. Live prices are UNVERIFIED.",
+  "usd_to_inr": 84.0,
+  "gemini-3.8-flash": {"input": 0.75, "output": 3.75},
+  "gemini-3.5-flash-lite": {"input": 0.30, "output": 2.50},
+  "gemini-3.8-live": {"input": 0.75, "output": 4.50, "audio_input": 3.00, "audio_output": 12.00}
+}

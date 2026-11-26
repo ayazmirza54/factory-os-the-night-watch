@@ -1,0 +1,586 @@
+2026-11-26T02:30:00 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:30:03 INFO [validate] committed offset 517
+2026-11-26T02:30:06 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:30:09 WARN [validate] slow partition 92 took 2726ms
+2026-11-26T02:30:12 DEBUG [validate] schema check ok for partition 397
+2026-11-26T02:30:15 DEBUG [validate] schema check ok for partition 348
+2026-11-26T02:30:18 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:30:21 DEBUG [validate] heartbeat ok lag_ms=2901
+2026-11-26T02:30:24 INFO [validate] processed batch 586 rows=83589
+2026-11-26T02:30:27 INFO [validate] partition 575 written rows=85562
+2026-11-26T02:30:30 DEBUG [validate] heartbeat ok lag_ms=2224
+2026-11-26T02:30:33 INFO [validate] processed batch 981 rows=75743
+2026-11-26T02:30:36 DEBUG [metrics] gc pause 2063ms
+2026-11-26T02:30:39 INFO [validate] processed batch 124 rows=87278
+2026-11-26T02:30:42 INFO [validate] committed offset 986
+2026-11-26T02:30:45 DEBUG [metrics] gc pause 1824ms
+2026-11-26T02:30:48 DEBUG [validate] heartbeat ok lag_ms=2490
+2026-11-26T02:30:51 WARN [validate] slow partition 412 took 189ms
+2026-11-26T02:30:54 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:30:57 DEBUG [validate] schema check ok for partition 185
+2026-11-26T02:31:00 WARN [validate] slow partition 392 took 377ms
+2026-11-26T02:31:03 DEBUG [validate] heartbeat ok lag_ms=693
+2026-11-26T02:31:06 INFO [validate] partition 148 written rows=24942
+2026-11-26T02:31:09 DEBUG [validate] heartbeat ok lag_ms=3905
+2026-11-26T02:31:12 DEBUG [validate] schema check ok for partition 695
+2026-11-26T02:31:15 WARN [validate] slow partition 186 took 2926ms
+2026-11-26T02:31:18 INFO [validate] processed batch 306 rows=52110
+2026-11-26T02:31:21 WARN [validate] slow partition 146 took 3662ms
+2026-11-26T02:31:24 WARN [validate] slow partition 265 took 3861ms
+2026-11-26T02:31:27 DEBUG [validate] heartbeat ok lag_ms=986
+2026-11-26T02:31:30 DEBUG [metrics] gc pause 3086ms
+2026-11-26T02:31:33 DEBUG [validate] schema check ok for partition 973
+2026-11-26T02:31:36 INFO [validate] processed batch 326 rows=61925
+2026-11-26T02:31:39 DEBUG [validate] schema check ok for partition 68
+2026-11-26T02:31:42 DEBUG [validate] schema check ok for partition 649
+2026-11-26T02:31:45 INFO [validate] processed batch 276 rows=73623
+2026-11-26T02:31:48 DEBUG [validate] heartbeat ok lag_ms=2673
+2026-11-26T02:31:51 INFO [validate] committed offset 312
+2026-11-26T02:31:54 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:31:57 DEBUG [metrics] gc pause 1534ms
+2026-11-26T02:32:00 INFO [validate] committed offset 801
+2026-11-26T02:32:03 DEBUG [validate] schema check ok for partition 985
+2026-11-26T02:32:06 INFO [validate] processed batch 2 rows=61902
+2026-11-26T02:32:09 INFO [validate] partition 669 written rows=22939
+2026-11-26T02:32:12 INFO [validate] processed batch 956 rows=64201
+2026-11-26T02:32:15 INFO [validate] partition 860 written rows=50827
+2026-11-26T02:32:18 DEBUG [metrics] gc pause 1157ms
+2026-11-26T02:32:21 INFO [validate] processed batch 166 rows=71004
+2026-11-26T02:32:24 DEBUG [validate] heartbeat ok lag_ms=1624
+2026-11-26T02:32:27 DEBUG [validate] heartbeat ok lag_ms=2974
+2026-11-26T02:32:30 INFO [validate] partition 900 written rows=57618
+2026-11-26T02:32:33 WARN [validate] slow partition 906 took 2606ms
+2026-11-26T02:32:36 INFO [validate] partition 771 written rows=60338
+2026-11-26T02:32:39 DEBUG [metrics] gc pause 1404ms
+2026-11-26T02:32:42 DEBUG [metrics] gc pause 1350ms
+2026-11-26T02:32:45 INFO [validate] processed batch 936 rows=18527
+2026-11-26T02:32:48 INFO [validate] processed batch 624 rows=63459
+2026-11-26T02:32:51 INFO [validate] processed batch 689 rows=23745
+2026-11-26T02:32:54 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:32:57 DEBUG [validate] heartbeat ok lag_ms=2672
+2026-11-26T02:33:00 DEBUG [validate] heartbeat ok lag_ms=3660
+2026-11-26T02:33:03 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:33:06 DEBUG [validate] schema check ok for partition 848
+2026-11-26T02:33:09 DEBUG [validate] schema check ok for partition 182
+2026-11-26T02:33:12 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:33:15 INFO [validate] processed batch 227 rows=3592
+2026-11-26T02:33:18 INFO [validate] partition 697 written rows=47900
+2026-11-26T02:33:21 DEBUG [validate] heartbeat ok lag_ms=2565
+2026-11-26T02:33:24 INFO [validate] partition 828 written rows=29986
+2026-11-26T02:33:27 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:33:30 INFO [validate] partition 505 written rows=80433
+2026-11-26T02:33:33 INFO [validate] processed batch 201 rows=84681
+2026-11-26T02:33:36 DEBUG [validate] heartbeat ok lag_ms=2336
+2026-11-26T02:33:39 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:33:42 INFO [validate] committed offset 67
+2026-11-26T02:33:45 DEBUG [validate] heartbeat ok lag_ms=3828
+2026-11-26T02:33:48 DEBUG [metrics] gc pause 2990ms
+2026-11-26T02:33:51 INFO [validate] partition 197 written rows=89864
+2026-11-26T02:33:54 INFO [validate] partition 698 written rows=74415
+2026-11-26T02:33:57 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:34:00 INFO [validate] processed batch 875 rows=43336
+2026-11-26T02:34:03 DEBUG [validate] schema check ok for partition 281
+2026-11-26T02:34:06 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:34:09 INFO [validate] processed batch 906 rows=30431
+2026-11-26T02:34:12 INFO [validate] partition 941 written rows=56058
+2026-11-26T02:34:15 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:34:18 DEBUG [metrics] gc pause 3609ms
+2026-11-26T02:34:21 INFO [validate] processed batch 756 rows=30573
+2026-11-26T02:34:24 DEBUG [validate] schema check ok for partition 981
+2026-11-26T02:34:27 DEBUG [metrics] gc pause 1353ms
+2026-11-26T02:34:30 INFO [validate] partition 65 written rows=83050
+2026-11-26T02:34:33 DEBUG [validate] heartbeat ok lag_ms=1774
+2026-11-26T02:34:36 INFO [validate] processed batch 607 rows=83090
+2026-11-26T02:34:39 WARN [validate] slow partition 861 took 1017ms
+2026-11-26T02:34:42 DEBUG [validate] heartbeat ok lag_ms=3932
+2026-11-26T02:34:45 WARN [validate] slow partition 853 took 3370ms
+2026-11-26T02:34:48 WARN [validate] slow partition 533 took 3869ms
+2026-11-26T02:34:51 DEBUG [validate] heartbeat ok lag_ms=2542
+2026-11-26T02:34:54 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:34:57 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:35:00 INFO [validate] processed batch 939 rows=5370
+2026-11-26T02:35:03 WARN [validate] slow partition 912 took 3210ms
+2026-11-26T02:35:06 INFO [validate] committed offset 64
+2026-11-26T02:35:09 INFO [validate] partition 626 written rows=83075
+2026-11-26T02:35:12 DEBUG [validate] heartbeat ok lag_ms=233
+2026-11-26T02:35:15 INFO [validate] processed batch 302 rows=50998
+2026-11-26T02:35:18 DEBUG [validate] heartbeat ok lag_ms=959
+2026-11-26T02:35:21 INFO [validate] processed batch 465 rows=51321
+2026-11-26T02:35:24 DEBUG [validate] schema check ok for partition 902
+2026-11-26T02:35:27 DEBUG [validate] heartbeat ok lag_ms=3845
+2026-11-26T02:35:30 INFO [validate] processed batch 465 rows=68792
+2026-11-26T02:35:33 DEBUG [metrics] gc pause 55ms
+2026-11-26T02:35:36 DEBUG [validate] heartbeat ok lag_ms=3709
+2026-11-26T02:35:39 INFO [validate] committed offset 653
+2026-11-26T02:35:42 WARN [validate] slow partition 432 took 2973ms
+2026-11-26T02:35:45 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:35:48 INFO [validate] processed batch 62 rows=17735
+2026-11-26T02:35:51 DEBUG [validate] schema check ok for partition 526
+2026-11-26T02:35:54 WARN [validate] slow partition 319 took 3630ms
+2026-11-26T02:35:57 INFO [validate] committed offset 151
+2026-11-26T02:36:00 WARN [validate] slow partition 299 took 3979ms
+2026-11-26T02:36:03 INFO [validate] processed batch 531 rows=77865
+2026-11-26T02:36:06 INFO [validate] committed offset 59
+2026-11-26T02:36:09 INFO [validate] processed batch 433 rows=46064
+2026-11-26T02:36:12 DEBUG [metrics] gc pause 3221ms
+2026-11-26T02:36:15 DEBUG [validate] heartbeat ok lag_ms=2740
+2026-11-26T02:36:18 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:36:21 WARN [validate] slow partition 873 took 2323ms
+2026-11-26T02:36:24 WARN [validate] slow partition 631 took 1719ms
+2026-11-26T02:36:27 WARN [validate] slow partition 167 took 1865ms
+2026-11-26T02:36:30 INFO [validate] processed batch 508 rows=29757
+2026-11-26T02:36:33 INFO [validate] processed batch 655 rows=30232
+2026-11-26T02:36:36 DEBUG [metrics] gc pause 878ms
+2026-11-26T02:36:39 DEBUG [metrics] gc pause 3311ms
+2026-11-26T02:36:42 DEBUG [validate] schema check ok for partition 211
+2026-11-26T02:36:45 INFO [validate] processed batch 372 rows=2296
+2026-11-26T02:36:48 WARN [validate] slow partition 31 took 476ms
+2026-11-26T02:36:51 INFO [validate] committed offset 298
+2026-11-26T02:36:54 WARN [validate] slow partition 45 took 820ms
+2026-11-26T02:36:57 DEBUG [metrics] gc pause 901ms
+2026-11-26T02:37:00 INFO [validate] partition 737 written rows=23843
+2026-11-26T02:37:03 DEBUG [metrics] gc pause 93ms
+2026-11-26T02:37:06 INFO [validate] committed offset 864
+2026-11-26T02:37:09 DEBUG [validate] heartbeat ok lag_ms=567
+2026-11-26T02:37:12 DEBUG [validate] schema check ok for partition 671
+2026-11-26T02:37:15 DEBUG [metrics] gc pause 988ms
+2026-11-26T02:37:18 WARN [validate] slow partition 829 took 2712ms
+2026-11-26T02:37:21 INFO [validate] committed offset 964
+2026-11-26T02:37:24 DEBUG [validate] schema check ok for partition 900
+2026-11-26T02:37:27 INFO [validate] committed offset 904
+2026-11-26T02:37:30 DEBUG [metrics] gc pause 1554ms
+2026-11-26T02:37:33 WARN [validate] slow partition 326 took 1764ms
+2026-11-26T02:37:36 DEBUG [metrics] gc pause 3130ms
+2026-11-26T02:37:39 DEBUG [metrics] gc pause 1209ms
+2026-11-26T02:37:42 INFO [validate] committed offset 336
+2026-11-26T02:37:45 INFO [validate] partition 894 written rows=17575
+2026-11-26T02:37:48 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:37:51 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:37:54 DEBUG [validate] heartbeat ok lag_ms=1594
+2026-11-26T02:37:57 WARN [validate] slow partition 511 took 1906ms
+2026-11-26T02:38:00 INFO [validate] committed offset 330
+2026-11-26T02:38:03 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:38:06 INFO [validate] partition 596 written rows=53552
+2026-11-26T02:38:09 INFO [validate] processed batch 213 rows=29773
+2026-11-26T02:38:12 DEBUG [metrics] gc pause 1626ms
+2026-11-26T02:38:15 DEBUG [metrics] gc pause 3645ms
+2026-11-26T02:38:18 DEBUG [validate] schema check ok for partition 586
+2026-11-26T02:38:21 WARN [validate] slow partition 261 took 352ms
+2026-11-26T02:38:24 INFO [validate] committed offset 770
+2026-11-26T02:38:27 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:38:30 INFO [validate] processed batch 477 rows=68143
+2026-11-26T02:38:33 WARN [validate] slow partition 437 took 1920ms
+2026-11-26T02:38:36 DEBUG [validate] schema check ok for partition 419
+2026-11-26T02:38:39 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:38:42 INFO [validate] processed batch 184 rows=58892
+2026-11-26T02:38:45 INFO [validate] partition 661 written rows=10946
+2026-11-26T02:38:48 DEBUG [validate] heartbeat ok lag_ms=2105
+2026-11-26T02:38:51 DEBUG [validate] heartbeat ok lag_ms=3800
+2026-11-26T02:38:54 DEBUG [metrics] gc pause 297ms
+2026-11-26T02:38:57 WARN [validate] slow partition 40 took 825ms
+2026-11-26T02:39:00 WARN [validate] slow partition 202 took 1353ms
+2026-11-26T02:39:03 INFO [validate] partition 310 written rows=36974
+2026-11-26T02:39:06 INFO [validate] committed offset 876
+2026-11-26T02:39:09 INFO [validate] partition 9 written rows=40252
+2026-11-26T02:39:12 WARN [validate] slow partition 802 took 3879ms
+2026-11-26T02:39:15 DEBUG [validate] schema check ok for partition 842
+2026-11-26T02:39:18 INFO [validate] processed batch 484 rows=86733
+2026-11-26T02:39:21 INFO [validate] committed offset 887
+2026-11-26T02:39:24 DEBUG [metrics] gc pause 1948ms
+2026-11-26T02:39:27 DEBUG [metrics] gc pause 3224ms
+2026-11-26T02:39:30 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:39:33 DEBUG [validate] heartbeat ok lag_ms=1761
+2026-11-26T02:39:36 DEBUG [validate] schema check ok for partition 215
+2026-11-26T02:39:39 INFO [validate] processed batch 384 rows=19212
+2026-11-26T02:39:42 INFO [validate] committed offset 313
+2026-11-26T02:39:45 WARN [validate] slow partition 348 took 1721ms
+2026-11-26T02:39:48 DEBUG [validate] schema check ok for partition 703
+2026-11-26T02:39:51 INFO [validate] partition 334 written rows=77933
+2026-11-26T02:39:54 INFO [validate] processed batch 945 rows=19236
+2026-11-26T02:39:57 WARN [validate] slow partition 582 took 3278ms
+2026-11-26T02:40:00 DEBUG [validate] schema check ok for partition 391
+2026-11-26T02:40:03 DEBUG [validate] schema check ok for partition 66
+2026-11-26T02:40:06 DEBUG [metrics] gc pause 1351ms
+2026-11-26T02:40:09 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:40:12 INFO [validate] committed offset 107
+2026-11-26T02:40:15 INFO [validate] committed offset 33
+2026-11-26T02:40:18 INFO [validate] processed batch 192 rows=27083
+2026-11-26T02:40:21 DEBUG [validate] schema check ok for partition 291
+2026-11-26T02:40:24 INFO [validate] partition 676 written rows=69733
+2026-11-26T02:40:27 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:40:30 INFO [validate] processed batch 176 rows=43830
+2026-11-26T02:40:33 DEBUG [validate] schema check ok for partition 401
+2026-11-26T02:40:36 INFO [validate] committed offset 550
+2026-11-26T02:40:39 DEBUG [validate] heartbeat ok lag_ms=537
+2026-11-26T02:40:42 DEBUG [metrics] gc pause 3355ms
+2026-11-26T02:40:45 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:40:48 INFO [validate] partition 602 written rows=27604
+2026-11-26T02:40:51 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:40:54 INFO [validate] committed offset 457
+2026-11-26T02:40:57 DEBUG [validate] schema check ok for partition 620
+2026-11-26T02:41:00 WARN [validate] slow partition 933 took 3606ms
+2026-11-26T02:41:03 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:41:06 INFO [validate] processed batch 755 rows=12941
+2026-11-26T02:41:09 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:41:12 INFO [validate] committed offset 426
+2026-11-26T02:41:15 DEBUG [validate] schema check ok for partition 469
+2026-11-26T02:41:18 INFO [validate] committed offset 716
+2026-11-26T02:41:21 DEBUG [validate] schema check ok for partition 716
+2026-11-26T02:41:24 INFO [validate] committed offset 281
+2026-11-26T02:41:27 INFO [validate] partition 683 written rows=9748
+2026-11-26T02:41:30 DEBUG [metrics] gc pause 1689ms
+2026-11-26T02:41:33 DEBUG [validate] heartbeat ok lag_ms=3099
+2026-11-26T02:41:36 DEBUG [validate] heartbeat ok lag_ms=1684
+2026-11-26T02:41:39 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:41:42 INFO [validate] processed batch 474 rows=4501
+2026-11-26T02:41:45 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:41:48 DEBUG [validate] schema check ok for partition 877
+2026-11-26T02:41:51 INFO [validate] processed batch 11 rows=33847
+2026-11-26T02:41:54 INFO [validate] committed offset 335
+2026-11-26T02:41:57 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:42:00 DEBUG [validate] heartbeat ok lag_ms=997
+2026-11-26T02:42:03 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:42:06 INFO [validate] partition 862 written rows=22150
+2026-11-26T02:42:09 INFO [validate] processed batch 622 rows=14174
+2026-11-26T02:42:12 INFO [validate] partition 128 written rows=71078
+2026-11-26T02:42:15 DEBUG [validate] schema check ok for partition 173
+2026-11-26T02:42:18 INFO [validate] processed batch 694 rows=36815
+2026-11-26T02:42:21 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:42:24 INFO [validate] processed batch 915 rows=89479
+2026-11-26T02:42:27 DEBUG [metrics] gc pause 3431ms
+2026-11-26T02:42:30 DEBUG [validate] heartbeat ok lag_ms=1823
+2026-11-26T02:42:33 INFO [validate] processed batch 613 rows=1611
+2026-11-26T02:42:36 DEBUG [validate] schema check ok for partition 786
+2026-11-26T02:42:39 DEBUG [metrics] gc pause 824ms
+2026-11-26T02:42:42 DEBUG [validate] heartbeat ok lag_ms=119
+2026-11-26T02:42:45 INFO [validate] processed batch 346 rows=26185
+2026-11-26T02:42:48 DEBUG [validate] heartbeat ok lag_ms=3269
+2026-11-26T02:42:51 INFO [validate] committed offset 742
+2026-11-26T02:42:54 DEBUG [validate] schema check ok for partition 525
+2026-11-26T02:42:57 WARN [validate] slow partition 331 took 2572ms
+2026-11-26T02:43:00 DEBUG [metrics] gc pause 3832ms
+2026-11-26T02:43:03 DEBUG [validate] schema check ok for partition 962
+2026-11-26T02:43:06 DEBUG [metrics] gc pause 1465ms
+2026-11-26T02:43:09 WARN [validate] slow partition 178 took 1652ms
+2026-11-26T02:43:12 WARN [validate] slow partition 13 took 876ms
+2026-11-26T02:43:15 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:43:18 INFO [validate] partition 666 written rows=82777
+2026-11-26T02:43:21 INFO [validate] processed batch 69 rows=29647
+2026-11-26T02:43:24 INFO [validate] partition 786 written rows=79494
+2026-11-26T02:43:27 DEBUG [validate] heartbeat ok lag_ms=3246
+2026-11-26T02:43:30 INFO [validate] committed offset 258
+2026-11-26T02:43:33 WARN [validate] slow partition 647 took 2781ms
+2026-11-26T02:43:36 INFO [validate] committed offset 341
+2026-11-26T02:43:39 WARN [validate] slow partition 872 took 1979ms
+2026-11-26T02:43:42 DEBUG [validate] heartbeat ok lag_ms=2497
+2026-11-26T02:43:45 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:43:48 DEBUG [metrics] gc pause 2891ms
+2026-11-26T02:43:51 INFO [validate] processed batch 239 rows=3780
+2026-11-26T02:43:54 DEBUG [validate] heartbeat ok lag_ms=3027
+2026-11-26T02:43:57 DEBUG [validate] schema check ok for partition 776
+2026-11-26T02:44:00 DEBUG [validate] heartbeat ok lag_ms=1539
+2026-11-26T02:44:03 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:44:06 DEBUG [validate] schema check ok for partition 210
+2026-11-26T02:44:09 DEBUG [metrics] gc pause 3879ms
+2026-11-26T02:44:12 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:44:15 INFO [validate] partition 326 written rows=85358
+2026-11-26T02:44:18 INFO [validate] processed batch 534 rows=55380
+2026-11-26T02:44:21 INFO [validate] partition 769 written rows=4105
+2026-11-26T02:44:24 WARN [validate] slow partition 351 took 848ms
+2026-11-26T02:44:27 INFO [validate] processed batch 929 rows=88163
+2026-11-26T02:44:30 DEBUG [metrics] gc pause 2140ms
+2026-11-26T02:44:33 WARN [validate] slow partition 188 took 2584ms
+2026-11-26T02:44:36 INFO [validate] processed batch 67 rows=65440
+2026-11-26T02:44:39 DEBUG [metrics] gc pause 584ms
+2026-11-26T02:44:42 DEBUG [metrics] gc pause 716ms
+2026-11-26T02:44:45 DEBUG [metrics] gc pause 325ms
+2026-11-26T02:44:48 DEBUG [validate] schema check ok for partition 743
+2026-11-26T02:44:51 INFO [validate] committed offset 739
+2026-11-26T02:44:54 DEBUG [validate] schema check ok for partition 181
+2026-11-26T02:44:57 INFO [validate] partition 293 written rows=76552
+2026-11-26T02:45:00 DEBUG [metrics] gc pause 332ms
+2026-11-26T02:45:03 WARN [validate] slow partition 408 took 692ms
+2026-11-26T02:45:06 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:45:09 DEBUG [validate] schema check ok for partition 779
+2026-11-26T02:45:12 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:45:15 DEBUG [validate] heartbeat ok lag_ms=2442
+2026-11-26T02:45:18 INFO [validate] committed offset 567
+2026-11-26T02:45:21 DEBUG [validate] schema check ok for partition 475
+2026-11-26T02:45:24 INFO [validate] partition 385 written rows=74681
+2026-11-26T02:45:27 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:45:30 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:45:33 DEBUG [metrics] gc pause 3534ms
+2026-11-26T02:45:36 WARN [validate] slow partition 504 took 3796ms
+2026-11-26T02:45:39 DEBUG [validate] schema check ok for partition 963
+2026-11-26T02:45:42 WARN [validate] slow partition 394 took 1265ms
+2026-11-26T02:45:45 DEBUG [validate] heartbeat ok lag_ms=3779
+2026-11-26T02:45:48 DEBUG [validate] heartbeat ok lag_ms=670
+2026-11-26T02:45:51 DEBUG [metrics] gc pause 3925ms
+2026-11-26T02:45:54 INFO [validate] partition 790 written rows=46688
+2026-11-26T02:45:57 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:46:00 INFO [validate] processed batch 667 rows=51506
+2026-11-26T02:46:03 DEBUG [validate] schema check ok for partition 754
+2026-11-26T02:46:06 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:46:09 INFO [validate] processed batch 715 rows=88251
+2026-11-26T02:46:12 INFO [validate] committed offset 268
+2026-11-26T02:46:15 INFO [validate] committed offset 261
+2026-11-26T02:46:18 INFO [validate] committed offset 13
+2026-11-26T02:46:21 DEBUG [validate] heartbeat ok lag_ms=1633
+2026-11-26T02:46:24 DEBUG [validate] heartbeat ok lag_ms=3593
+2026-11-26T02:46:27 DEBUG [validate] schema check ok for partition 170
+2026-11-26T02:46:30 INFO [validate] partition 513 written rows=70887
+2026-11-26T02:46:33 DEBUG [validate] schema check ok for partition 601
+2026-11-26T02:46:36 DEBUG [validate] schema check ok for partition 771
+2026-11-26T02:46:39 WARN [validate] slow partition 834 took 1106ms
+2026-11-26T02:46:42 DEBUG [metrics] gc pause 2868ms
+2026-11-26T02:46:45 INFO [validate] partition 7 written rows=23072
+2026-11-26T02:46:48 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:46:51 DEBUG [validate] schema check ok for partition 538
+2026-11-26T02:46:54 INFO [validate] partition 751 written rows=57485
+2026-11-26T02:46:57 INFO [validate] committed offset 384
+2026-11-26T02:47:00 INFO [validate] committed offset 203
+2026-11-26T02:47:03 DEBUG [validate] heartbeat ok lag_ms=3340
+2026-11-26T02:47:06 DEBUG [metrics] gc pause 246ms
+2026-11-26T02:47:09 INFO [validate] committed offset 829
+2026-11-26T02:47:12 DEBUG [validate] schema check ok for partition 452
+2026-11-26T02:47:15 DEBUG [validate] heartbeat ok lag_ms=685
+2026-11-26T02:47:18 DEBUG [validate] heartbeat ok lag_ms=1552
+2026-11-26T02:47:21 DEBUG [validate] heartbeat ok lag_ms=1406
+2026-11-26T02:47:24 INFO [validate] processed batch 600 rows=31773
+2026-11-26T02:47:27 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:47:30 INFO [validate] processed batch 273 rows=1947
+2026-11-26T02:47:33 INFO [validate] processed batch 100 rows=28665
+2026-11-26T02:47:36 INFO [validate] processed batch 385 rows=80034
+2026-11-26T02:47:39 INFO [validate] partition 955 written rows=64691
+2026-11-26T02:47:42 WARN [validate] slow partition 619 took 1383ms
+2026-11-26T02:47:45 WARN [validate] slow partition 699 took 1296ms
+2026-11-26T02:47:48 DEBUG [metrics] gc pause 2729ms
+2026-11-26T02:47:51 DEBUG [validate] schema check ok for partition 388
+2026-11-26T02:47:54 WARN [validate] slow partition 895 took 3307ms
+2026-11-26T02:47:57 DEBUG [validate] heartbeat ok lag_ms=3570
+2026-11-26T02:48:00 DEBUG [validate] schema check ok for partition 743
+2026-11-26T02:48:03 DEBUG [validate] heartbeat ok lag_ms=1149
+2026-11-26T02:48:06 DEBUG [metrics] gc pause 2537ms
+2026-11-26T02:48:09 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:48:12 DEBUG [metrics] gc pause 3927ms
+2026-11-26T02:48:15 WARN [validate] slow partition 18 took 1480ms
+2026-11-26T02:48:18 INFO [validate] processed batch 993 rows=43667
+2026-11-26T02:48:21 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:48:24 DEBUG [validate] schema check ok for partition 757
+2026-11-26T02:48:27 DEBUG [validate] heartbeat ok lag_ms=3851
+2026-11-26T02:48:30 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:48:33 DEBUG [validate] schema check ok for partition 301
+2026-11-26T02:48:36 INFO [validate] committed offset 891
+2026-11-26T02:48:39 INFO [validate] processed batch 131 rows=66264
+2026-11-26T02:48:42 DEBUG [validate] heartbeat ok lag_ms=2252
+2026-11-26T02:48:45 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:48:48 DEBUG [validate] heartbeat ok lag_ms=2219
+2026-11-26T02:48:51 DEBUG [metrics] gc pause 703ms
+2026-11-26T02:48:54 DEBUG [validate] heartbeat ok lag_ms=2936
+2026-11-26T02:48:57 INFO [validate] processed batch 165 rows=43795
+2026-11-26T02:49:00 DEBUG [validate] schema check ok for partition 785
+2026-11-26T02:49:03 INFO [validate] partition 682 written rows=63429
+2026-11-26T02:49:06 DEBUG [validate] heartbeat ok lag_ms=3784
+2026-11-26T02:49:09 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:49:12 DEBUG [metrics] gc pause 3143ms
+2026-11-26T02:49:15 DEBUG [validate] heartbeat ok lag_ms=1549
+2026-11-26T02:49:18 DEBUG [validate] schema check ok for partition 670
+2026-11-26T02:49:21 DEBUG [validate] schema check ok for partition 828
+2026-11-26T02:49:24 INFO [validate] partition 119 written rows=39138
+2026-11-26T02:49:27 DEBUG [validate] heartbeat ok lag_ms=3038
+2026-11-26T02:49:30 DEBUG [metrics] gc pause 2351ms
+2026-11-26T02:49:33 WARN [validate] slow partition 131 took 3912ms
+2026-11-26T02:49:36 DEBUG [validate] schema check ok for partition 591
+2026-11-26T02:49:39 INFO [validate] processed batch 605 rows=71202
+2026-11-26T02:49:42 DEBUG [validate] schema check ok for partition 434
+2026-11-26T02:49:45 WARN [validate] slow partition 817 took 2133ms
+2026-11-26T02:49:48 DEBUG [metrics] gc pause 42ms
+2026-11-26T02:49:51 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:49:54 INFO [validate] partition 858 written rows=29692
+2026-11-26T02:49:57 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:50:00 INFO [validate] committed offset 765
+2026-11-26T02:50:03 INFO [validate] processed batch 614 rows=42961
+2026-11-26T02:50:06 DEBUG [validate] heartbeat ok lag_ms=1964
+2026-11-26T02:50:09 DEBUG [metrics] gc pause 2889ms
+2026-11-26T02:50:12 DEBUG [validate] schema check ok for partition 61
+2026-11-26T02:50:15 DEBUG [metrics] gc pause 2873ms
+2026-11-26T02:50:18 INFO [validate] processed batch 946 rows=24464
+2026-11-26T02:50:21 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:50:24 INFO [validate] committed offset 23
+2026-11-26T02:50:27 WARN [validate] slow partition 433 took 1944ms
+2026-11-26T02:50:30 WARN [validate] slow partition 776 took 1606ms
+2026-11-26T02:50:33 DEBUG [validate] heartbeat ok lag_ms=1161
+2026-11-26T02:50:36 DEBUG [metrics] gc pause 1617ms
+2026-11-26T02:50:39 DEBUG [validate] heartbeat ok lag_ms=3086
+2026-11-26T02:50:42 INFO [validate] processed batch 871 rows=40855
+2026-11-26T02:50:45 INFO [validate] committed offset 592
+2026-11-26T02:50:48 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:50:51 DEBUG [metrics] gc pause 3016ms
+2026-11-26T02:50:54 INFO [validate] processed batch 371 rows=76455
+2026-11-26T02:50:57 INFO [validate] committed offset 386
+2026-11-26T02:51:00 INFO [validate] committed offset 949
+2026-11-26T02:51:03 WARN [validate] slow partition 998 took 740ms
+2026-11-26T02:51:06 INFO [validate] processed batch 121 rows=68559
+2026-11-26T02:51:09 WARN [validate] slow partition 608 took 3977ms
+2026-11-26T02:51:12 INFO [validate] committed offset 643
+2026-11-26T02:51:15 INFO [validate] processed batch 122 rows=32569
+2026-11-26T02:51:18 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:51:21 INFO [validate] committed offset 669
+2026-11-26T02:51:24 DEBUG [validate] heartbeat ok lag_ms=3547
+2026-11-26T02:51:27 DEBUG [validate] schema check ok for partition 282
+2026-11-26T02:51:30 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:51:33 DEBUG [validate] heartbeat ok lag_ms=2008
+2026-11-26T02:51:36 DEBUG [metrics] gc pause 2351ms
+2026-11-26T02:51:39 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:51:42 INFO [validate] committed offset 394
+2026-11-26T02:51:45 DEBUG [validate] schema check ok for partition 306
+2026-11-26T02:51:48 DEBUG [validate] heartbeat ok lag_ms=2928
+2026-11-26T02:51:51 INFO [validate] committed offset 416
+2026-11-26T02:51:54 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:51:57 DEBUG [validate] heartbeat ok lag_ms=3960
+2026-11-26T02:52:00 DEBUG [validate] heartbeat ok lag_ms=2852
+2026-11-26T02:52:03 INFO [validate] committed offset 6
+2026-11-26T02:52:06 WARN [validate] slow partition 126 took 532ms
+2026-11-26T02:52:09 DEBUG [metrics] gc pause 364ms
+2026-11-26T02:52:12 INFO [validate] partition 872 written rows=5588
+2026-11-26T02:52:15 DEBUG [validate] heartbeat ok lag_ms=1494
+2026-11-26T02:52:18 INFO [validate] committed offset 434
+2026-11-26T02:52:21 DEBUG [metrics] gc pause 3880ms
+2026-11-26T02:52:24 INFO [validate] partition 675 written rows=71005
+2026-11-26T02:52:27 INFO [validate] committed offset 591
+2026-11-26T02:52:30 WARN [validate] slow partition 536 took 2487ms
+2026-11-26T02:52:33 DEBUG [metrics] gc pause 2719ms
+2026-11-26T02:52:36 INFO [validate] processed batch 243 rows=5814
+2026-11-26T02:52:39 INFO [validate] committed offset 307
+2026-11-26T02:52:42 INFO [validate] committed offset 617
+2026-11-26T02:52:45 WARN [validate] slow partition 285 took 2991ms
+2026-11-26T02:52:48 DEBUG [validate] schema check ok for partition 77
+2026-11-26T02:52:51 INFO [validate] partition 391 written rows=86166
+2026-11-26T02:52:54 INFO [validate] committed offset 410
+2026-11-26T02:52:57 INFO [validate] partition 693 written rows=56750
+2026-11-26T02:53:00 INFO [validate] committed offset 549
+2026-11-26T02:53:03 INFO [validate] partition 649 written rows=85616
+2026-11-26T02:53:06 WARN [validate] slow partition 578 took 2658ms
+2026-11-26T02:53:09 INFO [validate] committed offset 430
+2026-11-26T02:53:12 DEBUG [validate] schema check ok for partition 389
+2026-11-26T02:53:15 DEBUG [metrics] gc pause 515ms
+2026-11-26T02:53:18 DEBUG [validate] heartbeat ok lag_ms=1671
+2026-11-26T02:53:21 DEBUG [validate] heartbeat ok lag_ms=369
+2026-11-26T02:53:24 WARN [validate] slow partition 932 took 3191ms
+2026-11-26T02:53:27 INFO [validate] partition 150 written rows=30591
+2026-11-26T02:53:30 INFO [validate] processed batch 101 rows=50434
+2026-11-26T02:53:33 DEBUG [metrics] gc pause 3211ms
+2026-11-26T02:53:36 DEBUG [validate] heartbeat ok lag_ms=2988
+2026-11-26T02:53:39 INFO [validate] partition 603 written rows=65175
+2026-11-26T02:53:42 WARN [validate] slow partition 718 took 3549ms
+2026-11-26T02:53:45 INFO [validate] partition 565 written rows=36527
+2026-11-26T02:53:48 DEBUG [validate] heartbeat ok lag_ms=704
+2026-11-26T02:53:51 WARN [validate] slow partition 970 took 745ms
+2026-11-26T02:53:54 WARN [validate] slow partition 826 took 3969ms
+2026-11-26T02:53:57 DEBUG [validate] schema check ok for partition 489
+2026-11-26T02:54:00 INFO [validate] partition 10 written rows=68314
+2026-11-26T02:54:03 INFO [validate] committed offset 674
+2026-11-26T02:54:06 DEBUG [validate] schema check ok for partition 582
+2026-11-26T02:54:09 WARN [validate] slow partition 725 took 2782ms
+2026-11-26T02:54:12 DEBUG [validate] schema check ok for partition 724
+2026-11-26T02:54:15 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:54:18 INFO [validate] partition 283 written rows=57068
+2026-11-26T02:54:21 DEBUG [metrics] gc pause 3519ms
+2026-11-26T02:54:24 DEBUG [validate] heartbeat ok lag_ms=1670
+2026-11-26T02:54:27 WARN [validate] slow partition 866 took 2604ms
+2026-11-26T02:54:30 DEBUG [validate] heartbeat ok lag_ms=3875
+2026-11-26T02:54:33 DEBUG [validate] heartbeat ok lag_ms=240
+2026-11-26T02:54:36 DEBUG [validate] heartbeat ok lag_ms=2274
+2026-11-26T02:54:39 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:54:42 DEBUG [validate] schema check ok for partition 694
+2026-11-26T02:54:45 INFO [validate] committed offset 492
+2026-11-26T02:54:48 DEBUG [validate] heartbeat ok lag_ms=2529
+2026-11-26T02:54:51 DEBUG [metrics] gc pause 2930ms
+2026-11-26T02:54:54 DEBUG [validate] schema check ok for partition 720
+2026-11-26T02:54:57 WARN [validate] slow partition 251 took 3899ms
+2026-11-26T02:55:00 INFO [validate] processed batch 622 rows=59805
+2026-11-26T02:55:03 INFO [validate] committed offset 691
+2026-11-26T02:55:06 DEBUG [metrics] gc pause 1508ms
+2026-11-26T02:55:09 INFO [validate] committed offset 527
+2026-11-26T02:55:12 INFO [validate] processed batch 433 rows=65947
+2026-11-26T02:55:15 INFO [validate] committed offset 383
+2026-11-26T02:55:18 DEBUG [metrics] gc pause 3489ms
+2026-11-26T02:55:21 DEBUG [validate] heartbeat ok lag_ms=1983
+2026-11-26T02:55:24 INFO [validate] partition 272 written rows=28926
+2026-11-26T02:55:27 DEBUG [validate] schema check ok for partition 223
+2026-11-26T02:55:30 INFO [validate] processed batch 958 rows=61693
+2026-11-26T02:55:33 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:55:36 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:55:39 DEBUG [validate] heartbeat ok lag_ms=3651
+2026-11-26T02:55:42 INFO [validate] committed offset 412
+2026-11-26T02:55:45 DEBUG [validate] heartbeat ok lag_ms=814
+2026-11-26T02:55:48 DEBUG [validate] heartbeat ok lag_ms=3685
+2026-11-26T02:55:51 INFO [validate] committed offset 421
+2026-11-26T02:55:54 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:55:57 INFO [validate] partition 232 written rows=62695
+2026-11-26T02:56:00 WARN [validate] slow partition 307 took 1759ms
+2026-11-26T02:56:03 INFO [validate] committed offset 550
+2026-11-26T02:56:06 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:56:09 INFO [validate] committed offset 363
+2026-11-26T02:56:12 WARN [validate] slow partition 905 took 458ms
+2026-11-26T02:56:15 DEBUG [metrics] gc pause 552ms
+2026-11-26T02:56:18 DEBUG [validate] schema check ok for partition 432
+2026-11-26T02:56:21 INFO [validate] processed batch 165 rows=88320
+2026-11-26T02:56:24 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:56:27 DEBUG [validate] heartbeat ok lag_ms=2258
+2026-11-26T02:56:30 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:56:33 DEBUG [validate] schema check ok for partition 514
+2026-11-26T02:56:36 DEBUG [validate] heartbeat ok lag_ms=3251
+2026-11-26T02:56:39 INFO [validate] processed batch 130 rows=21387
+2026-11-26T02:56:42 INFO [validate] processed batch 786 rows=31999
+2026-11-26T02:56:45 WARN [validate] slow partition 440 took 3025ms
+2026-11-26T02:56:48 INFO [validate] processed batch 445 rows=63939
+2026-11-26T02:56:51 INFO [validate] partition 498 written rows=11828
+2026-11-26T02:56:54 DEBUG [validate] schema check ok for partition 254
+2026-11-26T02:56:57 INFO [validate] committed offset 256
+2026-11-26T02:57:00 DEBUG [validate] heartbeat ok lag_ms=2876
+2026-11-26T02:57:03 DEBUG [metrics] gc pause 817ms
+2026-11-26T02:57:06 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:57:09 INFO [validate] committed offset 194
+2026-11-26T02:57:12 INFO [validate] committed offset 235
+2026-11-26T02:57:15 DEBUG [validate] schema check ok for partition 40
+2026-11-26T02:57:18 INFO [validate] committed offset 437
+2026-11-26T02:57:21 DEBUG [metrics] gc pause 1562ms
+2026-11-26T02:57:24 DEBUG [validate] schema check ok for partition 538
+2026-11-26T02:57:27 DEBUG [metrics] gc pause 1750ms
+2026-11-26T02:57:30 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:57:33 INFO [validate] processed batch 312 rows=15425
+2026-11-26T02:57:36 WARN [validate] slow partition 288 took 2919ms
+2026-11-26T02:57:39 DEBUG [validate] schema check ok for partition 253
+2026-11-26T02:57:42 INFO [validate] processed batch 187 rows=6359
+2026-11-26T02:57:45 INFO [validate] processed batch 677 rows=43157
+2026-11-26T02:57:48 INFO [validate] partition 484 written rows=37721
+2026-11-26T02:57:51 DEBUG [validate] heartbeat ok lag_ms=1038
+2026-11-26T02:57:54 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:57:57 DEBUG [validate] heartbeat ok lag_ms=60
+2026-11-26T02:58:00 INFO [validate] committed offset 340
+2026-11-26T02:58:03 WARN [validate] slow partition 761 took 2171ms
+2026-11-26T02:58:06 WARN [validate] slow partition 244 took 1135ms
+2026-11-26T02:58:09 DEBUG [metrics] gc pause 362ms
+2026-11-26T02:58:12 DEBUG [validate] heartbeat ok lag_ms=3046
+2026-11-26T02:58:15 DEBUG [validate] heartbeat ok lag_ms=3971
+2026-11-26T02:58:18 DEBUG [metrics] gc pause 3795ms
+2026-11-26T02:58:21 DEBUG [validate] heartbeat ok lag_ms=2540
+2026-11-26T02:58:24 WARN [validate] slow partition 309 took 3122ms
+2026-11-26T02:58:27 DEBUG [metrics] gc pause 184ms
+2026-11-26T02:58:30 INFO [validate] committed offset 197
+2026-11-26T02:58:33 INFO [validate] partition 913 written rows=74445
+2026-11-26T02:58:36 WARN [validate] slow partition 917 took 1841ms
+2026-11-26T02:58:39 DEBUG [validate] heartbeat ok lag_ms=282
+2026-11-26T02:58:42 INFO [scheduler] lease renewed for LEDGER_POST
+2026-11-26T02:58:45 INFO [validate] processed batch 171 rows=79532
+2026-11-26T02:58:48 INFO [validate] committed offset 297
+2026-11-26T02:58:51 INFO [validate] processed batch 814 rows=25928
+2026-11-26T02:58:54 ERROR [validate] OSError: [Errno 28] No space left on device: '/tmp/nw_stage/LEDGER_POST/part-0053.parquet'
+2026-11-26T02:58:57 ERROR [validate] df /tmp on sim-etl-04: 100% used (49.9G/50G)
+2026-11-26T02:59:00 FATAL [validate] step failed: OSError
+2026-11-26T02:59:03 DEBUG [validate] schema check ok for partition 507
+2026-11-26T02:59:06 DEBUG [validate] heartbeat ok lag_ms=3079
+2026-11-26T02:59:09 DEBUG [validate] schema check ok for partition 576
+2026-11-26T02:59:12 INFO [validate] partition 212 written rows=25125
+2026-11-26T02:59:15 INFO [validate] committed offset 586

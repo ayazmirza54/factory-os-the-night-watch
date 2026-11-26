@@ -1,0 +1,599 @@
+2026-11-26T02:30:00 WARN [screen] slow partition 70 took 3970ms
+2026-11-26T02:30:03 INFO [screen] partition 77 written rows=71047
+2026-11-26T02:30:06 DEBUG [metrics] gc pause 3821ms
+2026-11-26T02:30:09 INFO [screen] partition 409 written rows=82087
+2026-11-26T02:30:12 DEBUG [screen] heartbeat ok lag_ms=3842
+2026-11-26T02:30:15 INFO [screen] partition 669 written rows=4929
+2026-11-26T02:30:18 WARN [screen] slow partition 432 took 826ms
+2026-11-26T02:30:21 WARN [screen] slow partition 910 took 575ms
+2026-11-26T02:30:24 DEBUG [metrics] gc pause 3790ms
+2026-11-26T02:30:27 INFO [screen] processed batch 242 rows=65691
+2026-11-26T02:30:30 INFO [screen] processed batch 355 rows=10275
+2026-11-26T02:30:33 DEBUG [screen] schema check ok for partition 613
+2026-11-26T02:30:36 DEBUG [screen] heartbeat ok lag_ms=1966
+2026-11-26T02:30:39 INFO [screen] committed offset 278
+2026-11-26T02:30:42 INFO [screen] processed batch 509 rows=67532
+2026-11-26T02:30:45 WARN [screen] slow partition 442 took 1247ms
+2026-11-26T02:30:48 DEBUG [metrics] gc pause 112ms
+2026-11-26T02:30:51 DEBUG [metrics] gc pause 3528ms
+2026-11-26T02:30:54 DEBUG [screen] schema check ok for partition 699
+2026-11-26T02:30:57 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:31:00 DEBUG [screen] schema check ok for partition 713
+2026-11-26T02:31:03 DEBUG [screen] schema check ok for partition 563
+2026-11-26T02:31:06 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:31:09 WARN [screen] slow partition 361 took 1410ms
+2026-11-26T02:31:12 DEBUG [screen] schema check ok for partition 941
+2026-11-26T02:31:15 DEBUG [metrics] gc pause 46ms
+2026-11-26T02:31:18 DEBUG [metrics] gc pause 2331ms
+2026-11-26T02:31:21 INFO [screen] processed batch 822 rows=2952
+2026-11-26T02:31:24 DEBUG [metrics] gc pause 318ms
+2026-11-26T02:31:27 INFO [screen] processed batch 130 rows=58482
+2026-11-26T02:31:30 INFO [screen] partition 45 written rows=42173
+2026-11-26T02:31:33 DEBUG [metrics] gc pause 2487ms
+2026-11-26T02:31:36 DEBUG [screen] schema check ok for partition 491
+2026-11-26T02:31:39 DEBUG [screen] heartbeat ok lag_ms=3848
+2026-11-26T02:31:42 DEBUG [metrics] gc pause 3681ms
+2026-11-26T02:31:45 DEBUG [metrics] gc pause 3861ms
+2026-11-26T02:31:48 WARN [screen] slow partition 799 took 1203ms
+2026-11-26T02:31:51 DEBUG [metrics] gc pause 1311ms
+2026-11-26T02:31:54 DEBUG [screen] heartbeat ok lag_ms=3693
+2026-11-26T02:31:57 DEBUG [screen] schema check ok for partition 723
+2026-11-26T02:32:00 INFO [screen] partition 81 written rows=27680
+2026-11-26T02:32:03 INFO [screen] committed offset 862
+2026-11-26T02:32:06 INFO [screen] partition 760 written rows=73478
+2026-11-26T02:32:09 DEBUG [screen] heartbeat ok lag_ms=151
+2026-11-26T02:32:12 DEBUG [metrics] gc pause 2667ms
+2026-11-26T02:32:15 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:32:18 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:32:21 INFO [screen] partition 603 written rows=51354
+2026-11-26T02:32:24 DEBUG [screen] heartbeat ok lag_ms=3505
+2026-11-26T02:32:27 DEBUG [screen] schema check ok for partition 508
+2026-11-26T02:32:30 DEBUG [screen] schema check ok for partition 394
+2026-11-26T02:32:33 DEBUG [metrics] gc pause 760ms
+2026-11-26T02:32:36 DEBUG [screen] schema check ok for partition 546
+2026-11-26T02:32:39 INFO [screen] partition 33 written rows=71981
+2026-11-26T02:32:42 WARN [screen] slow partition 960 took 3732ms
+2026-11-26T02:32:45 WARN [screen] slow partition 945 took 3323ms
+2026-11-26T02:32:48 DEBUG [metrics] gc pause 1401ms
+2026-11-26T02:32:51 DEBUG [screen] schema check ok for partition 887
+2026-11-26T02:32:54 INFO [screen] processed batch 827 rows=15314
+2026-11-26T02:32:57 DEBUG [screen] schema check ok for partition 976
+2026-11-26T02:33:00 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:33:03 INFO [screen] partition 167 written rows=50976
+2026-11-26T02:33:06 DEBUG [metrics] gc pause 1154ms
+2026-11-26T02:33:09 INFO [screen] partition 88 written rows=33759
+2026-11-26T02:33:12 INFO [screen] partition 346 written rows=75852
+2026-11-26T02:33:15 INFO [screen] processed batch 631 rows=36949
+2026-11-26T02:33:18 INFO [screen] partition 676 written rows=33835
+2026-11-26T02:33:21 INFO [screen] processed batch 128 rows=41225
+2026-11-26T02:33:24 WARN [screen] slow partition 857 took 3476ms
+2026-11-26T02:33:27 INFO [screen] committed offset 455
+2026-11-26T02:33:30 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:33:33 WARN [screen] slow partition 492 took 3463ms
+2026-11-26T02:33:36 DEBUG [metrics] gc pause 2378ms
+2026-11-26T02:33:39 DEBUG [screen] heartbeat ok lag_ms=2263
+2026-11-26T02:33:42 WARN [screen] slow partition 977 took 1809ms
+2026-11-26T02:33:45 INFO [screen] committed offset 265
+2026-11-26T02:33:48 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:33:51 INFO [screen] committed offset 151
+2026-11-26T02:33:54 INFO [screen] processed batch 239 rows=16000
+2026-11-26T02:33:57 INFO [screen] processed batch 189 rows=67416
+2026-11-26T02:34:00 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:34:03 DEBUG [metrics] gc pause 3999ms
+2026-11-26T02:34:06 INFO [screen] partition 17 written rows=89917
+2026-11-26T02:34:09 WARN [screen] slow partition 554 took 2464ms
+2026-11-26T02:34:12 DEBUG [metrics] gc pause 322ms
+2026-11-26T02:34:15 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:34:18 DEBUG [metrics] gc pause 2341ms
+2026-11-26T02:34:21 WARN [screen] slow partition 850 took 297ms
+2026-11-26T02:34:24 DEBUG [screen] schema check ok for partition 897
+2026-11-26T02:34:27 INFO [screen] processed batch 335 rows=80556
+2026-11-26T02:34:30 WARN [screen] slow partition 344 took 3680ms
+2026-11-26T02:34:33 WARN [screen] slow partition 482 took 2552ms
+2026-11-26T02:34:36 INFO [screen] processed batch 165 rows=49274
+2026-11-26T02:34:39 INFO [screen] partition 953 written rows=20669
+2026-11-26T02:34:42 INFO [screen] processed batch 109 rows=80827
+2026-11-26T02:34:45 WARN [screen] slow partition 524 took 3214ms
+2026-11-26T02:34:48 WARN [screen] slow partition 963 took 1556ms
+2026-11-26T02:34:51 INFO [screen] processed batch 673 rows=20670
+2026-11-26T02:34:54 DEBUG [screen] heartbeat ok lag_ms=3931
+2026-11-26T02:34:57 DEBUG [metrics] gc pause 2357ms
+2026-11-26T02:35:00 DEBUG [screen] schema check ok for partition 552
+2026-11-26T02:35:03 INFO [screen] processed batch 622 rows=62909
+2026-11-26T02:35:06 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:35:09 INFO [screen] partition 933 written rows=32985
+2026-11-26T02:35:12 DEBUG [metrics] gc pause 950ms
+2026-11-26T02:35:15 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:35:18 DEBUG [metrics] gc pause 1487ms
+2026-11-26T02:35:21 DEBUG [screen] heartbeat ok lag_ms=2076
+2026-11-26T02:35:24 DEBUG [screen] heartbeat ok lag_ms=2681
+2026-11-26T02:35:27 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:35:30 DEBUG [screen] schema check ok for partition 236
+2026-11-26T02:35:33 INFO [screen] committed offset 948
+2026-11-26T02:35:36 DEBUG [screen] schema check ok for partition 691
+2026-11-26T02:35:39 INFO [screen] committed offset 621
+2026-11-26T02:35:42 INFO [screen] partition 350 written rows=42136
+2026-11-26T02:35:45 DEBUG [screen] heartbeat ok lag_ms=2073
+2026-11-26T02:35:48 INFO [screen] committed offset 590
+2026-11-26T02:35:51 DEBUG [metrics] gc pause 3594ms
+2026-11-26T02:35:54 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:35:57 DEBUG [screen] schema check ok for partition 270
+2026-11-26T02:36:00 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:36:03 INFO [screen] processed batch 854 rows=57547
+2026-11-26T02:36:06 INFO [screen] committed offset 75
+2026-11-26T02:36:09 DEBUG [screen] schema check ok for partition 926
+2026-11-26T02:36:12 INFO [screen] committed offset 412
+2026-11-26T02:36:15 INFO [screen] partition 122 written rows=45146
+2026-11-26T02:36:18 WARN [screen] slow partition 606 took 2530ms
+2026-11-26T02:36:21 DEBUG [screen] heartbeat ok lag_ms=307
+2026-11-26T02:36:24 WARN [screen] slow partition 973 took 3735ms
+2026-11-26T02:36:27 DEBUG [screen] schema check ok for partition 646
+2026-11-26T02:36:30 DEBUG [screen] schema check ok for partition 297
+2026-11-26T02:36:33 INFO [screen] committed offset 752
+2026-11-26T02:36:36 DEBUG [screen] heartbeat ok lag_ms=2436
+2026-11-26T02:36:39 WARN [screen] slow partition 691 took 1862ms
+2026-11-26T02:36:42 DEBUG [screen] schema check ok for partition 329
+2026-11-26T02:36:45 INFO [screen] partition 968 written rows=13700
+2026-11-26T02:36:48 INFO [screen] partition 506 written rows=45710
+2026-11-26T02:36:51 DEBUG [screen] schema check ok for partition 293
+2026-11-26T02:36:54 WARN [screen] slow partition 776 took 3910ms
+2026-11-26T02:36:57 INFO [screen] committed offset 43
+2026-11-26T02:37:00 INFO [screen] partition 589 written rows=81671
+2026-11-26T02:37:03 DEBUG [screen] heartbeat ok lag_ms=683
+2026-11-26T02:37:06 DEBUG [screen] heartbeat ok lag_ms=1998
+2026-11-26T02:37:09 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:37:12 INFO [screen] partition 621 written rows=14909
+2026-11-26T02:37:15 DEBUG [metrics] gc pause 582ms
+2026-11-26T02:37:18 DEBUG [screen] heartbeat ok lag_ms=3440
+2026-11-26T02:37:21 INFO [screen] committed offset 29
+2026-11-26T02:37:24 INFO [screen] processed batch 983 rows=71756
+2026-11-26T02:37:27 DEBUG [metrics] gc pause 3414ms
+2026-11-26T02:37:30 INFO [screen] processed batch 379 rows=27626
+2026-11-26T02:37:33 DEBUG [screen] schema check ok for partition 750
+2026-11-26T02:37:36 INFO [screen] committed offset 851
+2026-11-26T02:37:39 DEBUG [screen] heartbeat ok lag_ms=1825
+2026-11-26T02:37:42 DEBUG [screen] schema check ok for partition 506
+2026-11-26T02:37:45 INFO [screen] committed offset 286
+2026-11-26T02:37:48 WARN [screen] slow partition 823 took 3053ms
+2026-11-26T02:37:51 DEBUG [metrics] gc pause 1344ms
+2026-11-26T02:37:54 INFO [screen] committed offset 520
+2026-11-26T02:37:57 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:38:00 DEBUG [screen] heartbeat ok lag_ms=3659
+2026-11-26T02:38:03 INFO [screen] processed batch 444 rows=14164
+2026-11-26T02:38:06 WARN [screen] slow partition 195 took 2712ms
+2026-11-26T02:38:09 INFO [screen] processed batch 972 rows=84164
+2026-11-26T02:38:12 INFO [screen] processed batch 252 rows=18940
+2026-11-26T02:38:15 DEBUG [screen] schema check ok for partition 894
+2026-11-26T02:38:18 DEBUG [metrics] gc pause 625ms
+2026-11-26T02:38:21 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:38:24 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:38:27 DEBUG [screen] heartbeat ok lag_ms=3515
+2026-11-26T02:38:30 DEBUG [metrics] gc pause 280ms
+2026-11-26T02:38:33 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:38:36 INFO [screen] committed offset 40
+2026-11-26T02:38:39 INFO [screen] partition 629 written rows=50845
+2026-11-26T02:38:42 DEBUG [metrics] gc pause 1988ms
+2026-11-26T02:38:45 INFO [screen] committed offset 899
+2026-11-26T02:38:48 DEBUG [metrics] gc pause 2741ms
+2026-11-26T02:38:51 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:38:54 WARN [screen] slow partition 557 took 1215ms
+2026-11-26T02:38:57 DEBUG [screen] heartbeat ok lag_ms=3949
+2026-11-26T02:39:00 INFO [screen] partition 430 written rows=59611
+2026-11-26T02:39:03 DEBUG [metrics] gc pause 479ms
+2026-11-26T02:39:06 INFO [screen] committed offset 476
+2026-11-26T02:39:09 DEBUG [screen] heartbeat ok lag_ms=2891
+2026-11-26T02:39:12 INFO [screen] committed offset 793
+2026-11-26T02:39:15 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:39:18 DEBUG [metrics] gc pause 1102ms
+2026-11-26T02:39:21 DEBUG [metrics] gc pause 254ms
+2026-11-26T02:39:24 WARN [screen] slow partition 268 took 1305ms
+2026-11-26T02:39:27 DEBUG [screen] schema check ok for partition 401
+2026-11-26T02:39:30 DEBUG [screen] schema check ok for partition 267
+2026-11-26T02:39:33 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:39:36 INFO [screen] processed batch 316 rows=59672
+2026-11-26T02:39:39 DEBUG [metrics] gc pause 2200ms
+2026-11-26T02:39:42 DEBUG [metrics] gc pause 456ms
+2026-11-26T02:39:45 WARN [screen] slow partition 133 took 2215ms
+2026-11-26T02:39:48 INFO [screen] processed batch 974 rows=3767
+2026-11-26T02:39:51 DEBUG [screen] schema check ok for partition 93
+2026-11-26T02:39:54 WARN [screen] slow partition 786 took 264ms
+2026-11-26T02:39:57 INFO [screen] processed batch 532 rows=28585
+2026-11-26T02:40:00 DEBUG [metrics] gc pause 1625ms
+2026-11-26T02:40:03 DEBUG [metrics] gc pause 3735ms
+2026-11-26T02:40:06 WARN [screen] slow partition 340 took 888ms
+2026-11-26T02:40:09 DEBUG [metrics] gc pause 152ms
+2026-11-26T02:40:12 INFO [screen] processed batch 774 rows=70016
+2026-11-26T02:40:15 DEBUG [screen] schema check ok for partition 811
+2026-11-26T02:40:18 INFO [screen] committed offset 290
+2026-11-26T02:40:21 DEBUG [metrics] gc pause 143ms
+2026-11-26T02:40:24 INFO [screen] partition 768 written rows=17206
+2026-11-26T02:40:27 DEBUG [screen] schema check ok for partition 672
+2026-11-26T02:40:30 INFO [screen] partition 883 written rows=12130
+2026-11-26T02:40:33 DEBUG [screen] heartbeat ok lag_ms=87
+2026-11-26T02:40:36 INFO [screen] processed batch 761 rows=72001
+2026-11-26T02:40:39 INFO [screen] committed offset 98
+2026-11-26T02:40:42 DEBUG [screen] schema check ok for partition 199
+2026-11-26T02:40:45 INFO [screen] partition 804 written rows=43431
+2026-11-26T02:40:48 INFO [screen] processed batch 310 rows=36920
+2026-11-26T02:40:51 DEBUG [metrics] gc pause 3975ms
+2026-11-26T02:40:54 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:40:57 DEBUG [screen] heartbeat ok lag_ms=2302
+2026-11-26T02:41:00 INFO [screen] partition 495 written rows=38279
+2026-11-26T02:41:03 DEBUG [metrics] gc pause 2040ms
+2026-11-26T02:41:06 DEBUG [screen] schema check ok for partition 975
+2026-11-26T02:41:09 DEBUG [screen] heartbeat ok lag_ms=2371
+2026-11-26T02:41:12 INFO [screen] processed batch 407 rows=31423
+2026-11-26T02:41:15 WARN [screen] slow partition 489 took 451ms
+2026-11-26T02:41:18 INFO [screen] partition 341 written rows=19844
+2026-11-26T02:41:21 DEBUG [screen] heartbeat ok lag_ms=698
+2026-11-26T02:41:24 DEBUG [metrics] gc pause 2435ms
+2026-11-26T02:41:27 DEBUG [metrics] gc pause 1656ms
+2026-11-26T02:41:30 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:41:33 DEBUG [metrics] gc pause 1037ms
+2026-11-26T02:41:36 DEBUG [screen] schema check ok for partition 319
+2026-11-26T02:41:39 INFO [screen] committed offset 38
+2026-11-26T02:41:42 DEBUG [screen] schema check ok for partition 893
+2026-11-26T02:41:45 DEBUG [metrics] gc pause 3260ms
+2026-11-26T02:41:48 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:41:51 DEBUG [metrics] gc pause 2908ms
+2026-11-26T02:41:54 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:41:57 DEBUG [screen] heartbeat ok lag_ms=1748
+2026-11-26T02:42:00 DEBUG [screen] heartbeat ok lag_ms=3105
+2026-11-26T02:42:03 INFO [screen] processed batch 166 rows=69149
+2026-11-26T02:42:06 DEBUG [screen] heartbeat ok lag_ms=1797
+2026-11-26T02:42:09 DEBUG [screen] heartbeat ok lag_ms=2033
+2026-11-26T02:42:12 INFO [screen] committed offset 642
+2026-11-26T02:42:15 INFO [screen] committed offset 767
+2026-11-26T02:42:18 DEBUG [screen] schema check ok for partition 10
+2026-11-26T02:42:21 DEBUG [screen] schema check ok for partition 302
+2026-11-26T02:42:24 WARN [screen] slow partition 630 took 2314ms
+2026-11-26T02:42:27 INFO [screen] committed offset 145
+2026-11-26T02:42:30 DEBUG [metrics] gc pause 3904ms
+2026-11-26T02:42:33 WARN [screen] slow partition 532 took 1034ms
+2026-11-26T02:42:36 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:42:39 WARN [screen] slow partition 950 took 677ms
+2026-11-26T02:42:42 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:42:45 INFO [screen] committed offset 154
+2026-11-26T02:42:48 INFO [screen] processed batch 320 rows=25598
+2026-11-26T02:42:51 DEBUG [screen] heartbeat ok lag_ms=1360
+2026-11-26T02:42:54 DEBUG [screen] heartbeat ok lag_ms=1924
+2026-11-26T02:42:57 INFO [screen] committed offset 69
+2026-11-26T02:43:00 DEBUG [metrics] gc pause 62ms
+2026-11-26T02:43:03 DEBUG [metrics] gc pause 3366ms
+2026-11-26T02:43:06 DEBUG [screen] schema check ok for partition 599
+2026-11-26T02:43:09 DEBUG [screen] schema check ok for partition 957
+2026-11-26T02:43:12 DEBUG [metrics] gc pause 629ms
+2026-11-26T02:43:15 DEBUG [screen] heartbeat ok lag_ms=1151
+2026-11-26T02:43:18 INFO [screen] committed offset 270
+2026-11-26T02:43:21 INFO [screen] committed offset 817
+2026-11-26T02:43:24 DEBUG [screen] schema check ok for partition 339
+2026-11-26T02:43:27 INFO [screen] partition 990 written rows=81725
+2026-11-26T02:43:30 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:43:33 DEBUG [metrics] gc pause 3812ms
+2026-11-26T02:43:36 INFO [screen] committed offset 147
+2026-11-26T02:43:39 INFO [screen] processed batch 332 rows=11195
+2026-11-26T02:43:42 INFO [screen] processed batch 141 rows=68070
+2026-11-26T02:43:45 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:43:48 WARN [screen] slow partition 310 took 3117ms
+2026-11-26T02:43:51 DEBUG [screen] heartbeat ok lag_ms=1615
+2026-11-26T02:43:54 DEBUG [screen] schema check ok for partition 793
+2026-11-26T02:43:57 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:44:00 WARN [screen] slow partition 544 took 3622ms
+2026-11-26T02:44:03 DEBUG [metrics] gc pause 3877ms
+2026-11-26T02:44:06 INFO [screen] partition 729 written rows=19728
+2026-11-26T02:44:09 DEBUG [screen] schema check ok for partition 574
+2026-11-26T02:44:12 INFO [screen] partition 702 written rows=16760
+2026-11-26T02:44:15 DEBUG [screen] schema check ok for partition 668
+2026-11-26T02:44:18 INFO [screen] processed batch 887 rows=48931
+2026-11-26T02:44:21 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:44:24 DEBUG [screen] schema check ok for partition 219
+2026-11-26T02:44:27 DEBUG [metrics] gc pause 738ms
+2026-11-26T02:44:30 INFO [screen] processed batch 201 rows=58944
+2026-11-26T02:44:33 DEBUG [metrics] gc pause 1276ms
+2026-11-26T02:44:36 WARN [screen] slow partition 97 took 3756ms
+2026-11-26T02:44:39 INFO [screen] partition 515 written rows=2703
+2026-11-26T02:44:42 INFO [screen] partition 35 written rows=85832
+2026-11-26T02:44:45 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:44:48 INFO [screen] partition 281 written rows=82955
+2026-11-26T02:44:51 INFO [screen] processed batch 884 rows=62709
+2026-11-26T02:44:54 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:44:57 DEBUG [screen] heartbeat ok lag_ms=123
+2026-11-26T02:45:00 INFO [screen] committed offset 723
+2026-11-26T02:45:03 INFO [screen] committed offset 85
+2026-11-26T02:45:06 DEBUG [screen] heartbeat ok lag_ms=2616
+2026-11-26T02:45:09 INFO [screen] processed batch 322 rows=13776
+2026-11-26T02:45:12 INFO [screen] partition 874 written rows=26451
+2026-11-26T02:45:15 INFO [screen] processed batch 341 rows=89079
+2026-11-26T02:45:18 WARN [screen] slow partition 920 took 3714ms
+2026-11-26T02:45:21 WARN [screen] slow partition 529 took 3857ms
+2026-11-26T02:45:24 DEBUG [screen] schema check ok for partition 427
+2026-11-26T02:45:27 INFO [screen] processed batch 67 rows=26289
+2026-11-26T02:45:30 INFO [screen] committed offset 747
+2026-11-26T02:45:33 INFO [screen] committed offset 455
+2026-11-26T02:45:36 DEBUG [metrics] gc pause 1681ms
+2026-11-26T02:45:39 INFO [screen] committed offset 651
+2026-11-26T02:45:42 INFO [screen] partition 575 written rows=46964
+2026-11-26T02:45:45 WARN [screen] slow partition 478 took 3429ms
+2026-11-26T02:45:48 DEBUG [screen] heartbeat ok lag_ms=366
+2026-11-26T02:45:51 DEBUG [screen] heartbeat ok lag_ms=752
+2026-11-26T02:45:54 DEBUG [screen] heartbeat ok lag_ms=2426
+2026-11-26T02:45:57 INFO [screen] processed batch 786 rows=23195
+2026-11-26T02:46:00 INFO [screen] processed batch 223 rows=84616
+2026-11-26T02:46:03 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:46:06 DEBUG [metrics] gc pause 1276ms
+2026-11-26T02:46:09 INFO [screen] processed batch 389 rows=38627
+2026-11-26T02:46:12 INFO [screen] partition 144 written rows=75060
+2026-11-26T02:46:15 DEBUG [screen] schema check ok for partition 232
+2026-11-26T02:46:18 DEBUG [metrics] gc pause 1067ms
+2026-11-26T02:46:21 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:46:24 WARN [screen] slow partition 593 took 1433ms
+2026-11-26T02:46:27 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:46:30 INFO [screen] committed offset 38
+2026-11-26T02:46:33 INFO [screen] committed offset 551
+2026-11-26T02:46:36 DEBUG [screen] schema check ok for partition 356
+2026-11-26T02:46:39 INFO [screen] partition 213 written rows=45850
+2026-11-26T02:46:42 INFO [screen] partition 93 written rows=68275
+2026-11-26T02:46:45 DEBUG [metrics] gc pause 1920ms
+2026-11-26T02:46:48 INFO [screen] partition 33 written rows=16112
+2026-11-26T02:46:51 INFO [screen] committed offset 487
+2026-11-26T02:46:54 WARN [screen] slow partition 382 took 1552ms
+2026-11-26T02:46:57 INFO [screen] processed batch 331 rows=14711
+2026-11-26T02:47:00 WARN [screen] slow partition 891 took 655ms
+2026-11-26T02:47:03 DEBUG [screen] schema check ok for partition 487
+2026-11-26T02:47:06 DEBUG [screen] heartbeat ok lag_ms=1259
+2026-11-26T02:47:09 INFO [screen] committed offset 479
+2026-11-26T02:47:12 INFO [screen] processed batch 450 rows=81820
+2026-11-26T02:47:15 DEBUG [screen] schema check ok for partition 749
+2026-11-26T02:47:18 DEBUG [metrics] gc pause 2466ms
+2026-11-26T02:47:21 WARN [screen] slow partition 495 took 1648ms
+2026-11-26T02:47:24 INFO [screen] partition 42 written rows=31710
+2026-11-26T02:47:27 DEBUG [screen] heartbeat ok lag_ms=3175
+2026-11-26T02:47:30 INFO [screen] partition 977 written rows=76692
+2026-11-26T02:47:33 INFO [screen] processed batch 168 rows=68135
+2026-11-26T02:47:36 INFO [screen] partition 908 written rows=79230
+2026-11-26T02:47:39 DEBUG [metrics] gc pause 3084ms
+2026-11-26T02:47:42 INFO [screen] committed offset 134
+2026-11-26T02:47:45 INFO [screen] processed batch 994 rows=12848
+2026-11-26T02:47:48 INFO [screen] committed offset 821
+2026-11-26T02:47:51 DEBUG [screen] schema check ok for partition 170
+2026-11-26T02:47:54 INFO [screen] committed offset 206
+2026-11-26T02:47:57 INFO [screen] partition 83 written rows=25195
+2026-11-26T02:48:00 DEBUG [metrics] gc pause 2971ms
+2026-11-26T02:48:03 DEBUG [metrics] gc pause 3468ms
+2026-11-26T02:48:06 WARN [screen] slow partition 6 took 657ms
+2026-11-26T02:48:09 WARN [screen] slow partition 103 took 2257ms
+2026-11-26T02:48:12 DEBUG [screen] schema check ok for partition 716
+2026-11-26T02:48:15 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:48:18 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:48:21 DEBUG [screen] heartbeat ok lag_ms=1308
+2026-11-26T02:48:24 INFO [screen] committed offset 410
+2026-11-26T02:48:27 INFO [screen] partition 840 written rows=89440
+2026-11-26T02:48:30 DEBUG [screen] schema check ok for partition 612
+2026-11-26T02:48:33 DEBUG [screen] heartbeat ok lag_ms=2748
+2026-11-26T02:48:36 INFO [screen] processed batch 228 rows=80760
+2026-11-26T02:48:39 DEBUG [metrics] gc pause 1397ms
+2026-11-26T02:48:42 INFO [screen] processed batch 626 rows=79534
+2026-11-26T02:48:45 DEBUG [screen] schema check ok for partition 937
+2026-11-26T02:48:48 DEBUG [metrics] gc pause 774ms
+2026-11-26T02:48:51 INFO [screen] processed batch 217 rows=40575
+2026-11-26T02:48:54 DEBUG [screen] heartbeat ok lag_ms=2683
+2026-11-26T02:48:57 INFO [screen] committed offset 436
+2026-11-26T02:49:00 INFO [screen] partition 397 written rows=89509
+2026-11-26T02:49:03 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:49:06 DEBUG [screen] schema check ok for partition 184
+2026-11-26T02:49:09 DEBUG [screen] heartbeat ok lag_ms=1423
+2026-11-26T02:49:12 DEBUG [screen] heartbeat ok lag_ms=3296
+2026-11-26T02:49:15 INFO [screen] processed batch 165 rows=42815
+2026-11-26T02:49:18 DEBUG [screen] schema check ok for partition 703
+2026-11-26T02:49:21 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:49:24 DEBUG [screen] schema check ok for partition 790
+2026-11-26T02:49:27 DEBUG [screen] schema check ok for partition 265
+2026-11-26T02:49:30 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:49:33 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:49:36 WARN [screen] slow partition 115 took 1741ms
+2026-11-26T02:49:39 DEBUG [screen] schema check ok for partition 892
+2026-11-26T02:49:42 INFO [screen] committed offset 8
+2026-11-26T02:49:45 INFO [screen] partition 203 written rows=68488
+2026-11-26T02:49:48 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:49:51 INFO [screen] partition 41 written rows=16931
+2026-11-26T02:49:54 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:49:57 WARN [screen] slow partition 259 took 1387ms
+2026-11-26T02:50:00 INFO [screen] partition 786 written rows=4084
+2026-11-26T02:50:03 INFO [screen] partition 184 written rows=39435
+2026-11-26T02:50:06 DEBUG [screen] schema check ok for partition 18
+2026-11-26T02:50:09 INFO [screen] partition 652 written rows=5668
+2026-11-26T02:50:12 DEBUG [screen] heartbeat ok lag_ms=2181
+2026-11-26T02:50:15 DEBUG [screen] schema check ok for partition 255
+2026-11-26T02:50:18 DEBUG [screen] heartbeat ok lag_ms=2597
+2026-11-26T02:50:21 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:50:24 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:50:27 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:50:30 WARN [screen] slow partition 40 took 2500ms
+2026-11-26T02:50:33 DEBUG [screen] heartbeat ok lag_ms=2976
+2026-11-26T02:50:36 DEBUG [screen] heartbeat ok lag_ms=3073
+2026-11-26T02:50:39 INFO [screen] partition 433 written rows=53525
+2026-11-26T02:50:42 INFO [screen] committed offset 974
+2026-11-26T02:50:45 DEBUG [screen] heartbeat ok lag_ms=3958
+2026-11-26T02:50:48 DEBUG [screen] heartbeat ok lag_ms=2343
+2026-11-26T02:50:51 INFO [screen] partition 311 written rows=81685
+2026-11-26T02:50:54 DEBUG [metrics] gc pause 1537ms
+2026-11-26T02:50:57 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:51:00 INFO [screen] committed offset 284
+2026-11-26T02:51:03 INFO [screen] processed batch 620 rows=53254
+2026-11-26T02:51:06 INFO [screen] committed offset 695
+2026-11-26T02:51:09 INFO [screen] processed batch 417 rows=28149
+2026-11-26T02:51:12 DEBUG [screen] schema check ok for partition 673
+2026-11-26T02:51:15 INFO [screen] partition 474 written rows=79522
+2026-11-26T02:51:18 WARN [screen] slow partition 100 took 925ms
+2026-11-26T02:51:21 INFO [screen] processed batch 727 rows=43547
+2026-11-26T02:51:24 DEBUG [screen] heartbeat ok lag_ms=2987
+2026-11-26T02:51:27 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:51:30 WARN [screen] slow partition 555 took 1953ms
+2026-11-26T02:51:33 INFO [screen] processed batch 352 rows=45642
+2026-11-26T02:51:36 WARN [screen] slow partition 843 took 626ms
+2026-11-26T02:51:39 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:51:42 INFO [screen] committed offset 690
+2026-11-26T02:51:45 DEBUG [screen] schema check ok for partition 34
+2026-11-26T02:51:48 DEBUG [screen] heartbeat ok lag_ms=2304
+2026-11-26T02:51:51 WARN [screen] slow partition 86 took 3068ms
+2026-11-26T02:51:54 WARN [screen] slow partition 312 took 3080ms
+2026-11-26T02:51:57 WARN [screen] slow partition 463 took 1919ms
+2026-11-26T02:52:00 INFO [screen] processed batch 160 rows=82902
+2026-11-26T02:52:03 INFO [screen] committed offset 640
+2026-11-26T02:52:06 DEBUG [screen] schema check ok for partition 426
+2026-11-26T02:52:09 INFO [screen] partition 570 written rows=65324
+2026-11-26T02:52:12 DEBUG [screen] schema check ok for partition 944
+2026-11-26T02:52:15 DEBUG [screen] schema check ok for partition 622
+2026-11-26T02:52:18 DEBUG [screen] schema check ok for partition 224
+2026-11-26T02:52:21 INFO [screen] partition 183 written rows=21855
+2026-11-26T02:52:24 DEBUG [screen] schema check ok for partition 564
+2026-11-26T02:52:27 DEBUG [metrics] gc pause 1147ms
+2026-11-26T02:52:30 WARN [screen] slow partition 789 took 2586ms
+2026-11-26T02:52:33 DEBUG [screen] heartbeat ok lag_ms=3125
+2026-11-26T02:52:36 WARN [screen] slow partition 515 took 2186ms
+2026-11-26T02:52:39 DEBUG [screen] schema check ok for partition 231
+2026-11-26T02:52:42 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:52:45 INFO [screen] committed offset 410
+2026-11-26T02:52:48 WARN [screen] slow partition 782 took 2692ms
+2026-11-26T02:52:51 INFO [screen] committed offset 700
+2026-11-26T02:52:54 DEBUG [screen] schema check ok for partition 998
+2026-11-26T02:52:57 DEBUG [metrics] gc pause 2539ms
+2026-11-26T02:53:00 DEBUG [metrics] gc pause 2544ms
+2026-11-26T02:53:03 DEBUG [screen] heartbeat ok lag_ms=3003
+2026-11-26T02:53:06 DEBUG [screen] schema check ok for partition 969
+2026-11-26T02:53:09 DEBUG [metrics] gc pause 2567ms
+2026-11-26T02:53:12 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:53:15 WARN [screen] slow partition 24 took 3623ms
+2026-11-26T02:53:18 DEBUG [screen] schema check ok for partition 566
+2026-11-26T02:53:21 DEBUG [metrics] gc pause 1880ms
+2026-11-26T02:53:24 WARN [screen] slow partition 741 took 722ms
+2026-11-26T02:53:27 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:53:30 INFO [screen] committed offset 301
+2026-11-26T02:53:33 INFO [screen] processed batch 212 rows=76707
+2026-11-26T02:53:36 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:53:39 DEBUG [metrics] gc pause 3989ms
+2026-11-26T02:53:42 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:53:45 WARN [screen] slow partition 894 took 1007ms
+2026-11-26T02:53:48 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:53:51 INFO [screen] processed batch 699 rows=89719
+2026-11-26T02:53:54 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:53:57 DEBUG [screen] schema check ok for partition 981
+2026-11-26T02:54:00 DEBUG [screen] heartbeat ok lag_ms=2655
+2026-11-26T02:54:03 INFO [screen] processed batch 450 rows=64020
+2026-11-26T02:54:06 INFO [screen] processed batch 300 rows=53218
+2026-11-26T02:54:09 INFO [screen] processed batch 373 rows=53354
+2026-11-26T02:54:12 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:54:15 INFO [screen] committed offset 868
+2026-11-26T02:54:18 DEBUG [screen] heartbeat ok lag_ms=1506
+2026-11-26T02:54:21 DEBUG [screen] schema check ok for partition 673
+2026-11-26T02:54:24 DEBUG [metrics] gc pause 865ms
+2026-11-26T02:54:27 INFO [screen] partition 100 written rows=44257
+2026-11-26T02:54:30 DEBUG [screen] heartbeat ok lag_ms=3087
+2026-11-26T02:54:33 DEBUG [metrics] gc pause 1407ms
+2026-11-26T02:54:36 INFO [screen] partition 706 written rows=59284
+2026-11-26T02:54:39 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:54:42 INFO [screen] partition 609 written rows=5685
+2026-11-26T02:54:45 INFO [screen] committed offset 152
+2026-11-26T02:54:48 INFO [screen] processed batch 227 rows=49608
+2026-11-26T02:54:51 WARN [screen] slow partition 731 took 1261ms
+2026-11-26T02:54:54 INFO [screen] committed offset 582
+2026-11-26T02:54:57 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:55:00 INFO [screen] partition 159 written rows=17849
+2026-11-26T02:55:03 INFO [screen] partition 880 written rows=51361
+2026-11-26T02:55:06 DEBUG [metrics] gc pause 2393ms
+2026-11-26T02:55:09 INFO [screen] partition 152 written rows=77576
+2026-11-26T02:55:12 INFO [screen] partition 373 written rows=67662
+2026-11-26T02:55:15 DEBUG [screen] schema check ok for partition 489
+2026-11-26T02:55:18 INFO [screen] committed offset 996
+2026-11-26T02:55:21 INFO [screen] committed offset 602
+2026-11-26T02:55:24 WARN [screen] slow partition 388 took 2660ms
+2026-11-26T02:55:27 INFO [screen] committed offset 892
+2026-11-26T02:55:30 INFO [screen] committed offset 496
+2026-11-26T02:55:33 DEBUG [screen] heartbeat ok lag_ms=1271
+2026-11-26T02:55:36 DEBUG [metrics] gc pause 1144ms
+2026-11-26T02:55:39 DEBUG [screen] heartbeat ok lag_ms=1465
+2026-11-26T02:55:42 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:55:45 INFO [screen] processed batch 861 rows=69697
+2026-11-26T02:55:48 DEBUG [metrics] gc pause 1494ms
+2026-11-26T02:55:51 INFO [screen] processed batch 409 rows=83103
+2026-11-26T02:55:54 WARN [screen] slow partition 520 took 1116ms
+2026-11-26T02:55:57 DEBUG [screen] heartbeat ok lag_ms=1834
+2026-11-26T02:56:00 DEBUG [metrics] gc pause 3270ms
+2026-11-26T02:56:03 INFO [screen] committed offset 707
+2026-11-26T02:56:06 DEBUG [metrics] gc pause 731ms
+2026-11-26T02:56:09 INFO [screen] processed batch 624 rows=35834
+2026-11-26T02:56:12 INFO [screen] partition 94 written rows=25905
+2026-11-26T02:56:15 DEBUG [screen] heartbeat ok lag_ms=2145
+2026-11-26T02:56:18 INFO [screen] partition 63 written rows=28227
+2026-11-26T02:56:21 DEBUG [metrics] gc pause 1959ms
+2026-11-26T02:56:24 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:56:27 INFO [screen] processed batch 327 rows=84087
+2026-11-26T02:56:30 DEBUG [metrics] gc pause 1815ms
+2026-11-26T02:56:33 DEBUG [screen] heartbeat ok lag_ms=414
+2026-11-26T02:56:36 DEBUG [metrics] gc pause 1233ms
+2026-11-26T02:56:39 INFO [screen] processed batch 596 rows=57328
+2026-11-26T02:56:42 DEBUG [screen] heartbeat ok lag_ms=3189
+2026-11-26T02:56:45 DEBUG [metrics] gc pause 2521ms
+2026-11-26T02:56:48 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:56:51 DEBUG [screen] schema check ok for partition 616
+2026-11-26T02:56:54 INFO [screen] committed offset 337
+2026-11-26T02:56:57 INFO [screen] partition 975 written rows=85578
+2026-11-26T02:57:00 INFO [screen] partition 889 written rows=70755
+2026-11-26T02:57:03 WARN [screen] slow partition 282 took 2303ms
+2026-11-26T02:57:06 INFO [screen] partition 641 written rows=58677
+2026-11-26T02:57:09 INFO [screen] committed offset 500
+2026-11-26T02:57:12 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:57:15 DEBUG [screen] heartbeat ok lag_ms=2761
+2026-11-26T02:57:18 INFO [screen] partition 97 written rows=59090
+2026-11-26T02:57:21 INFO [screen] committed offset 199
+2026-11-26T02:57:24 DEBUG [metrics] gc pause 2060ms
+2026-11-26T02:57:27 INFO [screen] partition 328 written rows=70520
+2026-11-26T02:57:30 DEBUG [screen] heartbeat ok lag_ms=3804
+2026-11-26T02:57:33 DEBUG [metrics] gc pause 638ms
+2026-11-26T02:57:36 WARN [screen] slow partition 161 took 3144ms
+2026-11-26T02:57:39 DEBUG [screen] schema check ok for partition 805
+2026-11-26T02:57:42 INFO [screen] committed offset 625
+2026-11-26T02:57:45 WARN [screen] slow partition 980 took 1945ms
+2026-11-26T02:57:48 DEBUG [screen] schema check ok for partition 799
+2026-11-26T02:57:51 INFO [screen] partition 484 written rows=40795
+2026-11-26T02:57:54 INFO [screen] committed offset 314
+2026-11-26T02:57:57 WARN [screen] slow partition 850 took 1847ms
+2026-11-26T02:58:00 INFO [screen] partition 436 written rows=74831
+2026-11-26T02:58:03 DEBUG [screen] schema check ok for partition 6
+2026-11-26T02:58:06 DEBUG [screen] schema check ok for partition 363
+2026-11-26T02:58:09 INFO [screen] committed offset 999
+2026-11-26T02:58:12 INFO [screen] partition 20 written rows=27504
+2026-11-26T02:58:15 INFO [screen] partition 302 written rows=49952
+2026-11-26T02:58:18 WARN [screen] slow partition 438 took 1339ms
+2026-11-26T02:58:21 DEBUG [metrics] gc pause 2534ms
+2026-11-26T02:58:24 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:58:27 DEBUG [screen] heartbeat ok lag_ms=1338
+2026-11-26T02:58:30 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:58:33 INFO [screen] processed batch 800 rows=87431
+2026-11-26T02:58:36 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:58:39 DEBUG [screen] schema check ok for partition 61
+2026-11-26T02:58:42 WARN [screen] slow partition 283 took 1518ms
+2026-11-26T02:58:45 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:58:48 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:58:51 DEBUG [screen] schema check ok for partition 845
+2026-11-26T02:58:54 INFO [screen] committed offset 604
+2026-11-26T02:58:57 DEBUG [metrics] gc pause 1800ms
+2026-11-26T02:59:00 DEBUG [metrics] gc pause 2243ms
+2026-11-26T02:59:03 INFO [screen] partition 571 written rows=70602
+2026-11-26T02:59:06 INFO [screen] partition 707 written rows=3864
+2026-11-26T02:59:09 DEBUG [screen] heartbeat ok lag_ms=3925
+2026-11-26T02:59:12 WARN [screen] slow partition 927 took 3065ms
+2026-11-26T02:59:15 DEBUG [metrics] gc pause 1923ms
+2026-11-26T02:59:18 DEBUG [metrics] gc pause 1369ms
+2026-11-26T02:59:21 DEBUG [metrics] gc pause 1050ms
+2026-11-26T02:59:24 INFO [screen] processed batch 144 rows=16622
+2026-11-26T02:59:27 DEBUG [screen] schema check ok for partition 438
+2026-11-26T02:59:30 INFO [scheduler] lease renewed for AML_SCREEN
+2026-11-26T02:59:33 INFO [screen] processed batch 935 rows=68143
+2026-11-26T02:59:36 INFO [screen] processed batch 580 rows=58305
+2026-11-26T02:59:39 WARN [screen] slow partition 810 took 2020ms
+2026-11-26T02:59:42 INFO [screen] partition 589 written rows=44745
+2026-11-26T02:59:45 DEBUG [screen] heartbeat ok lag_ms=2320
+2026-11-26T02:59:48 ERROR [screen] OSError: [Errno 28] No space left on device: '/tmp/nw_stage/AML_SCREEN/part-0042.parquet'
+2026-11-26T02:59:51 ERROR [screen] df /tmp on sim-etl-04: 100% used (49.9G/50G)
+2026-11-26T02:59:54 FATAL [screen] step failed: OSError

@@ -1,0 +1,43 @@
+{
+  "auto_threshold": 0.9,
+  "gate_threshold": 0.7,
+  "action_map": {
+    "LATE_UPSTREAM_FILE": "EXTEND_FILE_WAIT",
+    "DISK_FULL": "CLEAR_TEMP_SPACE",
+    "DB_TIMEOUT": "RERUN_FROM_CHECKPOINT",
+    "DATA_QUALITY_REJECT": "NONE",
+    "CODE_OR_CONFIG_BUG": "NONE",
+    "UNKNOWN": "NONE"
+  },
+  "allowlist": {
+    "EXTEND_FILE_WAIT": {
+      "auto_allowed": true,
+      "max_extra_wait_minutes": 60
+    },
+    "CLEAR_TEMP_SPACE": {
+      "auto_allowed": false
+    },
+    "RERUN_FROM_CHECKPOINT": {
+      "auto_allowed": false
+    }
+  },
+  "always_escalate_classes": [
+    "UNKNOWN",
+    "CODE_OR_CONFIG_BUG"
+  ],
+  "confirm_phrases": {
+    "ANY": [
+      "haan confirm",
+      "confirm kar do"
+    ],
+    "RERUN_FROM_CHECKPOINT": [
+      "confirm rerun"
+    ],
+    "EXTEND_FILE_WAIT": [
+      "confirm wait"
+    ],
+    "CLEAR_TEMP_SPACE": [
+      "confirm clear"
+    ]
+  }
+}

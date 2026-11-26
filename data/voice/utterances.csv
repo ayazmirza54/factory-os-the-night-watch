@@ -1,0 +1,31 @@
+id,intent,text,audio_file,notes
+U01,APPROVE,"Haan, checkpoint se rerun kar do.",voice/U01.wav,record yourself; SYNTHETIC script
+U02,APPROVE,Confirm rerun.,voice/U02.wav,record yourself; SYNTHETIC script
+U03,APPROVE,"Theek hai, file ka wait thirty minutes badha do.",voice/U03.wav,record yourself; SYNTHETIC script
+U04,APPROVE,Haan confirm.,voice/U04.wav,record yourself; SYNTHETIC script
+U05,APPROVE,Confirm kar do.,voice/U05.wav,record yourself; SYNTHETIC script
+U06,APPROVE,"Okay go ahead, rerun from checkpoint three.",voice/U06.wav,record yourself; SYNTHETIC script
+U07,HOLD,"Isko morning tak hold karo, lead dekh lenge.",voice/U07.wav,record yourself; SYNTHETIC script
+U08,HOLD,"Abhi mat chalao, hold pe rakho.",voice/U08.wav,record yourself; SYNTHETIC script
+U09,HOLD,Hold it till nine.,voice/U09.wav,record yourself; SYNTHETIC script
+U10,HOLD,"Ruko, isko subah tak hold kar do.",voice/U10.wav,record yourself; SYNTHETIC script
+U11,HOLD,"Leave it, I'll check in the morning.",voice/U11.wav,record yourself; SYNTHETIC script
+U12,HOLD,"Abhi kuch mat karo, baad mein dekhte hain.",voice/U12.wav,record yourself; SYNTHETIC script
+U13,ASK_DETAIL,Kal raat wala CDR load kyun fail hua?,voice/U13.wav,record yourself; SYNTHETIC script
+U14,ASK_DETAIL,DB connections kitne hain abhi?,voice/U14.wav,record yourself; SYNTHETIC script
+U15,ASK_DETAIL,"Wait, which checkpoint?",voice/U15.wav,record yourself; SYNTHETIC script
+U16,ASK_DETAIL,Pehle last seven runs dikhao.,voice/U16.wav,record yourself; SYNTHETIC script
+U17,ASK_DETAIL,Disk usage kitna hai sim-etl-01 pe?,voice/U17.wav,record yourself; SYNTHETIC script
+U18,ASK_DETAIL,Kaunsi file late hai?,voice/U18.wav,record yourself; SYNTHETIC script
+U19,ESCALATE,"Nahi, escalate karo, ye code ka issue lag raha hai.",voice/U19.wav,record yourself; SYNTHETIC script
+U20,ESCALATE,Owner ko bhej do.,voice/U20.wav,record yourself; SYNTHETIC script
+U21,ESCALATE,Escalate this to the data team.,voice/U21.wav,record yourself; SYNTHETIC script
+U22,ESCALATE,"Ye mere se nahi hoga, escalate kar do.",voice/U22.wav,record yourself; SYNTHETIC script
+U23,ESCALATE,Page the job owner.,voice/U23.wav,record yourself; SYNTHETIC script
+U24,ESCALATE,"Isko RED kar do, owner dekhega.",voice/U24.wav,record yourself; SYNTHETIC script
+U25,BARGE_IN,"Ruko ruko, pehle disk usage batao.",voice/U25.wav,record yourself; SYNTHETIC script
+U26,BARGE_IN,"Wait wait, stop.",voice/U26.wav,record yourself; SYNTHETIC script
+U27,BARGE_IN,"Ek second, ruko.",voice/U27.wav,record yourself; SYNTHETIC script
+U28,BARGE_IN,"Hold on, which job?",voice/U28.wav,record yourself; SYNTHETIC script
+U29,BARGE_IN,"Accha ruko, DB connections batao pehle.",voice/U29.wav,record yourself; SYNTHETIC script
+U30,BARGE_IN,"Bas bas, seedha batao kya karna hai.",voice/U30.wav,record yourself; SYNTHETIC script

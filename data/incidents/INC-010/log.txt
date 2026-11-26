@@ -1,0 +1,593 @@
+2026-11-26T02:30:00 INFO [aggregate] partition 404 written rows=29866
+2026-11-26T02:30:03 INFO [aggregate] processed batch 311 rows=2587
+2026-11-26T02:30:06 INFO [aggregate] committed offset 200
+2026-11-26T02:30:09 DEBUG [metrics] gc pause 1753ms
+2026-11-26T02:30:12 INFO [aggregate] partition 939 written rows=28605
+2026-11-26T02:30:15 DEBUG [aggregate] heartbeat ok lag_ms=1092
+2026-11-26T02:30:18 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:30:21 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:30:24 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:30:27 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:30:30 WARN [aggregate] slow partition 872 took 3919ms
+2026-11-26T02:30:33 INFO [aggregate] partition 591 written rows=74212
+2026-11-26T02:30:36 WARN [aggregate] slow partition 647 took 1342ms
+2026-11-26T02:30:39 INFO [aggregate] committed offset 684
+2026-11-26T02:30:42 INFO [aggregate] partition 826 written rows=78837
+2026-11-26T02:30:45 DEBUG [metrics] gc pause 1782ms
+2026-11-26T02:30:48 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:30:51 INFO [aggregate] partition 511 written rows=54046
+2026-11-26T02:30:54 INFO [aggregate] partition 821 written rows=34769
+2026-11-26T02:30:57 INFO [aggregate] committed offset 569
+2026-11-26T02:31:00 DEBUG [metrics] gc pause 1906ms
+2026-11-26T02:31:03 INFO [aggregate] committed offset 949
+2026-11-26T02:31:06 WARN [aggregate] slow partition 423 took 1722ms
+2026-11-26T02:31:09 WARN [aggregate] slow partition 307 took 998ms
+2026-11-26T02:31:12 INFO [aggregate] committed offset 639
+2026-11-26T02:31:15 DEBUG [aggregate] heartbeat ok lag_ms=3798
+2026-11-26T02:31:18 INFO [aggregate] processed batch 447 rows=54205
+2026-11-26T02:31:21 DEBUG [aggregate] schema check ok for partition 158
+2026-11-26T02:31:24 INFO [aggregate] processed batch 342 rows=49546
+2026-11-26T02:31:27 INFO [aggregate] partition 242 written rows=64769
+2026-11-26T02:31:30 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:31:33 DEBUG [metrics] gc pause 3484ms
+2026-11-26T02:31:36 DEBUG [metrics] gc pause 2505ms
+2026-11-26T02:31:39 INFO [aggregate] committed offset 345
+2026-11-26T02:31:42 WARN [aggregate] slow partition 608 took 3499ms
+2026-11-26T02:31:45 DEBUG [aggregate] heartbeat ok lag_ms=342
+2026-11-26T02:31:48 INFO [aggregate] processed batch 154 rows=71827
+2026-11-26T02:31:51 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:31:54 INFO [aggregate] committed offset 53
+2026-11-26T02:31:57 INFO [aggregate] committed offset 34
+2026-11-26T02:32:00 WARN [aggregate] slow partition 696 took 2733ms
+2026-11-26T02:32:03 DEBUG [aggregate] heartbeat ok lag_ms=3662
+2026-11-26T02:32:06 INFO [aggregate] partition 339 written rows=14103
+2026-11-26T02:32:09 DEBUG [aggregate] heartbeat ok lag_ms=5
+2026-11-26T02:32:12 DEBUG [metrics] gc pause 3679ms
+2026-11-26T02:32:15 DEBUG [aggregate] schema check ok for partition 844
+2026-11-26T02:32:18 INFO [aggregate] partition 608 written rows=39198
+2026-11-26T02:32:21 DEBUG [aggregate] heartbeat ok lag_ms=1170
+2026-11-26T02:32:24 INFO [aggregate] committed offset 67
+2026-11-26T02:32:27 INFO [aggregate] partition 162 written rows=85340
+2026-11-26T02:32:30 DEBUG [aggregate] heartbeat ok lag_ms=921
+2026-11-26T02:32:33 INFO [aggregate] partition 33 written rows=52562
+2026-11-26T02:32:36 WARN [aggregate] slow partition 681 took 2851ms
+2026-11-26T02:32:39 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:32:42 INFO [aggregate] partition 301 written rows=86654
+2026-11-26T02:32:45 DEBUG [aggregate] schema check ok for partition 429
+2026-11-26T02:32:48 INFO [aggregate] partition 683 written rows=43809
+2026-11-26T02:32:51 DEBUG [metrics] gc pause 2885ms
+2026-11-26T02:32:54 INFO [aggregate] committed offset 38
+2026-11-26T02:32:57 DEBUG [aggregate] heartbeat ok lag_ms=1843
+2026-11-26T02:33:00 INFO [aggregate] committed offset 153
+2026-11-26T02:33:03 WARN [aggregate] slow partition 705 took 2377ms
+2026-11-26T02:33:06 DEBUG [metrics] gc pause 1788ms
+2026-11-26T02:33:09 DEBUG [aggregate] schema check ok for partition 126
+2026-11-26T02:33:12 INFO [aggregate] partition 960 written rows=28495
+2026-11-26T02:33:15 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:33:18 INFO [aggregate] committed offset 401
+2026-11-26T02:33:21 DEBUG [aggregate] heartbeat ok lag_ms=3450
+2026-11-26T02:33:24 INFO [aggregate] partition 399 written rows=25453
+2026-11-26T02:33:27 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:33:30 DEBUG [aggregate] schema check ok for partition 803
+2026-11-26T02:33:33 INFO [aggregate] committed offset 836
+2026-11-26T02:33:36 DEBUG [aggregate] schema check ok for partition 675
+2026-11-26T02:33:39 INFO [aggregate] committed offset 8
+2026-11-26T02:33:42 INFO [aggregate] partition 426 written rows=13218
+2026-11-26T02:33:45 WARN [aggregate] slow partition 152 took 3626ms
+2026-11-26T02:33:48 INFO [aggregate] committed offset 246
+2026-11-26T02:33:51 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:33:54 DEBUG [metrics] gc pause 1716ms
+2026-11-26T02:33:57 INFO [aggregate] processed batch 790 rows=2209
+2026-11-26T02:34:00 WARN [aggregate] slow partition 729 took 3282ms
+2026-11-26T02:34:03 WARN [aggregate] slow partition 346 took 433ms
+2026-11-26T02:34:06 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:34:09 DEBUG [metrics] gc pause 2791ms
+2026-11-26T02:34:12 INFO [aggregate] partition 544 written rows=52208
+2026-11-26T02:34:15 DEBUG [metrics] gc pause 1868ms
+2026-11-26T02:34:18 INFO [aggregate] partition 552 written rows=60826
+2026-11-26T02:34:21 INFO [aggregate] partition 341 written rows=3348
+2026-11-26T02:34:24 DEBUG [aggregate] heartbeat ok lag_ms=3810
+2026-11-26T02:34:27 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:34:30 DEBUG [metrics] gc pause 3424ms
+2026-11-26T02:34:33 DEBUG [metrics] gc pause 1234ms
+2026-11-26T02:34:36 INFO [aggregate] processed batch 837 rows=31077
+2026-11-26T02:34:39 INFO [aggregate] partition 405 written rows=35782
+2026-11-26T02:34:42 DEBUG [metrics] gc pause 3904ms
+2026-11-26T02:34:45 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:34:48 DEBUG [aggregate] schema check ok for partition 49
+2026-11-26T02:34:51 INFO [aggregate] partition 549 written rows=72636
+2026-11-26T02:34:54 DEBUG [aggregate] schema check ok for partition 17
+2026-11-26T02:34:57 INFO [aggregate] partition 788 written rows=79675
+2026-11-26T02:35:00 INFO [aggregate] processed batch 509 rows=77044
+2026-11-26T02:35:03 INFO [aggregate] partition 799 written rows=16187
+2026-11-26T02:35:06 DEBUG [metrics] gc pause 2301ms
+2026-11-26T02:35:09 WARN [aggregate] slow partition 182 took 2692ms
+2026-11-26T02:35:12 DEBUG [metrics] gc pause 331ms
+2026-11-26T02:35:15 WARN [aggregate] slow partition 663 took 3882ms
+2026-11-26T02:35:18 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:35:21 INFO [aggregate] partition 174 written rows=87174
+2026-11-26T02:35:24 INFO [aggregate] partition 426 written rows=22215
+2026-11-26T02:35:27 DEBUG [aggregate] schema check ok for partition 209
+2026-11-26T02:35:30 DEBUG [aggregate] heartbeat ok lag_ms=1272
+2026-11-26T02:35:33 DEBUG [aggregate] heartbeat ok lag_ms=3581
+2026-11-26T02:35:36 DEBUG [aggregate] heartbeat ok lag_ms=3910
+2026-11-26T02:35:39 DEBUG [metrics] gc pause 3958ms
+2026-11-26T02:35:42 INFO [aggregate] committed offset 117
+2026-11-26T02:35:45 DEBUG [aggregate] heartbeat ok lag_ms=1910
+2026-11-26T02:35:48 DEBUG [aggregate] heartbeat ok lag_ms=2521
+2026-11-26T02:35:51 INFO [aggregate] partition 805 written rows=11914
+2026-11-26T02:35:54 DEBUG [aggregate] heartbeat ok lag_ms=1593
+2026-11-26T02:35:57 DEBUG [metrics] gc pause 2975ms
+2026-11-26T02:36:00 INFO [aggregate] processed batch 933 rows=82309
+2026-11-26T02:36:03 DEBUG [aggregate] heartbeat ok lag_ms=602
+2026-11-26T02:36:06 WARN [aggregate] slow partition 165 took 3344ms
+2026-11-26T02:36:09 DEBUG [metrics] gc pause 1444ms
+2026-11-26T02:36:12 INFO [aggregate] processed batch 349 rows=52023
+2026-11-26T02:36:15 DEBUG [aggregate] schema check ok for partition 107
+2026-11-26T02:36:18 DEBUG [aggregate] schema check ok for partition 218
+2026-11-26T02:36:21 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:36:24 DEBUG [aggregate] heartbeat ok lag_ms=3423
+2026-11-26T02:36:27 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:36:30 WARN [aggregate] slow partition 658 took 820ms
+2026-11-26T02:36:33 INFO [aggregate] processed batch 38 rows=60363
+2026-11-26T02:36:36 INFO [aggregate] processed batch 585 rows=47585
+2026-11-26T02:36:39 WARN [aggregate] slow partition 665 took 1707ms
+2026-11-26T02:36:42 INFO [aggregate] processed batch 993 rows=42309
+2026-11-26T02:36:45 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:36:48 DEBUG [aggregate] heartbeat ok lag_ms=2304
+2026-11-26T02:36:51 DEBUG [aggregate] heartbeat ok lag_ms=1944
+2026-11-26T02:36:54 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:36:57 WARN [aggregate] slow partition 123 took 3326ms
+2026-11-26T02:37:00 INFO [aggregate] processed batch 806 rows=84634
+2026-11-26T02:37:03 DEBUG [metrics] gc pause 3372ms
+2026-11-26T02:37:06 DEBUG [aggregate] schema check ok for partition 301
+2026-11-26T02:37:09 DEBUG [aggregate] heartbeat ok lag_ms=2728
+2026-11-26T02:37:12 INFO [aggregate] committed offset 713
+2026-11-26T02:37:15 DEBUG [aggregate] schema check ok for partition 157
+2026-11-26T02:37:18 DEBUG [aggregate] schema check ok for partition 77
+2026-11-26T02:37:21 DEBUG [aggregate] heartbeat ok lag_ms=3030
+2026-11-26T02:37:24 INFO [aggregate] partition 417 written rows=3979
+2026-11-26T02:37:27 INFO [aggregate] partition 336 written rows=25218
+2026-11-26T02:37:30 DEBUG [aggregate] heartbeat ok lag_ms=3820
+2026-11-26T02:37:33 DEBUG [aggregate] heartbeat ok lag_ms=394
+2026-11-26T02:37:36 INFO [aggregate] partition 787 written rows=44749
+2026-11-26T02:37:39 DEBUG [aggregate] heartbeat ok lag_ms=874
+2026-11-26T02:37:42 DEBUG [aggregate] heartbeat ok lag_ms=1137
+2026-11-26T02:37:45 INFO [aggregate] partition 862 written rows=73116
+2026-11-26T02:37:48 DEBUG [aggregate] heartbeat ok lag_ms=3835
+2026-11-26T02:37:51 INFO [aggregate] partition 929 written rows=73399
+2026-11-26T02:37:54 INFO [aggregate] partition 103 written rows=53907
+2026-11-26T02:37:57 INFO [aggregate] processed batch 320 rows=56072
+2026-11-26T02:38:00 WARN [aggregate] slow partition 276 took 565ms
+2026-11-26T02:38:03 DEBUG [aggregate] heartbeat ok lag_ms=21
+2026-11-26T02:38:06 DEBUG [aggregate] heartbeat ok lag_ms=179
+2026-11-26T02:38:09 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:38:12 DEBUG [aggregate] heartbeat ok lag_ms=2425
+2026-11-26T02:38:15 DEBUG [metrics] gc pause 694ms
+2026-11-26T02:38:18 INFO [aggregate] committed offset 665
+2026-11-26T02:38:21 DEBUG [aggregate] heartbeat ok lag_ms=1931
+2026-11-26T02:38:24 DEBUG [metrics] gc pause 698ms
+2026-11-26T02:38:27 DEBUG [metrics] gc pause 2796ms
+2026-11-26T02:38:30 INFO [aggregate] partition 591 written rows=25582
+2026-11-26T02:38:33 DEBUG [metrics] gc pause 869ms
+2026-11-26T02:38:36 DEBUG [aggregate] schema check ok for partition 198
+2026-11-26T02:38:39 WARN [aggregate] slow partition 140 took 3993ms
+2026-11-26T02:38:42 DEBUG [aggregate] schema check ok for partition 933
+2026-11-26T02:38:45 INFO [aggregate] partition 256 written rows=81790
+2026-11-26T02:38:48 DEBUG [aggregate] heartbeat ok lag_ms=1049
+2026-11-26T02:38:51 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:38:54 DEBUG [metrics] gc pause 2836ms
+2026-11-26T02:38:57 INFO [aggregate] committed offset 591
+2026-11-26T02:39:00 DEBUG [aggregate] heartbeat ok lag_ms=1024
+2026-11-26T02:39:03 INFO [aggregate] committed offset 729
+2026-11-26T02:39:06 DEBUG [metrics] gc pause 3000ms
+2026-11-26T02:39:09 DEBUG [aggregate] heartbeat ok lag_ms=549
+2026-11-26T02:39:12 DEBUG [metrics] gc pause 2358ms
+2026-11-26T02:39:15 INFO [aggregate] processed batch 668 rows=28551
+2026-11-26T02:39:18 DEBUG [aggregate] heartbeat ok lag_ms=1698
+2026-11-26T02:39:21 DEBUG [aggregate] heartbeat ok lag_ms=1836
+2026-11-26T02:39:24 INFO [aggregate] committed offset 151
+2026-11-26T02:39:27 DEBUG [aggregate] heartbeat ok lag_ms=1336
+2026-11-26T02:39:30 DEBUG [aggregate] schema check ok for partition 388
+2026-11-26T02:39:33 INFO [aggregate] partition 455 written rows=87916
+2026-11-26T02:39:36 INFO [aggregate] committed offset 212
+2026-11-26T02:39:39 DEBUG [metrics] gc pause 3519ms
+2026-11-26T02:39:42 DEBUG [metrics] gc pause 3892ms
+2026-11-26T02:39:45 INFO [aggregate] partition 448 written rows=7413
+2026-11-26T02:39:48 INFO [aggregate] processed batch 444 rows=61762
+2026-11-26T02:39:51 INFO [aggregate] processed batch 801 rows=8810
+2026-11-26T02:39:54 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:39:57 DEBUG [aggregate] schema check ok for partition 114
+2026-11-26T02:40:00 INFO [aggregate] partition 287 written rows=24207
+2026-11-26T02:40:03 INFO [aggregate] processed batch 485 rows=70414
+2026-11-26T02:40:06 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:40:09 DEBUG [metrics] gc pause 2824ms
+2026-11-26T02:40:12 INFO [aggregate] partition 860 written rows=63499
+2026-11-26T02:40:15 DEBUG [aggregate] schema check ok for partition 277
+2026-11-26T02:40:18 DEBUG [metrics] gc pause 75ms
+2026-11-26T02:40:21 DEBUG [metrics] gc pause 1580ms
+2026-11-26T02:40:24 DEBUG [metrics] gc pause 2092ms
+2026-11-26T02:40:27 INFO [aggregate] committed offset 113
+2026-11-26T02:40:30 WARN [aggregate] slow partition 535 took 2830ms
+2026-11-26T02:40:33 DEBUG [aggregate] heartbeat ok lag_ms=2120
+2026-11-26T02:40:36 INFO [aggregate] partition 765 written rows=53915
+2026-11-26T02:40:39 DEBUG [aggregate] heartbeat ok lag_ms=993
+2026-11-26T02:40:42 INFO [aggregate] partition 259 written rows=33020
+2026-11-26T02:40:45 INFO [aggregate] committed offset 643
+2026-11-26T02:40:48 INFO [aggregate] processed batch 153 rows=3565
+2026-11-26T02:40:51 DEBUG [aggregate] schema check ok for partition 582
+2026-11-26T02:40:54 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:40:57 INFO [aggregate] partition 739 written rows=56685
+2026-11-26T02:41:00 INFO [aggregate] partition 601 written rows=27144
+2026-11-26T02:41:03 DEBUG [aggregate] schema check ok for partition 686
+2026-11-26T02:41:06 WARN [aggregate] slow partition 99 took 1937ms
+2026-11-26T02:41:09 DEBUG [metrics] gc pause 1335ms
+2026-11-26T02:41:12 INFO [aggregate] processed batch 879 rows=45059
+2026-11-26T02:41:15 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:41:18 WARN [aggregate] slow partition 505 took 1769ms
+2026-11-26T02:41:21 INFO [aggregate] processed batch 707 rows=10996
+2026-11-26T02:41:24 INFO [aggregate] committed offset 237
+2026-11-26T02:41:27 INFO [aggregate] processed batch 210 rows=62221
+2026-11-26T02:41:30 DEBUG [aggregate] heartbeat ok lag_ms=1812
+2026-11-26T02:41:33 INFO [aggregate] committed offset 227
+2026-11-26T02:41:36 WARN [aggregate] slow partition 100 took 1055ms
+2026-11-26T02:41:39 INFO [aggregate] processed batch 941 rows=78004
+2026-11-26T02:41:42 DEBUG [aggregate] heartbeat ok lag_ms=2416
+2026-11-26T02:41:45 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:41:48 WARN [aggregate] slow partition 946 took 2510ms
+2026-11-26T02:41:51 DEBUG [aggregate] heartbeat ok lag_ms=3245
+2026-11-26T02:41:54 DEBUG [metrics] gc pause 2827ms
+2026-11-26T02:41:57 INFO [aggregate] partition 555 written rows=22893
+2026-11-26T02:42:00 INFO [aggregate] processed batch 949 rows=65166
+2026-11-26T02:42:03 DEBUG [metrics] gc pause 3640ms
+2026-11-26T02:42:06 WARN [aggregate] slow partition 103 took 2068ms
+2026-11-26T02:42:09 DEBUG [metrics] gc pause 1142ms
+2026-11-26T02:42:12 INFO [aggregate] processed batch 438 rows=46738
+2026-11-26T02:42:15 WARN [aggregate] slow partition 772 took 2283ms
+2026-11-26T02:42:18 INFO [aggregate] committed offset 28
+2026-11-26T02:42:21 INFO [aggregate] processed batch 684 rows=37078
+2026-11-26T02:42:24 INFO [aggregate] committed offset 843
+2026-11-26T02:42:27 INFO [aggregate] processed batch 751 rows=24513
+2026-11-26T02:42:30 DEBUG [metrics] gc pause 1213ms
+2026-11-26T02:42:33 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:42:36 DEBUG [metrics] gc pause 133ms
+2026-11-26T02:42:39 DEBUG [aggregate] heartbeat ok lag_ms=1506
+2026-11-26T02:42:42 INFO [aggregate] partition 855 written rows=57599
+2026-11-26T02:42:45 DEBUG [aggregate] heartbeat ok lag_ms=1945
+2026-11-26T02:42:48 DEBUG [aggregate] schema check ok for partition 8
+2026-11-26T02:42:51 INFO [aggregate] processed batch 546 rows=23950
+2026-11-26T02:42:54 DEBUG [aggregate] schema check ok for partition 112
+2026-11-26T02:42:57 INFO [aggregate] committed offset 217
+2026-11-26T02:43:00 DEBUG [aggregate] schema check ok for partition 112
+2026-11-26T02:43:03 INFO [aggregate] committed offset 273
+2026-11-26T02:43:06 WARN [aggregate] slow partition 908 took 649ms
+2026-11-26T02:43:09 DEBUG [metrics] gc pause 1745ms
+2026-11-26T02:43:12 INFO [aggregate] committed offset 626
+2026-11-26T02:43:15 WARN [aggregate] slow partition 267 took 882ms
+2026-11-26T02:43:18 INFO [aggregate] processed batch 201 rows=54191
+2026-11-26T02:43:21 DEBUG [aggregate] schema check ok for partition 792
+2026-11-26T02:43:24 DEBUG [aggregate] heartbeat ok lag_ms=477
+2026-11-26T02:43:27 INFO [aggregate] committed offset 923
+2026-11-26T02:43:30 DEBUG [aggregate] heartbeat ok lag_ms=1621
+2026-11-26T02:43:33 INFO [aggregate] committed offset 55
+2026-11-26T02:43:36 DEBUG [metrics] gc pause 990ms
+2026-11-26T02:43:39 INFO [aggregate] processed batch 521 rows=80547
+2026-11-26T02:43:42 DEBUG [aggregate] heartbeat ok lag_ms=2267
+2026-11-26T02:43:45 DEBUG [aggregate] heartbeat ok lag_ms=2206
+2026-11-26T02:43:48 DEBUG [aggregate] heartbeat ok lag_ms=1365
+2026-11-26T02:43:51 INFO [aggregate] committed offset 848
+2026-11-26T02:43:54 DEBUG [aggregate] schema check ok for partition 503
+2026-11-26T02:43:57 DEBUG [metrics] gc pause 371ms
+2026-11-26T02:44:00 INFO [aggregate] committed offset 640
+2026-11-26T02:44:03 DEBUG [aggregate] schema check ok for partition 739
+2026-11-26T02:44:06 DEBUG [aggregate] heartbeat ok lag_ms=1892
+2026-11-26T02:44:09 INFO [aggregate] committed offset 698
+2026-11-26T02:44:12 WARN [aggregate] slow partition 31 took 3140ms
+2026-11-26T02:44:15 INFO [aggregate] processed batch 799 rows=4581
+2026-11-26T02:44:18 INFO [aggregate] processed batch 884 rows=4977
+2026-11-26T02:44:21 WARN [aggregate] slow partition 169 took 2404ms
+2026-11-26T02:44:24 DEBUG [aggregate] heartbeat ok lag_ms=1974
+2026-11-26T02:44:27 DEBUG [aggregate] heartbeat ok lag_ms=2657
+2026-11-26T02:44:30 WARN [aggregate] slow partition 59 took 3070ms
+2026-11-26T02:44:33 INFO [aggregate] processed batch 737 rows=20631
+2026-11-26T02:44:36 WARN [aggregate] slow partition 389 took 476ms
+2026-11-26T02:44:39 INFO [aggregate] partition 771 written rows=39291
+2026-11-26T02:44:42 INFO [aggregate] committed offset 88
+2026-11-26T02:44:45 INFO [aggregate] committed offset 615
+2026-11-26T02:44:48 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:44:51 DEBUG [aggregate] heartbeat ok lag_ms=3381
+2026-11-26T02:44:54 INFO [aggregate] partition 514 written rows=82481
+2026-11-26T02:44:57 INFO [aggregate] processed batch 322 rows=50734
+2026-11-26T02:45:00 INFO [aggregate] processed batch 520 rows=57975
+2026-11-26T02:45:03 INFO [aggregate] processed batch 46 rows=79539
+2026-11-26T02:45:06 INFO [aggregate] processed batch 678 rows=35247
+2026-11-26T02:45:09 DEBUG [metrics] gc pause 2612ms
+2026-11-26T02:45:12 WARN [aggregate] slow partition 91 took 2970ms
+2026-11-26T02:45:15 INFO [aggregate] partition 543 written rows=20655
+2026-11-26T02:45:18 DEBUG [aggregate] schema check ok for partition 577
+2026-11-26T02:45:21 DEBUG [aggregate] schema check ok for partition 153
+2026-11-26T02:45:24 DEBUG [metrics] gc pause 2713ms
+2026-11-26T02:45:27 INFO [aggregate] processed batch 375 rows=41648
+2026-11-26T02:45:30 INFO [aggregate] committed offset 804
+2026-11-26T02:45:33 INFO [aggregate] processed batch 566 rows=6161
+2026-11-26T02:45:36 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:45:39 DEBUG [metrics] gc pause 3511ms
+2026-11-26T02:45:42 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:45:45 INFO [aggregate] processed batch 791 rows=82841
+2026-11-26T02:45:48 INFO [aggregate] committed offset 129
+2026-11-26T02:45:51 INFO [aggregate] partition 822 written rows=7158
+2026-11-26T02:45:54 DEBUG [aggregate] heartbeat ok lag_ms=1040
+2026-11-26T02:45:57 DEBUG [aggregate] heartbeat ok lag_ms=3753
+2026-11-26T02:46:00 INFO [aggregate] processed batch 268 rows=82995
+2026-11-26T02:46:03 INFO [aggregate] partition 986 written rows=85381
+2026-11-26T02:46:06 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:46:09 DEBUG [metrics] gc pause 2169ms
+2026-11-26T02:46:12 DEBUG [aggregate] heartbeat ok lag_ms=997
+2026-11-26T02:46:15 INFO [aggregate] committed offset 690
+2026-11-26T02:46:18 DEBUG [aggregate] schema check ok for partition 634
+2026-11-26T02:46:21 INFO [aggregate] committed offset 535
+2026-11-26T02:46:24 INFO [aggregate] partition 418 written rows=40005
+2026-11-26T02:46:27 INFO [aggregate] processed batch 249 rows=56023
+2026-11-26T02:46:30 INFO [aggregate] committed offset 378
+2026-11-26T02:46:33 DEBUG [metrics] gc pause 3940ms
+2026-11-26T02:46:36 INFO [aggregate] partition 85 written rows=61550
+2026-11-26T02:46:39 INFO [aggregate] processed batch 842 rows=52142
+2026-11-26T02:46:42 DEBUG [aggregate] schema check ok for partition 161
+2026-11-26T02:46:45 WARN [aggregate] slow partition 776 took 3553ms
+2026-11-26T02:46:48 INFO [aggregate] processed batch 192 rows=53858
+2026-11-26T02:46:51 DEBUG [metrics] gc pause 1516ms
+2026-11-26T02:46:54 WARN [aggregate] slow partition 557 took 1208ms
+2026-11-26T02:46:57 DEBUG [metrics] gc pause 2743ms
+2026-11-26T02:47:00 DEBUG [aggregate] heartbeat ok lag_ms=1265
+2026-11-26T02:47:03 DEBUG [aggregate] schema check ok for partition 812
+2026-11-26T02:47:06 INFO [aggregate] partition 526 written rows=76459
+2026-11-26T02:47:09 INFO [aggregate] processed batch 791 rows=30604
+2026-11-26T02:47:12 DEBUG [aggregate] heartbeat ok lag_ms=2282
+2026-11-26T02:47:15 INFO [aggregate] committed offset 851
+2026-11-26T02:47:18 INFO [aggregate] committed offset 477
+2026-11-26T02:47:21 INFO [aggregate] processed batch 690 rows=45555
+2026-11-26T02:47:24 INFO [aggregate] partition 704 written rows=84765
+2026-11-26T02:47:27 INFO [aggregate] partition 245 written rows=27822
+2026-11-26T02:47:30 DEBUG [metrics] gc pause 800ms
+2026-11-26T02:47:33 INFO [aggregate] partition 602 written rows=42297
+2026-11-26T02:47:36 DEBUG [aggregate] heartbeat ok lag_ms=3309
+2026-11-26T02:47:39 INFO [aggregate] committed offset 826
+2026-11-26T02:47:42 DEBUG [aggregate] heartbeat ok lag_ms=1867
+2026-11-26T02:47:45 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:47:48 INFO [aggregate] processed batch 622 rows=27033
+2026-11-26T02:47:51 DEBUG [aggregate] heartbeat ok lag_ms=815
+2026-11-26T02:47:54 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:47:57 WARN [aggregate] slow partition 232 took 3619ms
+2026-11-26T02:48:00 DEBUG [aggregate] schema check ok for partition 876
+2026-11-26T02:48:03 DEBUG [aggregate] heartbeat ok lag_ms=3765
+2026-11-26T02:48:06 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:48:09 DEBUG [aggregate] heartbeat ok lag_ms=3520
+2026-11-26T02:48:12 DEBUG [aggregate] schema check ok for partition 798
+2026-11-26T02:48:15 INFO [aggregate] processed batch 11 rows=25225
+2026-11-26T02:48:18 INFO [aggregate] processed batch 831 rows=4853
+2026-11-26T02:48:21 DEBUG [aggregate] heartbeat ok lag_ms=463
+2026-11-26T02:48:24 INFO [aggregate] committed offset 858
+2026-11-26T02:48:27 INFO [aggregate] processed batch 251 rows=50452
+2026-11-26T02:48:30 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:48:33 INFO [aggregate] partition 843 written rows=79128
+2026-11-26T02:48:36 DEBUG [aggregate] schema check ok for partition 939
+2026-11-26T02:48:39 DEBUG [metrics] gc pause 2502ms
+2026-11-26T02:48:42 WARN [aggregate] slow partition 138 took 317ms
+2026-11-26T02:48:45 INFO [aggregate] partition 619 written rows=10294
+2026-11-26T02:48:48 DEBUG [aggregate] heartbeat ok lag_ms=2623
+2026-11-26T02:48:51 INFO [aggregate] partition 112 written rows=71677
+2026-11-26T02:48:54 DEBUG [metrics] gc pause 2175ms
+2026-11-26T02:48:57 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:49:00 INFO [aggregate] committed offset 775
+2026-11-26T02:49:03 INFO [aggregate] committed offset 835
+2026-11-26T02:49:06 DEBUG [metrics] gc pause 2076ms
+2026-11-26T02:49:09 INFO [aggregate] committed offset 76
+2026-11-26T02:49:12 INFO [aggregate] partition 344 written rows=45262
+2026-11-26T02:49:15 DEBUG [aggregate] heartbeat ok lag_ms=3829
+2026-11-26T02:49:18 INFO [aggregate] processed batch 713 rows=39528
+2026-11-26T02:49:21 DEBUG [aggregate] schema check ok for partition 964
+2026-11-26T02:49:24 WARN [aggregate] slow partition 646 took 3191ms
+2026-11-26T02:49:27 WARN [aggregate] slow partition 244 took 3837ms
+2026-11-26T02:49:30 DEBUG [aggregate] schema check ok for partition 439
+2026-11-26T02:49:33 INFO [aggregate] processed batch 532 rows=13580
+2026-11-26T02:49:36 INFO [aggregate] committed offset 437
+2026-11-26T02:49:39 INFO [aggregate] processed batch 967 rows=26288
+2026-11-26T02:49:42 INFO [aggregate] processed batch 533 rows=27631
+2026-11-26T02:49:45 DEBUG [aggregate] schema check ok for partition 408
+2026-11-26T02:49:48 INFO [aggregate] processed batch 396 rows=21184
+2026-11-26T02:49:51 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:49:54 DEBUG [metrics] gc pause 3149ms
+2026-11-26T02:49:57 DEBUG [metrics] gc pause 1462ms
+2026-11-26T02:50:00 INFO [aggregate] processed batch 838 rows=57333
+2026-11-26T02:50:03 INFO [aggregate] committed offset 447
+2026-11-26T02:50:06 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:50:09 INFO [aggregate] committed offset 637
+2026-11-26T02:50:12 INFO [aggregate] partition 298 written rows=6287
+2026-11-26T02:50:15 DEBUG [metrics] gc pause 25ms
+2026-11-26T02:50:18 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:50:21 INFO [aggregate] partition 244 written rows=63506
+2026-11-26T02:50:24 INFO [aggregate] committed offset 418
+2026-11-26T02:50:27 DEBUG [metrics] gc pause 2522ms
+2026-11-26T02:50:30 DEBUG [aggregate] heartbeat ok lag_ms=2737
+2026-11-26T02:50:33 WARN [aggregate] slow partition 463 took 2485ms
+2026-11-26T02:50:36 INFO [aggregate] processed batch 520 rows=49266
+2026-11-26T02:50:39 DEBUG [aggregate] heartbeat ok lag_ms=1175
+2026-11-26T02:50:42 INFO [aggregate] committed offset 958
+2026-11-26T02:50:45 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:50:48 INFO [aggregate] committed offset 413
+2026-11-26T02:50:51 DEBUG [aggregate] schema check ok for partition 786
+2026-11-26T02:50:54 DEBUG [aggregate] schema check ok for partition 891
+2026-11-26T02:50:57 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:51:00 INFO [aggregate] committed offset 549
+2026-11-26T02:51:03 DEBUG [aggregate] schema check ok for partition 653
+2026-11-26T02:51:06 INFO [aggregate] committed offset 339
+2026-11-26T02:51:09 INFO [aggregate] partition 22 written rows=66593
+2026-11-26T02:51:12 INFO [aggregate] partition 584 written rows=82105
+2026-11-26T02:51:15 DEBUG [metrics] gc pause 3652ms
+2026-11-26T02:51:18 DEBUG [metrics] gc pause 3442ms
+2026-11-26T02:51:21 DEBUG [metrics] gc pause 3184ms
+2026-11-26T02:51:24 DEBUG [aggregate] schema check ok for partition 414
+2026-11-26T02:51:27 INFO [aggregate] processed batch 418 rows=82555
+2026-11-26T02:51:30 INFO [aggregate] processed batch 572 rows=62994
+2026-11-26T02:51:33 DEBUG [aggregate] schema check ok for partition 656
+2026-11-26T02:51:36 DEBUG [aggregate] schema check ok for partition 996
+2026-11-26T02:51:39 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:51:42 DEBUG [metrics] gc pause 907ms
+2026-11-26T02:51:45 WARN [aggregate] slow partition 687 took 2472ms
+2026-11-26T02:51:48 WARN [aggregate] slow partition 666 took 3685ms
+2026-11-26T02:51:51 INFO [aggregate] committed offset 674
+2026-11-26T02:51:54 INFO [aggregate] processed batch 857 rows=38316
+2026-11-26T02:51:57 INFO [aggregate] processed batch 919 rows=46178
+2026-11-26T02:52:00 DEBUG [aggregate] schema check ok for partition 909
+2026-11-26T02:52:03 INFO [aggregate] committed offset 924
+2026-11-26T02:52:06 DEBUG [aggregate] schema check ok for partition 350
+2026-11-26T02:52:09 INFO [aggregate] committed offset 416
+2026-11-26T02:52:12 WARN [aggregate] slow partition 558 took 605ms
+2026-11-26T02:52:15 DEBUG [aggregate] schema check ok for partition 677
+2026-11-26T02:52:18 DEBUG [aggregate] schema check ok for partition 587
+2026-11-26T02:52:21 DEBUG [aggregate] schema check ok for partition 646
+2026-11-26T02:52:24 DEBUG [metrics] gc pause 1978ms
+2026-11-26T02:52:27 DEBUG [aggregate] schema check ok for partition 101
+2026-11-26T02:52:30 INFO [aggregate] committed offset 785
+2026-11-26T02:52:33 WARN [aggregate] slow partition 586 took 3788ms
+2026-11-26T02:52:36 DEBUG [aggregate] heartbeat ok lag_ms=3188
+2026-11-26T02:52:39 INFO [aggregate] partition 409 written rows=71971
+2026-11-26T02:52:42 DEBUG [metrics] gc pause 3485ms
+2026-11-26T02:52:45 INFO [aggregate] partition 642 written rows=6316
+2026-11-26T02:52:48 INFO [aggregate] processed batch 853 rows=22527
+2026-11-26T02:52:51 DEBUG [metrics] gc pause 2739ms
+2026-11-26T02:52:54 DEBUG [aggregate] schema check ok for partition 615
+2026-11-26T02:52:57 DEBUG [aggregate] schema check ok for partition 65
+2026-11-26T02:53:00 DEBUG [aggregate] schema check ok for partition 516
+2026-11-26T02:53:03 DEBUG [aggregate] heartbeat ok lag_ms=3340
+2026-11-26T02:53:06 WARN [aggregate] slow partition 844 took 201ms
+2026-11-26T02:53:09 DEBUG [aggregate] heartbeat ok lag_ms=234
+2026-11-26T02:53:12 INFO [aggregate] partition 83 written rows=39408
+2026-11-26T02:53:15 DEBUG [aggregate] heartbeat ok lag_ms=227
+2026-11-26T02:53:18 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:53:21 DEBUG [metrics] gc pause 3893ms
+2026-11-26T02:53:24 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:53:27 INFO [aggregate] committed offset 52
+2026-11-26T02:53:30 INFO [aggregate] partition 277 written rows=3204
+2026-11-26T02:53:33 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:53:36 INFO [aggregate] partition 401 written rows=22274
+2026-11-26T02:53:39 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:53:42 DEBUG [aggregate] schema check ok for partition 782
+2026-11-26T02:53:45 INFO [aggregate] committed offset 611
+2026-11-26T02:53:48 INFO [aggregate] processed batch 569 rows=13067
+2026-11-26T02:53:51 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:53:54 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:53:57 INFO [aggregate] processed batch 165 rows=75110
+2026-11-26T02:54:00 DEBUG [aggregate] heartbeat ok lag_ms=98
+2026-11-26T02:54:03 DEBUG [aggregate] schema check ok for partition 960
+2026-11-26T02:54:06 INFO [aggregate] partition 69 written rows=26594
+2026-11-26T02:54:09 DEBUG [metrics] gc pause 370ms
+2026-11-26T02:54:12 INFO [aggregate] committed offset 978
+2026-11-26T02:54:15 INFO [aggregate] committed offset 208
+2026-11-26T02:54:18 DEBUG [aggregate] schema check ok for partition 112
+2026-11-26T02:54:21 DEBUG [aggregate] heartbeat ok lag_ms=844
+2026-11-26T02:54:24 INFO [aggregate] committed offset 695
+2026-11-26T02:54:27 INFO [aggregate] committed offset 1
+2026-11-26T02:54:30 DEBUG [metrics] gc pause 979ms
+2026-11-26T02:54:33 WARN [aggregate] slow partition 136 took 2035ms
+2026-11-26T02:54:36 WARN [aggregate] slow partition 386 took 784ms
+2026-11-26T02:54:39 DEBUG [metrics] gc pause 3656ms
+2026-11-26T02:54:42 INFO [aggregate] partition 315 written rows=35681
+2026-11-26T02:54:45 INFO [aggregate] processed batch 744 rows=23111
+2026-11-26T02:54:48 WARN [aggregate] slow partition 49 took 3544ms
+2026-11-26T02:54:51 DEBUG [aggregate] schema check ok for partition 302
+2026-11-26T02:54:54 DEBUG [aggregate] heartbeat ok lag_ms=1171
+2026-11-26T02:54:57 INFO [aggregate] processed batch 243 rows=60210
+2026-11-26T02:55:00 INFO [aggregate] partition 852 written rows=14318
+2026-11-26T02:55:03 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:55:06 INFO [aggregate] committed offset 927
+2026-11-26T02:55:09 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:55:12 INFO [aggregate] committed offset 77
+2026-11-26T02:55:15 INFO [aggregate] committed offset 655
+2026-11-26T02:55:18 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:55:21 INFO [aggregate] committed offset 105
+2026-11-26T02:55:24 INFO [aggregate] partition 532 written rows=56032
+2026-11-26T02:55:27 WARN [aggregate] slow partition 753 took 3217ms
+2026-11-26T02:55:30 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:55:33 DEBUG [metrics] gc pause 1000ms
+2026-11-26T02:55:36 DEBUG [aggregate] heartbeat ok lag_ms=730
+2026-11-26T02:55:39 WARN [aggregate] slow partition 419 took 1391ms
+2026-11-26T02:55:42 DEBUG [metrics] gc pause 3936ms
+2026-11-26T02:55:45 INFO [aggregate] processed batch 505 rows=78150
+2026-11-26T02:55:48 DEBUG [aggregate] schema check ok for partition 413
+2026-11-26T02:55:51 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:55:54 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:55:57 INFO [aggregate] committed offset 881
+2026-11-26T02:56:00 INFO [aggregate] processed batch 386 rows=71860
+2026-11-26T02:56:03 DEBUG [aggregate] heartbeat ok lag_ms=744
+2026-11-26T02:56:06 DEBUG [metrics] gc pause 1348ms
+2026-11-26T02:56:09 INFO [aggregate] committed offset 89
+2026-11-26T02:56:12 WARN [aggregate] slow partition 16 took 2213ms
+2026-11-26T02:56:15 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:56:18 INFO [aggregate] partition 415 written rows=75636
+2026-11-26T02:56:21 DEBUG [aggregate] heartbeat ok lag_ms=3159
+2026-11-26T02:56:24 INFO [aggregate] committed offset 75
+2026-11-26T02:56:27 WARN [aggregate] slow partition 582 took 3973ms
+2026-11-26T02:56:30 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:56:33 INFO [aggregate] processed batch 571 rows=78415
+2026-11-26T02:56:36 INFO [aggregate] partition 241 written rows=57355
+2026-11-26T02:56:39 INFO [aggregate] partition 803 written rows=72660
+2026-11-26T02:56:42 INFO [aggregate] processed batch 976 rows=21753
+2026-11-26T02:56:45 INFO [aggregate] processed batch 872 rows=44369
+2026-11-26T02:56:48 INFO [aggregate] processed batch 975 rows=80320
+2026-11-26T02:56:51 DEBUG [metrics] gc pause 1779ms
+2026-11-26T02:56:54 INFO [aggregate] partition 520 written rows=39255
+2026-11-26T02:56:57 INFO [aggregate] committed offset 306
+2026-11-26T02:57:00 DEBUG [aggregate] heartbeat ok lag_ms=1166
+2026-11-26T02:57:03 WARN [aggregate] slow partition 463 took 2240ms
+2026-11-26T02:57:06 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:57:09 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:57:12 INFO [aggregate] committed offset 241
+2026-11-26T02:57:15 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:57:18 INFO [aggregate] committed offset 27
+2026-11-26T02:57:21 INFO [aggregate] partition 390 written rows=11222
+2026-11-26T02:57:24 DEBUG [aggregate] heartbeat ok lag_ms=2723
+2026-11-26T02:57:27 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:57:30 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:57:33 DEBUG [aggregate] schema check ok for partition 518
+2026-11-26T02:57:36 INFO [aggregate] committed offset 858
+2026-11-26T02:57:39 DEBUG [metrics] gc pause 3243ms
+2026-11-26T02:57:42 WARN [aggregate] slow partition 698 took 7ms
+2026-11-26T02:57:45 DEBUG [aggregate] schema check ok for partition 659
+2026-11-26T02:57:48 DEBUG [metrics] gc pause 2853ms
+2026-11-26T02:57:51 INFO [aggregate] partition 905 written rows=4918
+2026-11-26T02:57:54 WARN [aggregate] slow partition 774 took 1565ms
+2026-11-26T02:57:57 WARN [aggregate] slow partition 703 took 2336ms
+2026-11-26T02:58:00 INFO [aggregate] processed batch 32 rows=89212
+2026-11-26T02:58:03 INFO [aggregate] committed offset 287
+2026-11-26T02:58:06 WARN [aggregate] slow partition 873 took 1104ms
+2026-11-26T02:58:09 INFO [aggregate] partition 187 written rows=69627
+2026-11-26T02:58:12 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:58:15 INFO [aggregate] committed offset 362
+2026-11-26T02:58:18 INFO [aggregate] committed offset 654
+2026-11-26T02:58:21 INFO [aggregate] committed offset 700
+2026-11-26T02:58:24 INFO [aggregate] partition 809 written rows=52299
+2026-11-26T02:58:27 DEBUG [metrics] gc pause 2242ms
+2026-11-26T02:58:30 DEBUG [aggregate] heartbeat ok lag_ms=678
+2026-11-26T02:58:33 INFO [aggregate] partition 82 written rows=43975
+2026-11-26T02:58:36 WARN [aggregate] slow partition 740 took 733ms
+2026-11-26T02:58:39 WARN [aggregate] slow partition 399 took 3972ms
+2026-11-26T02:58:42 INFO [aggregate] committed offset 414
+2026-11-26T02:58:45 DEBUG [metrics] gc pause 2495ms
+2026-11-26T02:58:48 WARN [aggregate] slow partition 105 took 3529ms
+2026-11-26T02:58:51 DEBUG [aggregate] heartbeat ok lag_ms=1517
+2026-11-26T02:58:54 WARN [aggregate] slow partition 27 took 2010ms
+2026-11-26T02:58:57 INFO [aggregate] partition 980 written rows=51630
+2026-11-26T02:59:00 WARN [aggregate] slow partition 17 took 1317ms
+2026-11-26T02:59:03 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:59:06 INFO [aggregate] partition 230 written rows=1996
+2026-11-26T02:59:09 INFO [aggregate] partition 644 written rows=82681
+2026-11-26T02:59:12 DEBUG [aggregate] heartbeat ok lag_ms=3748
+2026-11-26T02:59:15 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:59:18 ERROR [aggregate] OSError: [Errno 28] No space left on device: '/tmp/nw_stage/BILLING_AGG/part-0021.parquet'
+2026-11-26T02:59:21 ERROR [aggregate] df /tmp on sim-etl-02: 100% used (49.9G/50G)
+2026-11-26T02:59:24 ERROR [load] OperationalError: server closed the connection unexpectedly during COPY to "sim-db-01"
+2026-11-26T02:59:27 FATAL [aggregate] step failed: OSError
+2026-11-26T02:59:30 INFO [aggregate] processed batch 204 rows=69359
+2026-11-26T02:59:33 WARN [aggregate] slow partition 596 took 1107ms
+2026-11-26T02:59:36 INFO [aggregate] processed batch 89 rows=48739

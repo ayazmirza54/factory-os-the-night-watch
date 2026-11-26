@@ -1,0 +1,346 @@
+2026-11-26T02:30:00 DEBUG [metrics] gc pause 1045ms
+2026-11-26T02:30:03 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:30:06 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:30:09 INFO [extract] committed offset 76
+2026-11-26T02:30:12 WARN [extract] slow partition 602 took 2622ms
+2026-11-26T02:30:15 DEBUG [extract] schema check ok for partition 707
+2026-11-26T02:30:18 INFO [extract] partition 204 written rows=51422
+2026-11-26T02:30:21 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:30:24 WARN [extract] slow partition 589 took 2869ms
+2026-11-26T02:30:27 INFO [extract] partition 23 written rows=87275
+2026-11-26T02:30:30 INFO [extract] partition 9 written rows=75177
+2026-11-26T02:30:33 INFO [extract] processed batch 933 rows=80482
+2026-11-26T02:30:36 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:30:39 DEBUG [metrics] gc pause 902ms
+2026-11-26T02:30:42 DEBUG [metrics] gc pause 2781ms
+2026-11-26T02:30:45 INFO [extract] committed offset 644
+2026-11-26T02:30:48 INFO [extract] processed batch 317 rows=58779
+2026-11-26T02:30:51 WARN [extract] slow partition 750 took 374ms
+2026-11-26T02:30:54 INFO [extract] partition 335 written rows=55460
+2026-11-26T02:30:57 DEBUG [metrics] gc pause 3594ms
+2026-11-26T02:31:00 WARN [extract] slow partition 544 took 3746ms
+2026-11-26T02:31:03 INFO [extract] partition 851 written rows=22567
+2026-11-26T02:31:06 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:31:09 WARN [extract] slow partition 824 took 1923ms
+2026-11-26T02:31:12 DEBUG [extract] heartbeat ok lag_ms=3528
+2026-11-26T02:31:15 DEBUG [extract] schema check ok for partition 991
+2026-11-26T02:31:18 DEBUG [extract] heartbeat ok lag_ms=62
+2026-11-26T02:31:21 INFO [extract] partition 550 written rows=17199
+2026-11-26T02:31:24 WARN [extract] slow partition 689 took 1078ms
+2026-11-26T02:31:27 DEBUG [extract] schema check ok for partition 843
+2026-11-26T02:31:30 WARN [extract] slow partition 111 took 962ms
+2026-11-26T02:31:33 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:31:36 WARN [extract] slow partition 938 took 911ms
+2026-11-26T02:31:39 DEBUG [extract] heartbeat ok lag_ms=3729
+2026-11-26T02:31:42 INFO [extract] partition 665 written rows=54516
+2026-11-26T02:31:45 INFO [extract] committed offset 47
+2026-11-26T02:31:48 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:31:51 INFO [extract] committed offset 398
+2026-11-26T02:31:54 DEBUG [extract] schema check ok for partition 602
+2026-11-26T02:31:57 DEBUG [extract] schema check ok for partition 671
+2026-11-26T02:32:00 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:32:03 INFO [extract] partition 34 written rows=49566
+2026-11-26T02:32:06 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:32:09 WARN [extract] slow partition 102 took 2235ms
+2026-11-26T02:32:12 WARN [extract] slow partition 63 took 1135ms
+2026-11-26T02:32:15 DEBUG [metrics] gc pause 3892ms
+2026-11-26T02:32:18 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:32:21 INFO [extract] processed batch 52 rows=44713
+2026-11-26T02:32:24 INFO [extract] committed offset 806
+2026-11-26T02:32:27 DEBUG [extract] heartbeat ok lag_ms=853
+2026-11-26T02:32:30 DEBUG [metrics] gc pause 1350ms
+2026-11-26T02:32:33 INFO [extract] committed offset 808
+2026-11-26T02:32:36 INFO [extract] partition 880 written rows=19964
+2026-11-26T02:32:39 INFO [extract] partition 818 written rows=23871
+2026-11-26T02:32:42 INFO [extract] processed batch 135 rows=2947
+2026-11-26T02:32:45 DEBUG [metrics] gc pause 69ms
+2026-11-26T02:32:48 INFO [extract] committed offset 272
+2026-11-26T02:32:51 DEBUG [extract] schema check ok for partition 539
+2026-11-26T02:32:54 DEBUG [extract] heartbeat ok lag_ms=3191
+2026-11-26T02:32:57 WARN [extract] slow partition 526 took 451ms
+2026-11-26T02:33:00 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:33:03 INFO [extract] processed batch 745 rows=87363
+2026-11-26T02:33:06 INFO [extract] partition 470 written rows=85323
+2026-11-26T02:33:09 INFO [extract] processed batch 63 rows=63781
+2026-11-26T02:33:12 DEBUG [extract] schema check ok for partition 437
+2026-11-26T02:33:15 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:33:18 INFO [extract] committed offset 68
+2026-11-26T02:33:21 WARN [extract] slow partition 391 took 2178ms
+2026-11-26T02:33:24 INFO [extract] partition 465 written rows=67263
+2026-11-26T02:33:27 DEBUG [extract] schema check ok for partition 102
+2026-11-26T02:33:30 DEBUG [metrics] gc pause 3642ms
+2026-11-26T02:33:33 DEBUG [metrics] gc pause 3394ms
+2026-11-26T02:33:36 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:33:39 DEBUG [extract] heartbeat ok lag_ms=1285
+2026-11-26T02:33:42 INFO [extract] partition 384 written rows=21006
+2026-11-26T02:33:45 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:33:48 DEBUG [extract] heartbeat ok lag_ms=400
+2026-11-26T02:33:51 WARN [extract] slow partition 832 took 2283ms
+2026-11-26T02:33:54 INFO [extract] processed batch 601 rows=74608
+2026-11-26T02:33:57 WARN [extract] slow partition 687 took 1687ms
+2026-11-26T02:34:00 WARN [extract] slow partition 895 took 3859ms
+2026-11-26T02:34:03 DEBUG [extract] schema check ok for partition 889
+2026-11-26T02:34:06 INFO [extract] partition 615 written rows=41953
+2026-11-26T02:34:09 DEBUG [extract] heartbeat ok lag_ms=876
+2026-11-26T02:34:12 INFO [extract] committed offset 673
+2026-11-26T02:34:15 DEBUG [extract] heartbeat ok lag_ms=1510
+2026-11-26T02:34:18 DEBUG [extract] heartbeat ok lag_ms=2356
+2026-11-26T02:34:21 DEBUG [metrics] gc pause 3466ms
+2026-11-26T02:34:24 INFO [extract] processed batch 624 rows=87223
+2026-11-26T02:34:27 INFO [extract] partition 30 written rows=24647
+2026-11-26T02:34:30 INFO [extract] partition 944 written rows=45541
+2026-11-26T02:34:33 INFO [extract] processed batch 186 rows=19776
+2026-11-26T02:34:36 DEBUG [extract] schema check ok for partition 72
+2026-11-26T02:34:39 INFO [extract] processed batch 94 rows=70531
+2026-11-26T02:34:42 DEBUG [extract] schema check ok for partition 430
+2026-11-26T02:34:45 INFO [extract] committed offset 379
+2026-11-26T02:34:48 WARN [extract] slow partition 796 took 2447ms
+2026-11-26T02:34:51 DEBUG [extract] heartbeat ok lag_ms=642
+2026-11-26T02:34:54 INFO [extract] committed offset 773
+2026-11-26T02:34:57 DEBUG [extract] heartbeat ok lag_ms=2716
+2026-11-26T02:35:00 DEBUG [extract] schema check ok for partition 498
+2026-11-26T02:35:03 DEBUG [extract] schema check ok for partition 280
+2026-11-26T02:35:06 DEBUG [extract] heartbeat ok lag_ms=459
+2026-11-26T02:35:09 INFO [extract] partition 695 written rows=89930
+2026-11-26T02:35:12 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:35:15 INFO [extract] processed batch 226 rows=52807
+2026-11-26T02:35:18 INFO [extract] processed batch 8 rows=27794
+2026-11-26T02:35:21 DEBUG [metrics] gc pause 3135ms
+2026-11-26T02:35:24 INFO [extract] partition 297 written rows=44007
+2026-11-26T02:35:27 INFO [extract] processed batch 510 rows=57446
+2026-11-26T02:35:30 INFO [extract] committed offset 390
+2026-11-26T02:35:33 DEBUG [metrics] gc pause 3418ms
+2026-11-26T02:35:36 WARN [extract] slow partition 74 took 3534ms
+2026-11-26T02:35:39 INFO [extract] processed batch 447 rows=3456
+2026-11-26T02:35:42 DEBUG [extract] heartbeat ok lag_ms=2363
+2026-11-26T02:35:45 DEBUG [extract] schema check ok for partition 588
+2026-11-26T02:35:48 DEBUG [extract] schema check ok for partition 297
+2026-11-26T02:35:51 INFO [extract] processed batch 990 rows=43568
+2026-11-26T02:35:54 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:35:57 DEBUG [extract] schema check ok for partition 865
+2026-11-26T02:36:00 DEBUG [extract] schema check ok for partition 604
+2026-11-26T02:36:03 DEBUG [extract] heartbeat ok lag_ms=3059
+2026-11-26T02:36:06 WARN [extract] slow partition 227 took 3196ms
+2026-11-26T02:36:09 INFO [extract] committed offset 79
+2026-11-26T02:36:12 DEBUG [extract] heartbeat ok lag_ms=799
+2026-11-26T02:36:15 WARN [extract] slow partition 360 took 3343ms
+2026-11-26T02:36:18 INFO [extract] committed offset 242
+2026-11-26T02:36:21 INFO [extract] partition 203 written rows=23740
+2026-11-26T02:36:24 INFO [extract] committed offset 779
+2026-11-26T02:36:27 INFO [extract] committed offset 975
+2026-11-26T02:36:30 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:36:33 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:36:36 WARN [extract] slow partition 885 took 1299ms
+2026-11-26T02:36:39 INFO [extract] committed offset 451
+2026-11-26T02:36:42 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:36:45 INFO [extract] partition 606 written rows=8362
+2026-11-26T02:36:48 DEBUG [extract] heartbeat ok lag_ms=1856
+2026-11-26T02:36:51 INFO [extract] processed batch 59 rows=49331
+2026-11-26T02:36:54 INFO [extract] partition 79 written rows=85497
+2026-11-26T02:36:57 DEBUG [extract] heartbeat ok lag_ms=2081
+2026-11-26T02:37:00 DEBUG [extract] schema check ok for partition 474
+2026-11-26T02:37:03 INFO [extract] processed batch 461 rows=75928
+2026-11-26T02:37:06 DEBUG [metrics] gc pause 1953ms
+2026-11-26T02:37:09 INFO [extract] committed offset 981
+2026-11-26T02:37:12 DEBUG [extract] heartbeat ok lag_ms=2930
+2026-11-26T02:37:15 DEBUG [extract] heartbeat ok lag_ms=711
+2026-11-26T02:37:18 INFO [extract] processed batch 254 rows=58377
+2026-11-26T02:37:21 INFO [extract] committed offset 373
+2026-11-26T02:37:24 INFO [extract] partition 397 written rows=54578
+2026-11-26T02:37:27 WARN [extract] slow partition 696 took 219ms
+2026-11-26T02:37:30 WARN [extract] slow partition 68 took 392ms
+2026-11-26T02:37:33 DEBUG [extract] schema check ok for partition 291
+2026-11-26T02:37:36 INFO [extract] committed offset 342
+2026-11-26T02:37:39 INFO [extract] committed offset 939
+2026-11-26T02:37:42 DEBUG [extract] schema check ok for partition 133
+2026-11-26T02:37:45 DEBUG [extract] heartbeat ok lag_ms=1547
+2026-11-26T02:37:48 WARN [extract] slow partition 833 took 2749ms
+2026-11-26T02:37:51 DEBUG [extract] heartbeat ok lag_ms=1739
+2026-11-26T02:37:54 WARN [extract] slow partition 19 took 1270ms
+2026-11-26T02:37:57 INFO [extract] committed offset 974
+2026-11-26T02:38:00 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:38:03 INFO [extract] committed offset 80
+2026-11-26T02:38:06 DEBUG [extract] heartbeat ok lag_ms=3425
+2026-11-26T02:38:09 INFO [extract] processed batch 678 rows=45140
+2026-11-26T02:38:12 INFO [extract] committed offset 612
+2026-11-26T02:38:15 INFO [extract] committed offset 186
+2026-11-26T02:38:18 INFO [extract] committed offset 739
+2026-11-26T02:38:21 DEBUG [extract] schema check ok for partition 374
+2026-11-26T02:38:24 DEBUG [metrics] gc pause 2505ms
+2026-11-26T02:38:27 INFO [extract] partition 771 written rows=59841
+2026-11-26T02:38:30 DEBUG [metrics] gc pause 3707ms
+2026-11-26T02:38:33 DEBUG [metrics] gc pause 3884ms
+2026-11-26T02:38:36 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:38:39 DEBUG [extract] schema check ok for partition 515
+2026-11-26T02:38:42 INFO [extract] committed offset 837
+2026-11-26T02:38:45 INFO [extract] committed offset 894
+2026-11-26T02:38:48 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:38:51 DEBUG [extract] heartbeat ok lag_ms=3491
+2026-11-26T02:38:54 DEBUG [extract] heartbeat ok lag_ms=3130
+2026-11-26T02:38:57 INFO [extract] committed offset 280
+2026-11-26T02:39:00 INFO [extract] committed offset 851
+2026-11-26T02:39:03 DEBUG [metrics] gc pause 3628ms
+2026-11-26T02:39:06 WARN [extract] slow partition 953 took 1704ms
+2026-11-26T02:39:09 INFO [extract] processed batch 406 rows=66799
+2026-11-26T02:39:12 DEBUG [metrics] gc pause 1540ms
+2026-11-26T02:39:15 DEBUG [metrics] gc pause 3817ms
+2026-11-26T02:39:18 DEBUG [extract] heartbeat ok lag_ms=1378
+2026-11-26T02:39:21 INFO [extract] committed offset 141
+2026-11-26T02:39:24 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:39:27 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:39:30 DEBUG [extract] heartbeat ok lag_ms=888
+2026-11-26T02:39:33 INFO [extract] committed offset 562
+2026-11-26T02:39:36 DEBUG [extract] schema check ok for partition 114
+2026-11-26T02:39:39 INFO [extract] partition 125 written rows=7258
+2026-11-26T02:39:42 DEBUG [extract] schema check ok for partition 655
+2026-11-26T02:39:45 DEBUG [extract] heartbeat ok lag_ms=2449
+2026-11-26T02:39:48 INFO [extract] processed batch 648 rows=68551
+2026-11-26T02:39:51 DEBUG [metrics] gc pause 1198ms
+2026-11-26T02:39:54 DEBUG [extract] schema check ok for partition 2
+2026-11-26T02:39:57 DEBUG [metrics] gc pause 772ms
+2026-11-26T02:40:00 DEBUG [extract] heartbeat ok lag_ms=282
+2026-11-26T02:40:03 INFO [extract] processed batch 400 rows=62621
+2026-11-26T02:40:06 DEBUG [extract] schema check ok for partition 383
+2026-11-26T02:40:09 INFO [extract] processed batch 366 rows=9855
+2026-11-26T02:40:12 DEBUG [metrics] gc pause 2578ms
+2026-11-26T02:40:15 DEBUG [extract] heartbeat ok lag_ms=3016
+2026-11-26T02:40:18 WARN [extract] slow partition 137 took 1448ms
+2026-11-26T02:40:21 WARN [extract] slow partition 834 took 722ms
+2026-11-26T02:40:24 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:40:27 INFO [extract] committed offset 831
+2026-11-26T02:40:30 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:40:33 INFO [extract] processed batch 811 rows=27144
+2026-11-26T02:40:36 INFO [extract] processed batch 324 rows=41642
+2026-11-26T02:40:39 DEBUG [extract] schema check ok for partition 835
+2026-11-26T02:40:42 INFO [extract] partition 38 written rows=85790
+2026-11-26T02:40:45 INFO [extract] partition 366 written rows=7265
+2026-11-26T02:40:48 WARN [extract] slow partition 280 took 3279ms
+2026-11-26T02:40:51 WARN [extract] slow partition 448 took 3049ms
+2026-11-26T02:40:54 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:40:57 INFO [extract] committed offset 509
+2026-11-26T02:41:00 INFO [extract] partition 821 written rows=11828
+2026-11-26T02:41:03 DEBUG [extract] schema check ok for partition 81
+2026-11-26T02:41:06 INFO [extract] committed offset 559
+2026-11-26T02:41:09 DEBUG [extract] heartbeat ok lag_ms=2712
+2026-11-26T02:41:12 INFO [extract] partition 314 written rows=59447
+2026-11-26T02:41:15 DEBUG [extract] schema check ok for partition 171
+2026-11-26T02:41:18 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:41:21 DEBUG [extract] schema check ok for partition 282
+2026-11-26T02:41:24 INFO [extract] processed batch 77 rows=88973
+2026-11-26T02:41:27 DEBUG [extract] schema check ok for partition 373
+2026-11-26T02:41:30 INFO [extract] committed offset 976
+2026-11-26T02:41:33 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:41:36 DEBUG [metrics] gc pause 1505ms
+2026-11-26T02:41:39 WARN [extract] slow partition 393 took 137ms
+2026-11-26T02:41:42 INFO [extract] committed offset 696
+2026-11-26T02:41:45 WARN [extract] slow partition 381 took 3130ms
+2026-11-26T02:41:48 DEBUG [extract] heartbeat ok lag_ms=2173
+2026-11-26T02:41:51 WARN [extract] slow partition 408 took 2665ms
+2026-11-26T02:41:54 INFO [extract] partition 256 written rows=15869
+2026-11-26T02:41:57 INFO [extract] committed offset 512
+2026-11-26T02:42:00 DEBUG [extract] heartbeat ok lag_ms=2888
+2026-11-26T02:42:03 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:42:06 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:42:09 DEBUG [extract] heartbeat ok lag_ms=3685
+2026-11-26T02:42:12 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:42:15 WARN [extract] slow partition 727 took 2257ms
+2026-11-26T02:42:18 INFO [extract] partition 913 written rows=40315
+2026-11-26T02:42:21 INFO [extract] committed offset 729
+2026-11-26T02:42:24 WARN [extract] slow partition 521 took 502ms
+2026-11-26T02:42:27 DEBUG [metrics] gc pause 974ms
+2026-11-26T02:42:30 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:42:33 WARN [extract] slow partition 479 took 536ms
+2026-11-26T02:42:36 DEBUG [extract] heartbeat ok lag_ms=1635
+2026-11-26T02:42:39 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:42:42 DEBUG [extract] schema check ok for partition 844
+2026-11-26T02:42:45 INFO [extract] committed offset 996
+2026-11-26T02:42:48 DEBUG [extract] heartbeat ok lag_ms=2790
+2026-11-26T02:42:51 WARN [extract] slow partition 132 took 2625ms
+2026-11-26T02:42:54 INFO [extract] committed offset 787
+2026-11-26T02:42:57 INFO [extract] processed batch 852 rows=17274
+2026-11-26T02:43:00 INFO [extract] committed offset 312
+2026-11-26T02:43:03 WARN [extract] slow partition 958 took 1422ms
+2026-11-26T02:43:06 INFO [extract] partition 867 written rows=11336
+2026-11-26T02:43:09 DEBUG [metrics] gc pause 1129ms
+2026-11-26T02:43:12 INFO [extract] committed offset 641
+2026-11-26T02:43:15 DEBUG [extract] heartbeat ok lag_ms=695
+2026-11-26T02:43:18 INFO [extract] committed offset 176
+2026-11-26T02:43:21 WARN [extract] slow partition 863 took 173ms
+2026-11-26T02:43:24 INFO [extract] processed batch 84 rows=6958
+2026-11-26T02:43:27 INFO [extract] partition 667 written rows=28631
+2026-11-26T02:43:30 DEBUG [extract] schema check ok for partition 633
+2026-11-26T02:43:33 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:43:36 INFO [extract] partition 658 written rows=40596
+2026-11-26T02:43:39 DEBUG [metrics] gc pause 1223ms
+2026-11-26T02:43:42 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:43:45 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:43:48 DEBUG [metrics] gc pause 593ms
+2026-11-26T02:43:51 WARN [extract] slow partition 883 took 3012ms
+2026-11-26T02:43:54 WARN [extract] slow partition 999 took 540ms
+2026-11-26T02:43:57 WARN [extract] slow partition 528 took 439ms
+2026-11-26T02:44:00 WARN [extract] slow partition 248 took 506ms
+2026-11-26T02:44:03 INFO [extract] partition 461 written rows=33495
+2026-11-26T02:44:06 DEBUG [extract] heartbeat ok lag_ms=3877
+2026-11-26T02:44:09 DEBUG [extract] schema check ok for partition 885
+2026-11-26T02:44:12 DEBUG [metrics] gc pause 3337ms
+2026-11-26T02:44:15 WARN [extract] slow partition 957 took 2958ms
+2026-11-26T02:44:18 WARN [extract] slow partition 195 took 2045ms
+2026-11-26T02:44:21 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:44:24 INFO [extract] processed batch 93 rows=52543
+2026-11-26T02:44:27 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:44:30 WARN [extract] slow partition 50 took 1157ms
+2026-11-26T02:44:33 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:44:36 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:44:39 DEBUG [extract] heartbeat ok lag_ms=3619
+2026-11-26T02:44:42 INFO [extract] partition 745 written rows=48943
+2026-11-26T02:44:45 DEBUG [extract] schema check ok for partition 375
+2026-11-26T02:44:48 INFO [extract] processed batch 584 rows=74638
+2026-11-26T02:44:51 WARN [extract] slow partition 567 took 306ms
+2026-11-26T02:44:54 DEBUG [extract] schema check ok for partition 517
+2026-11-26T02:44:57 INFO [extract] partition 846 written rows=82689
+2026-11-26T02:45:00 DEBUG [extract] heartbeat ok lag_ms=1618
+2026-11-26T02:45:03 WARN [extract] slow partition 814 took 2289ms
+2026-11-26T02:45:06 WARN [extract] slow partition 774 took 820ms
+2026-11-26T02:45:09 DEBUG [extract] schema check ok for partition 513
+2026-11-26T02:45:12 INFO [extract] processed batch 141 rows=44652
+2026-11-26T02:45:15 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:45:18 INFO [extract] committed offset 336
+2026-11-26T02:45:21 INFO [extract] committed offset 403
+2026-11-26T02:45:24 INFO [extract] partition 608 written rows=45089
+2026-11-26T02:45:27 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:45:30 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:45:33 WARN [extract] slow partition 690 took 1711ms
+2026-11-26T02:45:36 INFO [extract] partition 816 written rows=83478
+2026-11-26T02:45:39 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:45:42 DEBUG [metrics] gc pause 2395ms
+2026-11-26T02:45:45 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:45:48 DEBUG [extract] schema check ok for partition 152
+2026-11-26T02:45:51 DEBUG [extract] heartbeat ok lag_ms=1811
+2026-11-26T02:45:54 WARN [extract] slow partition 429 took 1696ms
+2026-11-26T02:45:57 DEBUG [metrics] gc pause 3179ms
+2026-11-26T02:46:00 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:46:03 INFO [extract] committed offset 532
+2026-11-26T02:46:06 WARN [extract] slow partition 679 took 2157ms
+2026-11-26T02:46:09 DEBUG [extract] schema check ok for partition 322
+2026-11-26T02:46:12 WARN [extract] slow partition 560 took 2773ms
+2026-11-26T02:46:15 INFO [extract] partition 625 written rows=64462
+2026-11-26T02:46:18 DEBUG [metrics] gc pause 1227ms
+2026-11-26T02:46:21 DEBUG [metrics] gc pause 3163ms
+2026-11-26T02:46:24 INFO [extract] partition 722 written rows=28168
+2026-11-26T02:46:27 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:46:30 INFO [extract] partition 295 written rows=16974
+2026-11-26T02:46:33 DEBUG [extract] schema check ok for partition 918
+2026-11-26T02:46:36 WARN [extract] slow partition 978 took 1194ms
+2026-11-26T02:46:39 INFO [extract] processed batch 295 rows=11358
+2026-11-26T02:46:42 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:46:45 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:46:48 INFO [extract] partition 956 written rows=74664
+2026-11-26T02:46:51 INFO [extract] partition 141 written rows=15316
+2026-11-26T02:46:54 DEBUG [metrics] gc pause 2748ms
+2026-11-26T02:46:57 DEBUG [metrics] gc pause 220ms
+2026-11-26T02:47:00 WARN [FileWatcher] waiting for /landing/rated_usage/rated_usage_20261126.dat.gz (attempt 23/24)
+2026-11-26T02:47:03 ERROR [FileWatcher] upstream file /landing/rated_usage/rated_usage_20261126.dat.gz not arrived after 120 min; SLA window 02:00 exceeded
+2026-11-26T02:47:06 FATAL [extract] step failed: UpstreamFileMissing(rated_usage)
+2026-11-26T02:47:09 DEBUG [extract] heartbeat ok lag_ms=2943
+2026-11-26T02:47:12 INFO [scheduler] lease renewed for BILLING_AGG
+2026-11-26T02:47:15 INFO [extract] committed offset 417

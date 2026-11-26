@@ -1,0 +1,381 @@
+2026-11-26T02:30:00 DEBUG [rollup] heartbeat ok lag_ms=1998
+2026-11-26T02:30:03 DEBUG [rollup] heartbeat ok lag_ms=2674
+2026-11-26T02:30:06 DEBUG [metrics] gc pause 1278ms
+2026-11-26T02:30:09 DEBUG [rollup] heartbeat ok lag_ms=3114
+2026-11-26T02:30:12 INFO [scheduler] lease renewed for USAGE_ROLLUP
+2026-11-26T02:30:15 INFO [scheduler] lease renewed for USAGE_ROLLUP
+2026-11-26T02:30:18 INFO [scheduler] lease renewed for USAGE_ROLLUP
+2026-11-26T02:30:21 INFO [rollup] partition 544 written rows=67691
+2026-11-26T02:30:24 INFO [rollup] processed batch 347 rows=4969
+2026-11-26T02:30:27 DEBUG [rollup] heartbeat ok lag_ms=2204
+2026-11-26T02:30:30 DEBUG [rollup] heartbeat ok lag_ms=2096
+2026-11-26T02:30:33 DEBUG [metrics] gc pause 2600ms
+2026-11-26T02:30:36 DEBUG [metrics] gc pause 2217ms
+2026-11-26T02:30:39 WARN [rollup] slow partition 928 took 2328ms
+2026-11-26T02:30:42 DEBUG [metrics] gc pause 3187ms
+2026-11-26T02:30:45 INFO [rollup] committed offset 989
+2026-11-26T02:30:48 INFO [scheduler] lease renewed for USAGE_ROLLUP
+2026-11-26T02:30:51 INFO [rollup] partition 436 written rows=75995
+2026-11-26T02:30:54 DEBUG [metrics] gc pause 1008ms
+2026-11-26T02:30:57 DEBUG [rollup] schema check ok for partition 605
+2026-11-26T02:31:00 INFO [rollup] committed offset 249
+2026-11-26T02:31:03 INFO [scheduler] lease renewed for USAGE_ROLLUP
+2026-11-26T02:31:06 DEBUG [rollup] schema check ok for partition 102
+2026-11-26T02:31:09 DEBUG [rollup] schema check ok for partition 819
+2026-11-26T02:31:12 INFO [rollup] committed offset 237
+2026-11-26T02:31:15 DEBUG [rollup] schema check ok for partition 511
+2026-11-26T02:31:18 DEBUG [rollup] heartbeat ok lag_ms=1149
+2026-11-26T02:31:21 DEBUG [rollup] schema check ok for partition 504
+2026-11-26T02:31:24 INFO [rollup] partition 721 written rows=11152
+2026-11-26T02:31:27 INFO [rollup] committed offset 575
+2026-11-26T02:31:30 ERROR [monitor] /tmp on sim-etl-01 at 97% (Errno 28 likely soon)
+2026-11-26T02:31:33 INFO [monitor] tmp reaper freed 12G
+2026-11-26T02:31:36 INFO [rollup] partition 449 written rows=14787
+2026-11-26T02:31:39 INFO [rollup] committed offset 39
+2026-11-26T02:31:42 DEBUG [rollup] schema check ok for partition 132
+2026-11-26T02:31:45 INFO [scheduler] lease renewed for USAGE_ROLLUP
+2026-11-26T02:31:48 DEBUG [rollup] schema check ok for partition 191
+2026-11-26T02:31:51 INFO [scheduler] lease renewed for USAGE_ROLLUP
+2026-11-26T02:31:54 DEBUG [rollup] schema check ok for partition 720
+2026-11-26T02:31:57 DEBUG [metrics] gc pause 3272ms
+2026-11-26T02:32:00 INFO [scheduler] lease renewed for USAGE_ROLLUP
+2026-11-26T02:32:03 DEBUG [rollup] schema check ok for partition 998
+2026-11-26T02:32:06 WARN [rollup] slow partition 656 took 2896ms
+2026-11-26T02:32:09 DEBUG [metrics] gc pause 2335ms
+2026-11-26T02:32:12 INFO [rollup] processed batch 437 rows=48151
+2026-11-26T02:32:15 INFO [scheduler] lease renewed for USAGE_ROLLUP
+2026-11-26T02:32:18 DEBUG [rollup] schema check ok for partition 608
+2026-11-26T02:32:21 DEBUG [metrics] gc pause 1662ms
+2026-11-26T02:32:24 DEBUG [metrics] gc pause 1953ms
+2026-11-26T02:32:27 WARN [rollup] slow partition 427 took 3716ms
+2026-11-26T02:32:30 INFO [rollup] partition 363 written rows=30023
+2026-11-26T02:32:33 INFO [scheduler] lease renewed for USAGE_ROLLUP
+2026-11-26T02:32:36 INFO [scheduler] lease renewed for USAGE_ROLLUP
+2026-11-26T02:32:39 INFO [rollup] committed offset 705
+2026-11-26T02:32:42 WARN [rollup] slow partition 518 took 1700ms
+2026-11-26T02:32:45 DEBUG [rollup] heartbeat ok lag_ms=3740
+2026-11-26T02:32:48 DEBUG [metrics] gc pause 1283ms
+2026-11-26T02:32:51 INFO [rollup] committed offset 195
+2026-11-26T02:32:54 DEBUG [rollup] schema check ok for partition 39
+2026-11-26T02:32:57 INFO [rollup] partition 274 written rows=43519
+2026-11-26T02:33:00 INFO [rollup] committed offset 360
+2026-11-26T02:33:03 INFO [rollup] processed batch 160 rows=16799
+2026-11-26T02:33:06 INFO [rollup] committed offset 633
+2026-11-26T02:33:09 DEBUG [rollup] heartbeat ok lag_ms=3113
+2026-11-26T02:33:12 DEBUG [rollup] heartbeat ok lag_ms=3947
+2026-11-26T02:33:15 DEBUG [metrics] gc pause 858ms
+2026-11-26T02:33:18 INFO [rollup] committed offset 604
+2026-11-26T02:33:21 DEBUG [metrics] gc pause 3361ms
+2026-11-26T02:33:24 INFO [rollup] processed batch 312 rows=29032
+2026-11-26T02:33:27 INFO [rollup] partition 93 written rows=82937
+2026-11-26T02:33:30 DEBUG [rollup] schema check ok for partition 626
+2026-11-26T02:33:33 INFO [rollup] processed batch 525 rows=50194
+2026-11-26T02:33:36 WARN [rollup] slow partition 880 took 67ms
+2026-11-26T02:33:39 DEBUG [rollup] schema check ok for partition 796
+2026-11-26T02:33:42 INFO [scheduler] lease renewed for USAGE_ROLLUP
+2026-11-26T02:33:45 INFO [scheduler] lease renewed for USAGE_ROLLUP
+2026-11-26T02:33:48 DEBUG [metrics] gc pause 967ms
+2026-11-26T02:33:51 INFO [rollup] committed offset 638
+2026-11-26T02:33:54 INFO [rollup] committed offset 693
+2026-11-26T02:33:57 WARN [rollup] slow partition 603 took 748ms
+2026-11-26T02:34:00 WARN [rollup] slow partition 924 took 275ms
+2026-11-26T02:34:03 DEBUG [rollup] schema check ok for partition 383
+2026-11-26T02:34:06 WARN [rollup] slow partition 328 took 1239ms
+2026-11-26T02:34:09 DEBUG [rollup] schema check ok for partition 218
+2026-11-26T02:34:12 DEBUG [rollup] heartbeat ok lag_ms=2812
+2026-11-26T02:34:15 INFO [scheduler] lease renewed for USAGE_ROLLUP
+2026-11-26T02:34:18 WARN [rollup] slow partition 404 took 3574ms
+2026-11-26T02:34:21 WARN [rollup] slow partition 323 took 865ms
+2026-11-26T02:34:24 INFO [rollup] partition 119 written rows=7657
+2026-11-26T02:34:27 DEBUG [rollup] schema check ok for partition 7
+2026-11-26T02:34:30 DEBUG [rollup] schema check ok for partition 951
+2026-11-26T02:34:33 DEBUG [rollup] heartbeat ok lag_ms=3533
+2026-11-26T02:34:36 DEBUG [rollup] heartbeat ok lag_ms=798
+2026-11-26T02:34:39 DEBUG [rollup] heartbeat ok lag_ms=1667
+2026-11-26T02:34:42 INFO [rollup] processed batch 824 rows=22564
+2026-11-26T02:34:45 INFO [rollup] partition 711 written rows=50089
+2026-11-26T02:34:48 INFO [scheduler] lease renewed for USAGE_ROLLUP
+2026-11-26T02:34:51 DEBUG [rollup] heartbeat ok lag_ms=947
+2026-11-26T02:34:54 DEBUG [rollup] schema check ok for partition 888
+2026-11-26T02:34:57 INFO [scheduler] lease renewed for USAGE_ROLLUP
+2026-11-26T02:35:00 WARN [rollup] slow partition 270 took 3221ms
+2026-11-26T02:35:03 INFO [rollup] processed batch 394 rows=73953
+2026-11-26T02:35:06 INFO [rollup] partition 794 written rows=24679
+2026-11-26T02:35:09 INFO [rollup] processed batch 382 rows=26474
+2026-11-26T02:35:12 INFO [rollup] committed offset 833
+2026-11-26T02:35:15 DEBUG [rollup] schema check ok for partition 603
+2026-11-26T02:35:18 INFO [rollup] processed batch 560 rows=16114
+2026-11-26T02:35:21 INFO [scheduler] lease renewed for USAGE_ROLLUP
+2026-11-26T02:35:24 INFO [rollup] processed batch 296 rows=15153
+2026-11-26T02:35:27 INFO [rollup] processed batch 198 rows=55923
+2026-11-26T02:35:30 INFO [rollup] partition 540 written rows=59315
+2026-11-26T02:35:33 WARN [rollup] slow partition 108 took 3289ms
+2026-11-26T02:35:36 DEBUG [rollup] schema check ok for partition 124
+2026-11-26T02:35:39 DEBUG [metrics] gc pause 2513ms
+2026-11-26T02:35:42 INFO [rollup] processed batch 887 rows=22589
+2026-11-26T02:35:45 DEBUG [metrics] gc pause 2465ms
+2026-11-26T02:35:48 INFO [rollup] partition 302 written rows=29239
+2026-11-26T02:35:51 DEBUG [rollup] heartbeat ok lag_ms=352
+2026-11-26T02:35:54 DEBUG [metrics] gc pause 1358ms
+2026-11-26T02:35:57 INFO [scheduler] lease renewed for USAGE_ROLLUP
+2026-11-26T02:36:00 INFO [rollup] processed batch 942 rows=6363
+2026-11-26T02:36:03 INFO [rollup] committed offset 351
+2026-11-26T02:36:06 INFO [scheduler] lease renewed for USAGE_ROLLUP
+2026-11-26T02:36:09 DEBUG [rollup] schema check ok for partition 657
+2026-11-26T02:36:12 DEBUG [rollup] schema check ok for partition 357
+2026-11-26T02:36:15 DEBUG [metrics] gc pause 2656ms
+2026-11-26T02:36:18 WARN [rollup] slow partition 112 took 1171ms
+2026-11-26T02:36:21 DEBUG [rollup] heartbeat ok lag_ms=1994
+2026-11-26T02:36:24 INFO [scheduler] lease renewed for USAGE_ROLLUP
+2026-11-26T02:36:27 WARN [rollup] slow partition 824 took 2693ms
+2026-11-26T02:36:30 DEBUG [metrics] gc pause 2952ms
+2026-11-26T02:36:33 INFO [rollup] committed offset 278
+2026-11-26T02:36:36 INFO [scheduler] lease renewed for USAGE_ROLLUP
+2026-11-26T02:36:39 DEBUG [rollup] schema check ok for partition 483
+2026-11-26T02:36:42 INFO [scheduler] lease renewed for USAGE_ROLLUP
+2026-11-26T02:36:45 INFO [rollup] committed offset 31
+2026-11-26T02:36:48 WARN [rollup] slow partition 271 took 102ms
+2026-11-26T02:36:51 INFO [rollup] committed offset 552
+2026-11-26T02:36:54 INFO [rollup] partition 924 written rows=40077
+2026-11-26T02:36:57 INFO [rollup] committed offset 387
+2026-11-26T02:37:00 DEBUG [rollup] schema check ok for partition 586
+2026-11-26T02:37:03 DEBUG [rollup] heartbeat ok lag_ms=1596
+2026-11-26T02:37:06 DEBUG [rollup] schema check ok for partition 499
+2026-11-26T02:37:09 DEBUG [rollup] schema check ok for partition 862
+2026-11-26T02:37:12 DEBUG [rollup] schema check ok for partition 617
+2026-11-26T02:37:15 INFO [scheduler] lease renewed for USAGE_ROLLUP
+2026-11-26T02:37:18 DEBUG [rollup] heartbeat ok lag_ms=505
+2026-11-26T02:37:21 DEBUG [metrics] gc pause 161ms
+2026-11-26T02:37:24 INFO [rollup] partition 625 written rows=7938
+2026-11-26T02:37:27 INFO [rollup] partition 809 written rows=39145
+2026-11-26T02:37:30 INFO [scheduler] lease renewed for USAGE_ROLLUP
+2026-11-26T02:37:33 INFO [rollup] processed batch 464 rows=19049
+2026-11-26T02:37:36 INFO [rollup] partition 280 written rows=46034
+2026-11-26T02:37:39 INFO [rollup] committed offset 492
+2026-11-26T02:37:42 DEBUG [rollup] heartbeat ok lag_ms=1373
+2026-11-26T02:37:45 INFO [rollup] partition 472 written rows=86095
+2026-11-26T02:37:48 INFO [scheduler] lease renewed for USAGE_ROLLUP
+2026-11-26T02:37:51 WARN [rollup] slow partition 93 took 1011ms
+2026-11-26T02:37:54 DEBUG [rollup] heartbeat ok lag_ms=1568
+2026-11-26T02:37:57 INFO [rollup] processed batch 245 rows=59829
+2026-11-26T02:38:00 INFO [rollup] committed offset 573
+2026-11-26T02:38:03 WARN [rollup] slow partition 424 took 3894ms
+2026-11-26T02:38:06 DEBUG [rollup] heartbeat ok lag_ms=2298
+2026-11-26T02:38:09 WARN [rollup] slow partition 548 took 1972ms
+2026-11-26T02:38:12 INFO [scheduler] lease renewed for USAGE_ROLLUP
+2026-11-26T02:38:15 INFO [rollup] processed batch 109 rows=26085
+2026-11-26T02:38:18 DEBUG [metrics] gc pause 2576ms
+2026-11-26T02:38:21 INFO [rollup] committed offset 331
+2026-11-26T02:38:24 INFO [scheduler] lease renewed for USAGE_ROLLUP
+2026-11-26T02:38:27 INFO [scheduler] lease renewed for USAGE_ROLLUP
+2026-11-26T02:38:30 DEBUG [rollup] schema check ok for partition 835
+2026-11-26T02:38:33 INFO [scheduler] lease renewed for USAGE_ROLLUP
+2026-11-26T02:38:36 DEBUG [rollup] schema check ok for partition 186
+2026-11-26T02:38:39 INFO [scheduler] lease renewed for USAGE_ROLLUP
+2026-11-26T02:38:42 DEBUG [rollup] heartbeat ok lag_ms=3263
+2026-11-26T02:38:45 DEBUG [metrics] gc pause 1611ms
+2026-11-26T02:38:48 DEBUG [metrics] gc pause 493ms
+2026-11-26T02:38:51 DEBUG [metrics] gc pause 588ms
+2026-11-26T02:38:54 DEBUG [rollup] schema check ok for partition 133
+2026-11-26T02:38:57 DEBUG [rollup] schema check ok for partition 311
+2026-11-26T02:39:00 INFO [rollup] partition 413 written rows=52970
+2026-11-26T02:39:03 INFO [rollup] partition 581 written rows=64767
+2026-11-26T02:39:06 INFO [rollup] processed batch 797 rows=41999
+2026-11-26T02:39:09 DEBUG [rollup] schema check ok for partition 305
+2026-11-26T02:39:12 DEBUG [metrics] gc pause 3960ms
+2026-11-26T02:39:15 WARN [rollup] slow partition 295 took 545ms
+2026-11-26T02:39:18 DEBUG [rollup] heartbeat ok lag_ms=1562
+2026-11-26T02:39:21 INFO [rollup] committed offset 50
+2026-11-26T02:39:24 INFO [rollup] processed batch 869 rows=10995
+2026-11-26T02:39:27 INFO [rollup] committed offset 885
+2026-11-26T02:39:30 DEBUG [metrics] gc pause 3764ms
+2026-11-26T02:39:33 INFO [rollup] committed offset 546
+2026-11-26T02:39:36 INFO [rollup] processed batch 809 rows=89356
+2026-11-26T02:39:39 INFO [rollup] committed offset 843
+2026-11-26T02:39:42 DEBUG [metrics] gc pause 1321ms
+2026-11-26T02:39:45 INFO [rollup] processed batch 296 rows=83966
+2026-11-26T02:39:48 DEBUG [rollup] schema check ok for partition 538
+2026-11-26T02:39:51 DEBUG [rollup] schema check ok for partition 614
+2026-11-26T02:39:54 DEBUG [rollup] heartbeat ok lag_ms=3595
+2026-11-26T02:39:57 DEBUG [metrics] gc pause 3222ms
+2026-11-26T02:40:00 WARN [rollup] slow partition 137 took 64ms
+2026-11-26T02:40:03 INFO [rollup] partition 914 written rows=17099
+2026-11-26T02:40:06 WARN [rollup] slow partition 653 took 1344ms
+2026-11-26T02:40:09 INFO [rollup] partition 712 written rows=20056
+2026-11-26T02:40:12 DEBUG [rollup] schema check ok for partition 530
+2026-11-26T02:40:15 DEBUG [rollup] heartbeat ok lag_ms=1972
+2026-11-26T02:40:18 INFO [scheduler] lease renewed for USAGE_ROLLUP
+2026-11-26T02:40:21 DEBUG [metrics] gc pause 931ms
+2026-11-26T02:40:24 DEBUG [metrics] gc pause 1790ms
+2026-11-26T02:40:27 INFO [rollup] partition 927 written rows=21275
+2026-11-26T02:40:30 DEBUG [rollup] heartbeat ok lag_ms=1055
+2026-11-26T02:40:33 WARN [rollup] slow partition 459 took 3950ms
+2026-11-26T02:40:36 DEBUG [rollup] schema check ok for partition 86
+2026-11-26T02:40:39 INFO [rollup] committed offset 906
+2026-11-26T02:40:42 WARN [rollup] slow partition 55 took 1157ms
+2026-11-26T02:40:45 DEBUG [rollup] heartbeat ok lag_ms=323
+2026-11-26T02:40:48 INFO [rollup] partition 65 written rows=84403
+2026-11-26T02:40:51 INFO [scheduler] lease renewed for USAGE_ROLLUP
+2026-11-26T02:40:54 INFO [rollup] committed offset 654
+2026-11-26T02:40:57 INFO [rollup] committed offset 218
+2026-11-26T02:41:00 DEBUG [rollup] schema check ok for partition 379
+2026-11-26T02:41:03 DEBUG [rollup] schema check ok for partition 766
+2026-11-26T02:41:06 INFO [rollup] processed batch 226 rows=71994
+2026-11-26T02:41:09 DEBUG [rollup] schema check ok for partition 466
+2026-11-26T02:41:12 DEBUG [rollup] schema check ok for partition 267
+2026-11-26T02:41:15 INFO [rollup] processed batch 78 rows=79904
+2026-11-26T02:41:18 INFO [rollup] committed offset 723
+2026-11-26T02:41:21 DEBUG [rollup] heartbeat ok lag_ms=2788
+2026-11-26T02:41:24 DEBUG [metrics] gc pause 873ms
+2026-11-26T02:41:27 WARN [rollup] slow partition 898 took 1078ms
+2026-11-26T02:41:30 INFO [rollup] committed offset 352
+2026-11-26T02:41:33 DEBUG [rollup] schema check ok for partition 129
+2026-11-26T02:41:36 DEBUG [rollup] schema check ok for partition 826
+2026-11-26T02:41:39 INFO [scheduler] lease renewed for USAGE_ROLLUP
+2026-11-26T02:41:42 DEBUG [metrics] gc pause 1167ms
+2026-11-26T02:41:45 INFO [scheduler] lease renewed for USAGE_ROLLUP
+2026-11-26T02:41:48 DEBUG [rollup] heartbeat ok lag_ms=3177
+2026-11-26T02:41:51 INFO [rollup] processed batch 475 rows=89166
+2026-11-26T02:41:54 DEBUG [rollup] heartbeat ok lag_ms=80
+2026-11-26T02:41:57 WARN [rollup] slow partition 716 took 3628ms
+2026-11-26T02:42:00 INFO [rollup] committed offset 686
+2026-11-26T02:42:03 WARN [rollup] slow partition 688 took 3154ms
+2026-11-26T02:42:06 INFO [rollup] partition 428 written rows=47048
+2026-11-26T02:42:09 INFO [rollup] committed offset 61
+2026-11-26T02:42:12 INFO [rollup] processed batch 678 rows=83225
+2026-11-26T02:42:15 DEBUG [rollup] schema check ok for partition 112
+2026-11-26T02:42:18 WARN [rollup] slow partition 790 took 1865ms
+2026-11-26T02:42:21 DEBUG [metrics] gc pause 642ms
+2026-11-26T02:42:24 WARN [rollup] slow partition 245 took 955ms
+2026-11-26T02:42:27 DEBUG [rollup] heartbeat ok lag_ms=1122
+2026-11-26T02:42:30 DEBUG [rollup] schema check ok for partition 317
+2026-11-26T02:42:33 INFO [rollup] partition 278 written rows=17739
+2026-11-26T02:42:36 INFO [rollup] processed batch 705 rows=42997
+2026-11-26T02:42:39 INFO [rollup] processed batch 63 rows=77605
+2026-11-26T02:42:42 DEBUG [metrics] gc pause 1458ms
+2026-11-26T02:42:45 INFO [rollup] processed batch 979 rows=62888
+2026-11-26T02:42:48 INFO [scheduler] lease renewed for USAGE_ROLLUP
+2026-11-26T02:42:51 WARN [rollup] slow partition 701 took 2388ms
+2026-11-26T02:42:54 INFO [rollup] processed batch 870 rows=5973
+2026-11-26T02:42:57 INFO [rollup] partition 650 written rows=83896
+2026-11-26T02:43:00 INFO [rollup] committed offset 764
+2026-11-26T02:43:03 DEBUG [rollup] schema check ok for partition 146
+2026-11-26T02:43:06 WARN [rollup] slow partition 698 took 3154ms
+2026-11-26T02:43:09 WARN [rollup] slow partition 724 took 3852ms
+2026-11-26T02:43:12 DEBUG [rollup] schema check ok for partition 839
+2026-11-26T02:43:15 INFO [rollup] partition 622 written rows=66251
+2026-11-26T02:43:18 DEBUG [rollup] schema check ok for partition 816
+2026-11-26T02:43:21 INFO [scheduler] lease renewed for USAGE_ROLLUP
+2026-11-26T02:43:24 DEBUG [metrics] gc pause 2472ms
+2026-11-26T02:43:27 INFO [rollup] partition 213 written rows=10390
+2026-11-26T02:43:30 WARN [rollup] slow partition 82 took 2071ms
+2026-11-26T02:43:33 WARN [rollup] slow partition 781 took 2245ms
+2026-11-26T02:43:36 INFO [scheduler] lease renewed for USAGE_ROLLUP
+2026-11-26T02:43:39 INFO [rollup] processed batch 696 rows=75169
+2026-11-26T02:43:42 INFO [scheduler] lease renewed for USAGE_ROLLUP
+2026-11-26T02:43:45 INFO [scheduler] lease renewed for USAGE_ROLLUP
+2026-11-26T02:43:48 DEBUG [rollup] heartbeat ok lag_ms=2308
+2026-11-26T02:43:51 DEBUG [rollup] schema check ok for partition 834
+2026-11-26T02:43:54 INFO [rollup] partition 414 written rows=84235
+2026-11-26T02:43:57 INFO [rollup] processed batch 853 rows=60098
+2026-11-26T02:44:00 INFO [rollup] partition 350 written rows=55991
+2026-11-26T02:44:03 WARN [rollup] slow partition 696 took 2627ms
+2026-11-26T02:44:06 INFO [scheduler] lease renewed for USAGE_ROLLUP
+2026-11-26T02:44:09 INFO [rollup] committed offset 459
+2026-11-26T02:44:12 INFO [scheduler] lease renewed for USAGE_ROLLUP
+2026-11-26T02:44:15 WARN [rollup] slow partition 55 took 2266ms
+2026-11-26T02:44:18 INFO [rollup] processed batch 681 rows=18322
+2026-11-26T02:44:21 INFO [scheduler] lease renewed for USAGE_ROLLUP
+2026-11-26T02:44:24 INFO [rollup] committed offset 47
+2026-11-26T02:44:27 INFO [rollup] processed batch 908 rows=61648
+2026-11-26T02:44:30 DEBUG [metrics] gc pause 2596ms
+2026-11-26T02:44:33 DEBUG [rollup] schema check ok for partition 846
+2026-11-26T02:44:36 INFO [rollup] partition 492 written rows=65871
+2026-11-26T02:44:39 INFO [rollup] committed offset 43
+2026-11-26T02:44:42 INFO [rollup] partition 845 written rows=36247
+2026-11-26T02:44:45 INFO [scheduler] lease renewed for USAGE_ROLLUP
+2026-11-26T02:44:48 INFO [scheduler] lease renewed for USAGE_ROLLUP
+2026-11-26T02:44:51 INFO [rollup] processed batch 124 rows=9856
+2026-11-26T02:44:54 INFO [rollup] processed batch 776 rows=26671
+2026-11-26T02:44:57 DEBUG [rollup] schema check ok for partition 501
+2026-11-26T02:45:00 DEBUG [rollup] heartbeat ok lag_ms=2537
+2026-11-26T02:45:03 INFO [rollup] partition 951 written rows=17426
+2026-11-26T02:45:06 DEBUG [rollup] schema check ok for partition 85
+2026-11-26T02:45:09 DEBUG [rollup] schema check ok for partition 426
+2026-11-26T02:45:12 INFO [rollup] partition 496 written rows=9687
+2026-11-26T02:45:15 INFO [scheduler] lease renewed for USAGE_ROLLUP
+2026-11-26T02:45:18 WARN [rollup] slow partition 188 took 1404ms
+2026-11-26T02:45:21 DEBUG [rollup] schema check ok for partition 376
+2026-11-26T02:45:24 INFO [rollup] processed batch 557 rows=33501
+2026-11-26T02:45:27 DEBUG [metrics] gc pause 26ms
+2026-11-26T02:45:30 DEBUG [rollup] heartbeat ok lag_ms=332
+2026-11-26T02:45:33 DEBUG [metrics] gc pause 1358ms
+2026-11-26T02:45:36 INFO [rollup] committed offset 583
+2026-11-26T02:45:39 INFO [scheduler] lease renewed for USAGE_ROLLUP
+2026-11-26T02:45:42 DEBUG [rollup] schema check ok for partition 898
+2026-11-26T02:45:45 INFO [rollup] partition 216 written rows=5939
+2026-11-26T02:45:48 DEBUG [rollup] schema check ok for partition 25
+2026-11-26T02:45:51 DEBUG [metrics] gc pause 2015ms
+2026-11-26T02:45:54 INFO [rollup] committed offset 218
+2026-11-26T02:45:57 INFO [rollup] partition 392 written rows=34047
+2026-11-26T02:46:00 INFO [scheduler] lease renewed for USAGE_ROLLUP
+2026-11-26T02:46:03 INFO [rollup] processed batch 810 rows=52570
+2026-11-26T02:46:06 DEBUG [rollup] schema check ok for partition 466
+2026-11-26T02:46:09 INFO [scheduler] lease renewed for USAGE_ROLLUP
+2026-11-26T02:46:12 INFO [rollup] committed offset 75
+2026-11-26T02:46:15 DEBUG [rollup] heartbeat ok lag_ms=1885
+2026-11-26T02:46:18 INFO [rollup] committed offset 826
+2026-11-26T02:46:21 INFO [rollup] partition 483 written rows=82350
+2026-11-26T02:46:24 INFO [rollup] processed batch 744 rows=14727
+2026-11-26T02:46:27 DEBUG [rollup] heartbeat ok lag_ms=3014
+2026-11-26T02:46:30 WARN [rollup] slow partition 786 took 1116ms
+2026-11-26T02:46:33 INFO [scheduler] lease renewed for USAGE_ROLLUP
+2026-11-26T02:46:36 WARN [rollup] slow partition 553 took 1522ms
+2026-11-26T02:46:39 INFO [scheduler] lease renewed for USAGE_ROLLUP
+2026-11-26T02:46:42 INFO [rollup] processed batch 908 rows=30527
+2026-11-26T02:46:45 DEBUG [metrics] gc pause 1893ms
+2026-11-26T02:46:48 WARN [rollup] slow partition 649 took 3078ms
+2026-11-26T02:46:51 INFO [rollup] partition 787 written rows=65120
+2026-11-26T02:46:54 DEBUG [rollup] heartbeat ok lag_ms=3356
+2026-11-26T02:46:57 DEBUG [metrics] gc pause 2172ms
+2026-11-26T02:47:00 INFO [rollup] partition 553 written rows=53719
+2026-11-26T02:47:03 INFO [rollup] committed offset 223
+2026-11-26T02:47:06 INFO [rollup] processed batch 296 rows=42394
+2026-11-26T02:47:09 DEBUG [metrics] gc pause 3597ms
+2026-11-26T02:47:12 DEBUG [metrics] gc pause 2511ms
+2026-11-26T02:47:15 INFO [rollup] committed offset 27
+2026-11-26T02:47:18 INFO [rollup] processed batch 3 rows=4074
+2026-11-26T02:47:21 DEBUG [rollup] schema check ok for partition 976
+2026-11-26T02:47:24 WARN [rollup] slow partition 269 took 1427ms
+2026-11-26T02:47:27 DEBUG [metrics] gc pause 1783ms
+2026-11-26T02:47:30 INFO [rollup] partition 809 written rows=12712
+2026-11-26T02:47:33 DEBUG [rollup] schema check ok for partition 216
+2026-11-26T02:47:36 WARN [rollup] slow partition 83 took 1934ms
+2026-11-26T02:47:39 INFO [rollup] committed offset 840
+2026-11-26T02:47:42 INFO [rollup] processed batch 198 rows=46738
+2026-11-26T02:47:45 INFO [rollup] committed offset 92
+2026-11-26T02:47:48 INFO [rollup] committed offset 398
+2026-11-26T02:47:51 DEBUG [metrics] gc pause 2233ms
+2026-11-26T02:47:54 INFO [rollup] processed batch 802 rows=34847
+2026-11-26T02:47:57 INFO [rollup] processed batch 549 rows=68570
+2026-11-26T02:48:00 DEBUG [rollup] schema check ok for partition 902
+2026-11-26T02:48:03 INFO [rollup] committed offset 791
+2026-11-26T02:48:06 INFO [rollup] processed batch 310 rows=40917
+2026-11-26T02:48:09 DEBUG [metrics] gc pause 1309ms
+2026-11-26T02:48:12 INFO [scheduler] lease renewed for USAGE_ROLLUP
+2026-11-26T02:48:15 DEBUG [rollup] heartbeat ok lag_ms=1828
+2026-11-26T02:48:18 DEBUG [rollup] heartbeat ok lag_ms=2120
+2026-11-26T02:48:21 DEBUG [rollup] heartbeat ok lag_ms=2179
+2026-11-26T02:48:24 DEBUG [rollup] heartbeat ok lag_ms=3577
+2026-11-26T02:48:27 INFO [scheduler] lease renewed for USAGE_ROLLUP
+2026-11-26T02:48:30 DEBUG [metrics] gc pause 532ms
+2026-11-26T02:48:33 DEBUG [rollup] heartbeat ok lag_ms=3822
+2026-11-26T02:48:36 DEBUG [rollup] schema check ok for partition 496
+2026-11-26T02:48:39 INFO [scheduler] lease renewed for USAGE_ROLLUP
+2026-11-26T02:48:42 INFO [scheduler] lease renewed for USAGE_ROLLUP
+2026-11-26T02:48:45 DEBUG [rollup] schema check ok for partition 547
+2026-11-26T02:48:48 DEBUG [rollup] schema check ok for partition 281
+2026-11-26T02:48:51 ERROR [runner] Segmentation fault (core dumped)
+2026-11-26T02:48:54 FATAL [rollup] step failed: exit code 139
+2026-11-26T02:48:57 INFO [rollup] partition 104 written rows=39118
+2026-11-26T02:49:00 DEBUG [metrics] gc pause 3445ms

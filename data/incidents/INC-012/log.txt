@@ -1,0 +1,469 @@
+2026-11-26T02:30:00 DEBUG [metrics] gc pause 3368ms
+2026-11-26T02:30:03 INFO [report] partition 69 written rows=82276
+2026-11-26T02:30:06 DEBUG [report] schema check ok for partition 167
+2026-11-26T02:30:09 DEBUG [report] heartbeat ok lag_ms=3850
+2026-11-26T02:30:12 DEBUG [report] heartbeat ok lag_ms=62
+2026-11-26T02:30:15 INFO [report] processed batch 376 rows=54197
+2026-11-26T02:30:18 WARN [report] slow partition 993 took 3451ms
+2026-11-26T02:30:21 DEBUG [report] schema check ok for partition 472
+2026-11-26T02:30:24 DEBUG [metrics] gc pause 3813ms
+2026-11-26T02:30:27 INFO [report] committed offset 87
+2026-11-26T02:30:30 DEBUG [report] schema check ok for partition 371
+2026-11-26T02:30:33 INFO [report] partition 596 written rows=38609
+2026-11-26T02:30:36 INFO [report] partition 308 written rows=86986
+2026-11-26T02:30:39 INFO [scheduler] lease renewed for TXN_RECON
+2026-11-26T02:30:42 DEBUG [metrics] gc pause 2481ms
+2026-11-26T02:30:45 DEBUG [metrics] gc pause 2329ms
+2026-11-26T02:30:48 DEBUG [report] schema check ok for partition 353
+2026-11-26T02:30:51 DEBUG [report] schema check ok for partition 172
+2026-11-26T02:30:54 INFO [report] committed offset 867
+2026-11-26T02:30:57 INFO [report] committed offset 445
+2026-11-26T02:31:00 INFO [report] partition 992 written rows=20248
+2026-11-26T02:31:03 DEBUG [metrics] gc pause 2730ms
+2026-11-26T02:31:06 INFO [report] committed offset 942
+2026-11-26T02:31:09 WARN [report] slow partition 273 took 624ms
+2026-11-26T02:31:12 DEBUG [report] heartbeat ok lag_ms=3487
+2026-11-26T02:31:15 INFO [report] processed batch 547 rows=65617
+2026-11-26T02:31:18 DEBUG [report] heartbeat ok lag_ms=3815
+2026-11-26T02:31:21 DEBUG [report] schema check ok for partition 152
+2026-11-26T02:31:24 INFO [report] partition 930 written rows=12093
+2026-11-26T02:31:27 DEBUG [report] schema check ok for partition 270
+2026-11-26T02:31:30 WARN [report] slow partition 825 took 3639ms
+2026-11-26T02:31:33 INFO [report] committed offset 738
+2026-11-26T02:31:36 INFO [scheduler] lease renewed for TXN_RECON
+2026-11-26T02:31:39 WARN [report] slow partition 683 took 1498ms
+2026-11-26T02:31:42 DEBUG [metrics] gc pause 1072ms
+2026-11-26T02:31:45 DEBUG [metrics] gc pause 3318ms
+2026-11-26T02:31:48 DEBUG [metrics] gc pause 2898ms
+2026-11-26T02:31:51 WARN [report] slow partition 869 took 2171ms
+2026-11-26T02:31:54 INFO [scheduler] lease renewed for TXN_RECON
+2026-11-26T02:31:57 INFO [report] partition 379 written rows=62198
+2026-11-26T02:32:00 DEBUG [report] schema check ok for partition 939
+2026-11-26T02:32:03 INFO [report] partition 512 written rows=44361
+2026-11-26T02:32:06 INFO [scheduler] lease renewed for TXN_RECON
+2026-11-26T02:32:09 INFO [report] partition 740 written rows=84326
+2026-11-26T02:32:12 DEBUG [metrics] gc pause 1793ms
+2026-11-26T02:32:15 WARN [report] slow partition 578 took 3516ms
+2026-11-26T02:32:18 INFO [report] partition 403 written rows=51680
+2026-11-26T02:32:21 DEBUG [report] schema check ok for partition 986
+2026-11-26T02:32:24 DEBUG [metrics] gc pause 523ms
+2026-11-26T02:32:27 DEBUG [report] heartbeat ok lag_ms=1174
+2026-11-26T02:32:30 WARN [report] slow partition 23 took 2862ms
+2026-11-26T02:32:33 INFO [report] processed batch 587 rows=44521
+2026-11-26T02:32:36 INFO [report] partition 521 written rows=12473
+2026-11-26T02:32:39 WARN [report] slow partition 190 took 2445ms
+2026-11-26T02:32:42 INFO [report] committed offset 331
+2026-11-26T02:32:45 DEBUG [report] schema check ok for partition 407
+2026-11-26T02:32:48 INFO [scheduler] lease renewed for TXN_RECON
+2026-11-26T02:32:51 DEBUG [metrics] gc pause 3568ms
+2026-11-26T02:32:54 INFO [report] partition 140 written rows=32404
+2026-11-26T02:32:57 DEBUG [report] heartbeat ok lag_ms=1581
+2026-11-26T02:33:00 DEBUG [report] heartbeat ok lag_ms=220
+2026-11-26T02:33:03 INFO [report] partition 667 written rows=72363
+2026-11-26T02:33:06 DEBUG [metrics] gc pause 3859ms
+2026-11-26T02:33:09 DEBUG [report] schema check ok for partition 837
+2026-11-26T02:33:12 WARN [report] slow partition 908 took 879ms
+2026-11-26T02:33:15 INFO [report] processed batch 464 rows=75261
+2026-11-26T02:33:18 DEBUG [metrics] gc pause 930ms
+2026-11-26T02:33:21 DEBUG [report] heartbeat ok lag_ms=127
+2026-11-26T02:33:24 DEBUG [report] heartbeat ok lag_ms=3371
+2026-11-26T02:33:27 WARN [report] slow partition 942 took 586ms
+2026-11-26T02:33:30 DEBUG [report] heartbeat ok lag_ms=2994
+2026-11-26T02:33:33 INFO [scheduler] lease renewed for TXN_RECON
+2026-11-26T02:33:36 WARN [report] slow partition 161 took 1490ms
+2026-11-26T02:33:39 INFO [report] partition 757 written rows=24097
+2026-11-26T02:33:42 INFO [scheduler] lease renewed for TXN_RECON
+2026-11-26T02:33:45 INFO [scheduler] lease renewed for TXN_RECON
+2026-11-26T02:33:48 DEBUG [metrics] gc pause 3567ms
+2026-11-26T02:33:51 INFO [report] processed batch 709 rows=70341
+2026-11-26T02:33:54 WARN [report] slow partition 897 took 916ms
+2026-11-26T02:33:57 INFO [scheduler] lease renewed for TXN_RECON
+2026-11-26T02:34:00 DEBUG [report] schema check ok for partition 410
+2026-11-26T02:34:03 DEBUG [metrics] gc pause 18ms
+2026-11-26T02:34:06 DEBUG [report] heartbeat ok lag_ms=2649
+2026-11-26T02:34:09 INFO [report] processed batch 948 rows=83483
+2026-11-26T02:34:12 WARN [report] slow partition 835 took 3337ms
+2026-11-26T02:34:15 INFO [scheduler] lease renewed for TXN_RECON
+2026-11-26T02:34:18 INFO [report] processed batch 950 rows=49167
+2026-11-26T02:34:21 INFO [report] processed batch 38 rows=4318
+2026-11-26T02:34:24 INFO [report] committed offset 496
+2026-11-26T02:34:27 INFO [report] committed offset 68
+2026-11-26T02:34:30 WARN [report] slow partition 475 took 3473ms
+2026-11-26T02:34:33 DEBUG [metrics] gc pause 113ms
+2026-11-26T02:34:36 INFO [report] partition 233 written rows=76191
+2026-11-26T02:34:39 DEBUG [report] heartbeat ok lag_ms=3130
+2026-11-26T02:34:42 DEBUG [report] schema check ok for partition 542
+2026-11-26T02:34:45 DEBUG [report] heartbeat ok lag_ms=3725
+2026-11-26T02:34:48 INFO [report] processed batch 204 rows=16941
+2026-11-26T02:34:51 DEBUG [report] schema check ok for partition 638
+2026-11-26T02:34:54 INFO [report] committed offset 531
+2026-11-26T02:34:57 INFO [report] processed batch 616 rows=85525
+2026-11-26T02:35:00 INFO [scheduler] lease renewed for TXN_RECON
+2026-11-26T02:35:03 INFO [report] committed offset 737
+2026-11-26T02:35:06 WARN [report] slow partition 848 took 2802ms
+2026-11-26T02:35:09 DEBUG [metrics] gc pause 612ms
+2026-11-26T02:35:12 INFO [report] committed offset 155
+2026-11-26T02:35:15 INFO [scheduler] lease renewed for TXN_RECON
+2026-11-26T02:35:18 INFO [report] committed offset 2
+2026-11-26T02:35:21 INFO [scheduler] lease renewed for TXN_RECON
+2026-11-26T02:35:24 WARN [report] slow partition 231 took 933ms
+2026-11-26T02:35:27 DEBUG [report] schema check ok for partition 438
+2026-11-26T02:35:30 WARN [report] slow partition 996 took 1928ms
+2026-11-26T02:35:33 DEBUG [report] schema check ok for partition 94
+2026-11-26T02:35:36 INFO [scheduler] lease renewed for TXN_RECON
+2026-11-26T02:35:39 DEBUG [report] schema check ok for partition 622
+2026-11-26T02:35:42 DEBUG [report] heartbeat ok lag_ms=3310
+2026-11-26T02:35:45 INFO [report] committed offset 850
+2026-11-26T02:35:48 INFO [report] processed batch 102 rows=2855
+2026-11-26T02:35:51 DEBUG [report] heartbeat ok lag_ms=413
+2026-11-26T02:35:54 WARN [report] slow partition 661 took 915ms
+2026-11-26T02:35:57 INFO [report] committed offset 724
+2026-11-26T02:36:00 INFO [scheduler] lease renewed for TXN_RECON
+2026-11-26T02:36:03 INFO [report] partition 547 written rows=34852
+2026-11-26T02:36:06 DEBUG [report] schema check ok for partition 490
+2026-11-26T02:36:09 INFO [scheduler] lease renewed for TXN_RECON
+2026-11-26T02:36:12 INFO [report] committed offset 215
+2026-11-26T02:36:15 INFO [report] committed offset 146
+2026-11-26T02:36:18 INFO [report] processed batch 650 rows=14910
+2026-11-26T02:36:21 INFO [report] partition 260 written rows=21180
+2026-11-26T02:36:24 INFO [report] committed offset 735
+2026-11-26T02:36:27 INFO [report] committed offset 183
+2026-11-26T02:36:30 INFO [report] processed batch 387 rows=24991
+2026-11-26T02:36:33 WARN [report] slow partition 217 took 2692ms
+2026-11-26T02:36:36 INFO [report] processed batch 922 rows=52067
+2026-11-26T02:36:39 INFO [scheduler] lease renewed for TXN_RECON
+2026-11-26T02:36:42 DEBUG [report] heartbeat ok lag_ms=1117
+2026-11-26T02:36:45 DEBUG [report] schema check ok for partition 701
+2026-11-26T02:36:48 DEBUG [report] heartbeat ok lag_ms=30
+2026-11-26T02:36:51 INFO [scheduler] lease renewed for TXN_RECON
+2026-11-26T02:36:54 INFO [report] partition 791 written rows=16994
+2026-11-26T02:36:57 WARN [report] slow partition 153 took 3644ms
+2026-11-26T02:37:00 DEBUG [report] heartbeat ok lag_ms=719
+2026-11-26T02:37:03 DEBUG [report] schema check ok for partition 677
+2026-11-26T02:37:06 INFO [report] partition 680 written rows=53336
+2026-11-26T02:37:09 INFO [scheduler] lease renewed for TXN_RECON
+2026-11-26T02:37:12 DEBUG [report] heartbeat ok lag_ms=3243
+2026-11-26T02:37:15 INFO [scheduler] lease renewed for TXN_RECON
+2026-11-26T02:37:18 INFO [report] partition 583 written rows=10531
+2026-11-26T02:37:21 INFO [report] committed offset 960
+2026-11-26T02:37:24 DEBUG [report] heartbeat ok lag_ms=1758
+2026-11-26T02:37:27 INFO [report] partition 74 written rows=11157
+2026-11-26T02:37:30 WARN [report] slow partition 338 took 1117ms
+2026-11-26T02:37:33 INFO [report] processed batch 584 rows=88887
+2026-11-26T02:37:36 DEBUG [report] schema check ok for partition 607
+2026-11-26T02:37:39 WARN [report] slow partition 462 took 2039ms
+2026-11-26T02:37:42 WARN [report] slow partition 825 took 251ms
+2026-11-26T02:37:45 INFO [scheduler] lease renewed for TXN_RECON
+2026-11-26T02:37:48 INFO [report] committed offset 19
+2026-11-26T02:37:51 DEBUG [report] schema check ok for partition 163
+2026-11-26T02:37:54 DEBUG [report] heartbeat ok lag_ms=2037
+2026-11-26T02:37:57 DEBUG [report] heartbeat ok lag_ms=372
+2026-11-26T02:38:00 INFO [report] committed offset 315
+2026-11-26T02:38:03 DEBUG [metrics] gc pause 3084ms
+2026-11-26T02:38:06 DEBUG [report] schema check ok for partition 928
+2026-11-26T02:38:09 INFO [scheduler] lease renewed for TXN_RECON
+2026-11-26T02:38:12 INFO [scheduler] lease renewed for TXN_RECON
+2026-11-26T02:38:15 INFO [scheduler] lease renewed for TXN_RECON
+2026-11-26T02:38:18 DEBUG [report] schema check ok for partition 503
+2026-11-26T02:38:21 DEBUG [report] heartbeat ok lag_ms=3160
+2026-11-26T02:38:24 INFO [report] committed offset 136
+2026-11-26T02:38:27 DEBUG [report] schema check ok for partition 692
+2026-11-26T02:38:30 WARN [report] slow partition 713 took 3952ms
+2026-11-26T02:38:33 INFO [scheduler] lease renewed for TXN_RECON
+2026-11-26T02:38:36 WARN [report] slow partition 243 took 3838ms
+2026-11-26T02:38:39 DEBUG [metrics] gc pause 2810ms
+2026-11-26T02:38:42 INFO [report] partition 208 written rows=16111
+2026-11-26T02:38:45 DEBUG [report] heartbeat ok lag_ms=1351
+2026-11-26T02:38:48 INFO [report] partition 193 written rows=5047
+2026-11-26T02:38:51 WARN [report] slow partition 187 took 515ms
+2026-11-26T02:38:54 INFO [report] committed offset 47
+2026-11-26T02:38:57 DEBUG [report] heartbeat ok lag_ms=3177
+2026-11-26T02:39:00 WARN [report] slow partition 498 took 1120ms
+2026-11-26T02:39:03 INFO [report] partition 577 written rows=84897
+2026-11-26T02:39:06 INFO [report] partition 492 written rows=1902
+2026-11-26T02:39:09 INFO [report] processed batch 2 rows=19386
+2026-11-26T02:39:12 INFO [scheduler] lease renewed for TXN_RECON
+2026-11-26T02:39:15 DEBUG [report] schema check ok for partition 509
+2026-11-26T02:39:18 INFO [scheduler] lease renewed for TXN_RECON
+2026-11-26T02:39:21 INFO [report] partition 907 written rows=12668
+2026-11-26T02:39:24 DEBUG [metrics] gc pause 1752ms
+2026-11-26T02:39:27 INFO [report] processed batch 264 rows=44335
+2026-11-26T02:39:30 INFO [report] processed batch 417 rows=33016
+2026-11-26T02:39:33 WARN [report] slow partition 716 took 1931ms
+2026-11-26T02:39:36 DEBUG [metrics] gc pause 3032ms
+2026-11-26T02:39:39 DEBUG [report] schema check ok for partition 999
+2026-11-26T02:39:42 DEBUG [report] schema check ok for partition 632
+2026-11-26T02:39:45 INFO [scheduler] lease renewed for TXN_RECON
+2026-11-26T02:39:48 WARN [report] slow partition 141 took 2855ms
+2026-11-26T02:39:51 DEBUG [report] schema check ok for partition 229
+2026-11-26T02:39:54 INFO [report] processed batch 712 rows=49622
+2026-11-26T02:39:57 INFO [scheduler] lease renewed for TXN_RECON
+2026-11-26T02:40:00 WARN [report] slow partition 359 took 666ms
+2026-11-26T02:40:03 INFO [report] committed offset 474
+2026-11-26T02:40:06 DEBUG [metrics] gc pause 966ms
+2026-11-26T02:40:09 DEBUG [report] heartbeat ok lag_ms=2520
+2026-11-26T02:40:12 INFO [report] partition 939 written rows=69749
+2026-11-26T02:40:15 WARN [report] slow partition 627 took 1433ms
+2026-11-26T02:40:18 INFO [report] partition 424 written rows=87174
+2026-11-26T02:40:21 DEBUG [metrics] gc pause 3092ms
+2026-11-26T02:40:24 INFO [report] partition 896 written rows=39293
+2026-11-26T02:40:27 DEBUG [metrics] gc pause 3222ms
+2026-11-26T02:40:30 DEBUG [report] heartbeat ok lag_ms=2511
+2026-11-26T02:40:33 DEBUG [report] heartbeat ok lag_ms=3806
+2026-11-26T02:40:36 DEBUG [metrics] gc pause 998ms
+2026-11-26T02:40:39 INFO [report] partition 283 written rows=76801
+2026-11-26T02:40:42 INFO [report] partition 232 written rows=76355
+2026-11-26T02:40:45 INFO [report] partition 899 written rows=54728
+2026-11-26T02:40:48 INFO [report] processed batch 539 rows=89607
+2026-11-26T02:40:51 INFO [report] committed offset 150
+2026-11-26T02:40:54 WARN [report] slow partition 513 took 530ms
+2026-11-26T02:40:57 INFO [scheduler] lease renewed for TXN_RECON
+2026-11-26T02:41:00 INFO [report] partition 103 written rows=33660
+2026-11-26T02:41:03 DEBUG [report] heartbeat ok lag_ms=3667
+2026-11-26T02:41:06 INFO [scheduler] lease renewed for TXN_RECON
+2026-11-26T02:41:09 INFO [report] committed offset 118
+2026-11-26T02:41:12 INFO [report] processed batch 491 rows=43837
+2026-11-26T02:41:15 WARN [report] slow partition 198 took 2586ms
+2026-11-26T02:41:18 DEBUG [report] schema check ok for partition 380
+2026-11-26T02:41:21 INFO [report] committed offset 880
+2026-11-26T02:41:24 DEBUG [metrics] gc pause 1241ms
+2026-11-26T02:41:27 INFO [report] partition 581 written rows=57732
+2026-11-26T02:41:30 INFO [report] partition 391 written rows=9400
+2026-11-26T02:41:33 DEBUG [metrics] gc pause 3375ms
+2026-11-26T02:41:36 INFO [report] processed batch 145 rows=47631
+2026-11-26T02:41:39 INFO [report] committed offset 798
+2026-11-26T02:41:42 INFO [scheduler] lease renewed for TXN_RECON
+2026-11-26T02:41:45 WARN [report] slow partition 542 took 1609ms
+2026-11-26T02:41:48 DEBUG [metrics] gc pause 1386ms
+2026-11-26T02:41:51 INFO [scheduler] lease renewed for TXN_RECON
+2026-11-26T02:41:54 DEBUG [report] schema check ok for partition 995
+2026-11-26T02:41:57 DEBUG [metrics] gc pause 1074ms
+2026-11-26T02:42:00 WARN [report] slow partition 566 took 779ms
+2026-11-26T02:42:03 INFO [report] partition 713 written rows=43894
+2026-11-26T02:42:06 DEBUG [report] schema check ok for partition 227
+2026-11-26T02:42:09 DEBUG [metrics] gc pause 2260ms
+2026-11-26T02:42:12 WARN [report] slow partition 50 took 1219ms
+2026-11-26T02:42:15 INFO [report] committed offset 196
+2026-11-26T02:42:18 INFO [report] committed offset 35
+2026-11-26T02:42:21 INFO [report] partition 469 written rows=39371
+2026-11-26T02:42:24 INFO [report] partition 417 written rows=28251
+2026-11-26T02:42:27 DEBUG [report] heartbeat ok lag_ms=955
+2026-11-26T02:42:30 INFO [scheduler] lease renewed for TXN_RECON
+2026-11-26T02:42:33 DEBUG [report] schema check ok for partition 801
+2026-11-26T02:42:36 INFO [report] processed batch 34 rows=73373
+2026-11-26T02:42:39 WARN [report] slow partition 728 took 2335ms
+2026-11-26T02:42:42 INFO [report] partition 391 written rows=77358
+2026-11-26T02:42:45 INFO [report] processed batch 157 rows=86697
+2026-11-26T02:42:48 INFO [scheduler] lease renewed for TXN_RECON
+2026-11-26T02:42:51 INFO [scheduler] lease renewed for TXN_RECON
+2026-11-26T02:42:54 INFO [report] partition 213 written rows=42751
+2026-11-26T02:42:57 INFO [report] committed offset 234
+2026-11-26T02:43:00 WARN [report] slow partition 970 took 674ms
+2026-11-26T02:43:03 INFO [report] committed offset 835
+2026-11-26T02:43:06 INFO [report] partition 433 written rows=52228
+2026-11-26T02:43:09 INFO [report] committed offset 460
+2026-11-26T02:43:12 INFO [report] committed offset 204
+2026-11-26T02:43:15 INFO [report] committed offset 639
+2026-11-26T02:43:18 INFO [report] committed offset 17
+2026-11-26T02:43:21 DEBUG [report] schema check ok for partition 588
+2026-11-26T02:43:24 DEBUG [metrics] gc pause 945ms
+2026-11-26T02:43:27 INFO [report] processed batch 225 rows=26856
+2026-11-26T02:43:30 DEBUG [report] schema check ok for partition 480
+2026-11-26T02:43:33 DEBUG [report] heartbeat ok lag_ms=3213
+2026-11-26T02:43:36 INFO [scheduler] lease renewed for TXN_RECON
+2026-11-26T02:43:39 DEBUG [report] schema check ok for partition 146
+2026-11-26T02:43:42 WARN [report] slow partition 769 took 1025ms
+2026-11-26T02:43:45 INFO [report] processed batch 178 rows=37437
+2026-11-26T02:43:48 WARN [report] slow partition 216 took 325ms
+2026-11-26T02:43:51 INFO [report] committed offset 933
+2026-11-26T02:43:54 INFO [report] partition 836 written rows=64915
+2026-11-26T02:43:57 DEBUG [metrics] gc pause 1114ms
+2026-11-26T02:44:00 INFO [report] committed offset 48
+2026-11-26T02:44:03 INFO [report] partition 470 written rows=9926
+2026-11-26T02:44:06 INFO [report] processed batch 94 rows=60535
+2026-11-26T02:44:09 INFO [report] committed offset 981
+2026-11-26T02:44:12 INFO [report] committed offset 300
+2026-11-26T02:44:15 WARN [report] slow partition 60 took 3340ms
+2026-11-26T02:44:18 DEBUG [report] schema check ok for partition 939
+2026-11-26T02:44:21 INFO [scheduler] lease renewed for TXN_RECON
+2026-11-26T02:44:24 INFO [scheduler] lease renewed for TXN_RECON
+2026-11-26T02:44:27 INFO [scheduler] lease renewed for TXN_RECON
+2026-11-26T02:44:30 DEBUG [report] heartbeat ok lag_ms=3837
+2026-11-26T02:44:33 INFO [report] committed offset 948
+2026-11-26T02:44:36 DEBUG [report] schema check ok for partition 369
+2026-11-26T02:44:39 DEBUG [metrics] gc pause 636ms
+2026-11-26T02:44:42 INFO [scheduler] lease renewed for TXN_RECON
+2026-11-26T02:44:45 DEBUG [report] heartbeat ok lag_ms=1302
+2026-11-26T02:44:48 INFO [report] processed batch 822 rows=77668
+2026-11-26T02:44:51 WARN [report] slow partition 395 took 3110ms
+2026-11-26T02:44:54 INFO [report] partition 730 written rows=34386
+2026-11-26T02:44:57 INFO [report] committed offset 970
+2026-11-26T02:45:00 DEBUG [metrics] gc pause 1853ms
+2026-11-26T02:45:03 DEBUG [report] heartbeat ok lag_ms=413
+2026-11-26T02:45:06 INFO [report] committed offset 87
+2026-11-26T02:45:09 DEBUG [report] heartbeat ok lag_ms=3961
+2026-11-26T02:45:12 INFO [report] processed batch 242 rows=46436
+2026-11-26T02:45:15 DEBUG [report] schema check ok for partition 827
+2026-11-26T02:45:18 DEBUG [report] heartbeat ok lag_ms=3539
+2026-11-26T02:45:21 INFO [scheduler] lease renewed for TXN_RECON
+2026-11-26T02:45:24 DEBUG [metrics] gc pause 1448ms
+2026-11-26T02:45:27 DEBUG [report] heartbeat ok lag_ms=2533
+2026-11-26T02:45:30 INFO [report] partition 712 written rows=47525
+2026-11-26T02:45:33 WARN [report] slow partition 753 took 2028ms
+2026-11-26T02:45:36 DEBUG [report] heartbeat ok lag_ms=587
+2026-11-26T02:45:39 INFO [scheduler] lease renewed for TXN_RECON
+2026-11-26T02:45:42 INFO [report] partition 256 written rows=29876
+2026-11-26T02:45:45 INFO [scheduler] lease renewed for TXN_RECON
+2026-11-26T02:45:48 WARN [report] slow partition 878 took 617ms
+2026-11-26T02:45:51 INFO [report] committed offset 116
+2026-11-26T02:45:54 DEBUG [report] schema check ok for partition 696
+2026-11-26T02:45:57 INFO [report] partition 606 written rows=85678
+2026-11-26T02:46:00 DEBUG [metrics] gc pause 3036ms
+2026-11-26T02:46:03 INFO [report] processed batch 709 rows=71723
+2026-11-26T02:46:06 DEBUG [metrics] gc pause 1210ms
+2026-11-26T02:46:09 INFO [report] partition 454 written rows=3427
+2026-11-26T02:46:12 INFO [scheduler] lease renewed for TXN_RECON
+2026-11-26T02:46:15 WARN [report] slow partition 13 took 1908ms
+2026-11-26T02:46:18 INFO [report] processed batch 824 rows=22785
+2026-11-26T02:46:21 WARN [report] slow partition 629 took 3142ms
+2026-11-26T02:46:24 WARN [report] slow partition 74 took 3142ms
+2026-11-26T02:46:27 WARN [report] slow partition 195 took 2040ms
+2026-11-26T02:46:30 INFO [report] partition 639 written rows=24810
+2026-11-26T02:46:33 DEBUG [report] schema check ok for partition 650
+2026-11-26T02:46:36 INFO [report] committed offset 971
+2026-11-26T02:46:39 WARN [report] slow partition 425 took 1102ms
+2026-11-26T02:46:42 INFO [report] committed offset 464
+2026-11-26T02:46:45 WARN [report] slow partition 814 took 660ms
+2026-11-26T02:46:48 WARN [report] slow partition 581 took 76ms
+2026-11-26T02:46:51 DEBUG [report] schema check ok for partition 83
+2026-11-26T02:46:54 DEBUG [report] heartbeat ok lag_ms=553
+2026-11-26T02:46:57 INFO [report] processed batch 670 rows=49350
+2026-11-26T02:47:00 INFO [report] committed offset 155
+2026-11-26T02:47:03 DEBUG [report] heartbeat ok lag_ms=3789
+2026-11-26T02:47:06 DEBUG [report] schema check ok for partition 224
+2026-11-26T02:47:09 WARN [report] slow partition 324 took 2876ms
+2026-11-26T02:47:12 DEBUG [report] schema check ok for partition 239
+2026-11-26T02:47:15 INFO [scheduler] lease renewed for TXN_RECON
+2026-11-26T02:47:18 DEBUG [report] schema check ok for partition 177
+2026-11-26T02:47:21 INFO [report] partition 681 written rows=24577
+2026-11-26T02:47:24 DEBUG [report] schema check ok for partition 387
+2026-11-26T02:47:27 INFO [report] partition 639 written rows=68419
+2026-11-26T02:47:30 WARN [report] slow partition 100 took 843ms
+2026-11-26T02:47:33 DEBUG [report] heartbeat ok lag_ms=2209
+2026-11-26T02:47:36 INFO [report] processed batch 45 rows=36731
+2026-11-26T02:47:39 DEBUG [metrics] gc pause 268ms
+2026-11-26T02:47:42 DEBUG [report] heartbeat ok lag_ms=391
+2026-11-26T02:47:45 INFO [report] committed offset 801
+2026-11-26T02:47:48 INFO [report] partition 524 written rows=87867
+2026-11-26T02:47:51 DEBUG [report] heartbeat ok lag_ms=2209
+2026-11-26T02:47:54 INFO [report] committed offset 891
+2026-11-26T02:47:57 DEBUG [report] schema check ok for partition 549
+2026-11-26T02:48:00 INFO [report] partition 916 written rows=2105
+2026-11-26T02:48:03 DEBUG [report] heartbeat ok lag_ms=1078
+2026-11-26T02:48:06 INFO [report] processed batch 399 rows=41541
+2026-11-26T02:48:09 INFO [report] committed offset 858
+2026-11-26T02:48:12 INFO [report] processed batch 814 rows=51890
+2026-11-26T02:48:15 INFO [scheduler] lease renewed for TXN_RECON
+2026-11-26T02:48:18 INFO [scheduler] lease renewed for TXN_RECON
+2026-11-26T02:48:21 WARN [report] slow partition 795 took 2617ms
+2026-11-26T02:48:24 DEBUG [report] schema check ok for partition 289
+2026-11-26T02:48:27 INFO [report] partition 794 written rows=16565
+2026-11-26T02:48:30 DEBUG [report] schema check ok for partition 742
+2026-11-26T02:48:33 INFO [report] partition 675 written rows=24631
+2026-11-26T02:48:36 INFO [report] committed offset 733
+2026-11-26T02:48:39 INFO [report] committed offset 184
+2026-11-26T02:48:42 INFO [report] committed offset 18
+2026-11-26T02:48:45 DEBUG [report] heartbeat ok lag_ms=673
+2026-11-26T02:48:48 INFO [report] partition 545 written rows=29437
+2026-11-26T02:48:51 DEBUG [report] heartbeat ok lag_ms=3845
+2026-11-26T02:48:54 DEBUG [report] heartbeat ok lag_ms=3538
+2026-11-26T02:48:57 INFO [scheduler] lease renewed for TXN_RECON
+2026-11-26T02:49:00 INFO [report] partition 590 written rows=70054
+2026-11-26T02:49:03 INFO [report] committed offset 527
+2026-11-26T02:49:06 INFO [report] processed batch 59 rows=29749
+2026-11-26T02:49:09 DEBUG [report] schema check ok for partition 433
+2026-11-26T02:49:12 INFO [report] committed offset 724
+2026-11-26T02:49:15 INFO [report] processed batch 357 rows=26782
+2026-11-26T02:49:18 INFO [report] committed offset 553
+2026-11-26T02:49:21 DEBUG [report] schema check ok for partition 194
+2026-11-26T02:49:24 WARN [report] slow partition 647 took 1342ms
+2026-11-26T02:49:27 INFO [report] committed offset 277
+2026-11-26T02:49:30 DEBUG [metrics] gc pause 3836ms
+2026-11-26T02:49:33 WARN [report] slow partition 567 took 3793ms
+2026-11-26T02:49:36 DEBUG [report] schema check ok for partition 863
+2026-11-26T02:49:39 INFO [report] processed batch 62 rows=60126
+2026-11-26T02:49:42 DEBUG [report] schema check ok for partition 168
+2026-11-26T02:49:45 DEBUG [report] schema check ok for partition 956
+2026-11-26T02:49:48 DEBUG [metrics] gc pause 3648ms
+2026-11-26T02:49:51 DEBUG [metrics] gc pause 2501ms
+2026-11-26T02:49:54 DEBUG [report] schema check ok for partition 690
+2026-11-26T02:49:57 INFO [scheduler] lease renewed for TXN_RECON
+2026-11-26T02:50:00 WARN [report] slow partition 651 took 3622ms
+2026-11-26T02:50:03 DEBUG [report] schema check ok for partition 182
+2026-11-26T02:50:06 DEBUG [report] heartbeat ok lag_ms=2266
+2026-11-26T02:50:09 INFO [report] partition 989 written rows=15242
+2026-11-26T02:50:12 DEBUG [report] heartbeat ok lag_ms=2724
+2026-11-26T02:50:15 INFO [report] committed offset 206
+2026-11-26T02:50:18 INFO [report] committed offset 102
+2026-11-26T02:50:21 DEBUG [metrics] gc pause 1893ms
+2026-11-26T02:50:24 DEBUG [report] heartbeat ok lag_ms=1337
+2026-11-26T02:50:27 INFO [report] processed batch 416 rows=64213
+2026-11-26T02:50:30 DEBUG [report] schema check ok for partition 98
+2026-11-26T02:50:33 DEBUG [report] schema check ok for partition 774
+2026-11-26T02:50:36 WARN [report] slow partition 846 took 689ms
+2026-11-26T02:50:39 INFO [report] processed batch 651 rows=71546
+2026-11-26T02:50:42 DEBUG [report] heartbeat ok lag_ms=3335
+2026-11-26T02:50:45 INFO [report] partition 254 written rows=10838
+2026-11-26T02:50:48 INFO [report] committed offset 479
+2026-11-26T02:50:51 DEBUG [report] schema check ok for partition 120
+2026-11-26T02:50:54 DEBUG [report] heartbeat ok lag_ms=1721
+2026-11-26T02:50:57 DEBUG [metrics] gc pause 1438ms
+2026-11-26T02:51:00 INFO [scheduler] lease renewed for TXN_RECON
+2026-11-26T02:51:03 INFO [report] committed offset 719
+2026-11-26T02:51:06 WARN [report] slow partition 713 took 2191ms
+2026-11-26T02:51:09 DEBUG [report] schema check ok for partition 783
+2026-11-26T02:51:12 WARN [report] slow partition 589 took 571ms
+2026-11-26T02:51:15 WARN [report] slow partition 459 took 1266ms
+2026-11-26T02:51:18 INFO [report] committed offset 352
+2026-11-26T02:51:21 INFO [report] partition 688 written rows=58036
+2026-11-26T02:51:24 INFO [report] processed batch 783 rows=59240
+2026-11-26T02:51:27 INFO [report] partition 908 written rows=18891
+2026-11-26T02:51:30 INFO [report] processed batch 456 rows=36142
+2026-11-26T02:51:33 INFO [scheduler] lease renewed for TXN_RECON
+2026-11-26T02:51:36 DEBUG [report] schema check ok for partition 605
+2026-11-26T02:51:39 INFO [scheduler] lease renewed for TXN_RECON
+2026-11-26T02:51:42 INFO [scheduler] lease renewed for TXN_RECON
+2026-11-26T02:51:45 INFO [scheduler] lease renewed for TXN_RECON
+2026-11-26T02:51:48 WARN [report] slow partition 703 took 3489ms
+2026-11-26T02:51:51 INFO [report] partition 416 written rows=37149
+2026-11-26T02:51:54 DEBUG [metrics] gc pause 3289ms
+2026-11-26T02:51:57 INFO [report] partition 116 written rows=54864
+2026-11-26T02:52:00 DEBUG [metrics] gc pause 2130ms
+2026-11-26T02:52:03 WARN [report] slow partition 212 took 3007ms
+2026-11-26T02:52:06 DEBUG [report] heartbeat ok lag_ms=3185
+2026-11-26T02:52:09 INFO [report] processed batch 272 rows=39012
+2026-11-26T02:52:12 INFO [report] processed batch 812 rows=80289
+2026-11-26T02:52:15 DEBUG [report] schema check ok for partition 897
+2026-11-26T02:52:18 INFO [report] committed offset 122
+2026-11-26T02:52:21 DEBUG [report] schema check ok for partition 143
+2026-11-26T02:52:24 DEBUG [report] schema check ok for partition 410
+2026-11-26T02:52:27 INFO [report] processed batch 19 rows=72350
+2026-11-26T02:52:30 INFO [report] partition 548 written rows=34117
+2026-11-26T02:52:33 DEBUG [report] heartbeat ok lag_ms=7
+2026-11-26T02:52:36 DEBUG [metrics] gc pause 3300ms
+2026-11-26T02:52:39 INFO [report] processed batch 338 rows=64237
+2026-11-26T02:52:42 DEBUG [metrics] gc pause 3023ms
+2026-11-26T02:52:45 INFO [scheduler] lease renewed for TXN_RECON
+2026-11-26T02:52:48 WARN [report] slow partition 426 took 64ms
+2026-11-26T02:52:51 INFO [report] committed offset 948
+2026-11-26T02:52:54 WARN [report] slow partition 938 took 198ms
+2026-11-26T02:52:57 INFO [report] processed batch 218 rows=7019
+2026-11-26T02:53:00 WARN [report] slow partition 738 took 3117ms
+2026-11-26T02:53:03 DEBUG [report] schema check ok for partition 105
+2026-11-26T02:53:06 WARN [report] slow partition 661 took 75ms
+2026-11-26T02:53:09 WARN [report] slow partition 397 took 402ms
+2026-11-26T02:53:12 ERROR [report] OperationalError: connection to server at "sim-db-02" port 5432 timed out after 30000 ms
+2026-11-26T02:53:15 ERROR [report] pool exhausted: 200/200 connections in use on sim-db-02
+2026-11-26T02:53:18 FATAL [report] step failed after 3 retries: OperationalError (checkpoint 3 committed)
+2026-11-26T02:53:21 INFO [report] partition 786 written rows=75099
+2026-11-26T02:53:24 INFO [scheduler] lease renewed for TXN_RECON

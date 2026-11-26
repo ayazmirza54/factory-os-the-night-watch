@@ -1,0 +1,707 @@
+2026-11-26T02:30:00 INFO [extract] committed offset 960
+2026-11-26T02:30:03 INFO [extract] processed batch 10 rows=40110
+2026-11-26T02:30:06 DEBUG [extract] heartbeat ok lag_ms=1170
+2026-11-26T02:30:09 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:30:12 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:30:15 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:30:18 DEBUG [extract] heartbeat ok lag_ms=2999
+2026-11-26T02:30:21 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:30:24 INFO [extract] committed offset 15
+2026-11-26T02:30:27 INFO [extract] partition 582 written rows=89395
+2026-11-26T02:30:30 DEBUG [metrics] gc pause 3511ms
+2026-11-26T02:30:33 DEBUG [extract] schema check ok for partition 847
+2026-11-26T02:30:36 WARN [extract] slow partition 89 took 2746ms
+2026-11-26T02:30:39 DEBUG [extract] heartbeat ok lag_ms=1960
+2026-11-26T02:30:42 WARN [extract] slow partition 959 took 32ms
+2026-11-26T02:30:45 INFO [extract] partition 393 written rows=31870
+2026-11-26T02:30:48 INFO [extract] partition 977 written rows=44204
+2026-11-26T02:30:51 INFO [extract] processed batch 268 rows=86679
+2026-11-26T02:30:54 DEBUG [metrics] gc pause 489ms
+2026-11-26T02:30:57 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:31:00 INFO [extract] partition 707 written rows=16389
+2026-11-26T02:31:03 INFO [extract] partition 377 written rows=81560
+2026-11-26T02:31:06 DEBUG [metrics] gc pause 1963ms
+2026-11-26T02:31:09 INFO [extract] committed offset 466
+2026-11-26T02:31:12 DEBUG [extract] schema check ok for partition 719
+2026-11-26T02:31:15 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:31:18 DEBUG [metrics] gc pause 2791ms
+2026-11-26T02:31:21 DEBUG [extract] heartbeat ok lag_ms=2168
+2026-11-26T02:31:24 WARN [extract] slow partition 80 took 464ms
+2026-11-26T02:31:27 INFO [extract] processed batch 849 rows=72781
+2026-11-26T02:31:30 DEBUG [metrics] gc pause 618ms
+2026-11-26T02:31:33 INFO [extract] committed offset 336
+2026-11-26T02:31:36 DEBUG [extract] heartbeat ok lag_ms=2941
+2026-11-26T02:31:39 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:31:42 INFO [extract] processed batch 465 rows=18294
+2026-11-26T02:31:45 DEBUG [extract] schema check ok for partition 468
+2026-11-26T02:31:48 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:31:51 INFO [extract] processed batch 406 rows=34352
+2026-11-26T02:31:54 INFO [extract] processed batch 764 rows=29560
+2026-11-26T02:31:57 DEBUG [extract] heartbeat ok lag_ms=1416
+2026-11-26T02:32:00 DEBUG [extract] heartbeat ok lag_ms=3833
+2026-11-26T02:32:03 DEBUG [extract] heartbeat ok lag_ms=134
+2026-11-26T02:32:06 INFO [extract] partition 419 written rows=24590
+2026-11-26T02:32:09 INFO [extract] committed offset 785
+2026-11-26T02:32:12 DEBUG [extract] schema check ok for partition 384
+2026-11-26T02:32:15 DEBUG [extract] schema check ok for partition 385
+2026-11-26T02:32:18 INFO [extract] committed offset 670
+2026-11-26T02:32:21 INFO [extract] committed offset 551
+2026-11-26T02:32:24 INFO [extract] committed offset 746
+2026-11-26T02:32:27 INFO [extract] processed batch 775 rows=3979
+2026-11-26T02:32:30 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:32:33 DEBUG [extract] schema check ok for partition 844
+2026-11-26T02:32:36 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:32:39 DEBUG [metrics] gc pause 136ms
+2026-11-26T02:32:42 DEBUG [extract] schema check ok for partition 630
+2026-11-26T02:32:45 DEBUG [metrics] gc pause 2437ms
+2026-11-26T02:32:48 INFO [extract] processed batch 458 rows=79352
+2026-11-26T02:32:51 INFO [extract] processed batch 251 rows=6798
+2026-11-26T02:32:54 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:32:57 INFO [extract] processed batch 144 rows=67046
+2026-11-26T02:33:00 DEBUG [metrics] gc pause 1311ms
+2026-11-26T02:33:03 WARN [extract] slow partition 243 took 3594ms
+2026-11-26T02:33:06 INFO [extract] committed offset 677
+2026-11-26T02:33:09 DEBUG [extract] schema check ok for partition 308
+2026-11-26T02:33:12 INFO [extract] committed offset 642
+2026-11-26T02:33:15 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:33:18 DEBUG [extract] schema check ok for partition 805
+2026-11-26T02:33:21 DEBUG [extract] schema check ok for partition 419
+2026-11-26T02:33:24 DEBUG [extract] schema check ok for partition 189
+2026-11-26T02:33:27 DEBUG [metrics] gc pause 1236ms
+2026-11-26T02:33:30 INFO [extract] committed offset 826
+2026-11-26T02:33:33 INFO [extract] processed batch 576 rows=55090
+2026-11-26T02:33:36 DEBUG [extract] schema check ok for partition 571
+2026-11-26T02:33:39 DEBUG [extract] schema check ok for partition 249
+2026-11-26T02:33:42 WARN [extract] slow partition 663 took 3782ms
+2026-11-26T02:33:45 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:33:48 DEBUG [metrics] gc pause 1549ms
+2026-11-26T02:33:51 INFO [extract] processed batch 895 rows=10539
+2026-11-26T02:33:54 DEBUG [metrics] gc pause 3566ms
+2026-11-26T02:33:57 WARN [extract] slow partition 311 took 872ms
+2026-11-26T02:34:00 DEBUG [metrics] gc pause 3064ms
+2026-11-26T02:34:03 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:34:06 DEBUG [metrics] gc pause 2266ms
+2026-11-26T02:34:09 WARN [extract] slow partition 795 took 1564ms
+2026-11-26T02:34:12 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:34:15 INFO [extract] partition 268 written rows=48139
+2026-11-26T02:34:18 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:34:21 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:34:24 DEBUG [metrics] gc pause 1700ms
+2026-11-26T02:34:27 INFO [extract] processed batch 577 rows=30002
+2026-11-26T02:34:30 INFO [extract] committed offset 17
+2026-11-26T02:34:33 DEBUG [extract] schema check ok for partition 303
+2026-11-26T02:34:36 WARN [extract] slow partition 236 took 2338ms
+2026-11-26T02:34:39 DEBUG [metrics] gc pause 2686ms
+2026-11-26T02:34:42 WARN [extract] slow partition 264 took 3963ms
+2026-11-26T02:34:45 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:34:48 WARN [extract] slow partition 174 took 2955ms
+2026-11-26T02:34:51 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:34:54 INFO [extract] processed batch 537 rows=5433
+2026-11-26T02:34:57 DEBUG [extract] heartbeat ok lag_ms=203
+2026-11-26T02:35:00 INFO [extract] processed batch 423 rows=19021
+2026-11-26T02:35:03 DEBUG [metrics] gc pause 42ms
+2026-11-26T02:35:06 DEBUG [metrics] gc pause 1533ms
+2026-11-26T02:35:09 INFO [extract] processed batch 633 rows=84588
+2026-11-26T02:35:12 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:35:15 INFO [extract] processed batch 545 rows=73305
+2026-11-26T02:35:18 INFO [extract] processed batch 18 rows=70391
+2026-11-26T02:35:21 INFO [extract] partition 549 written rows=38576
+2026-11-26T02:35:24 DEBUG [extract] schema check ok for partition 826
+2026-11-26T02:35:27 DEBUG [extract] heartbeat ok lag_ms=992
+2026-11-26T02:35:30 DEBUG [metrics] gc pause 1038ms
+2026-11-26T02:35:33 WARN [extract] slow partition 274 took 328ms
+2026-11-26T02:35:36 WARN [extract] slow partition 983 took 1885ms
+2026-11-26T02:35:39 DEBUG [metrics] gc pause 1233ms
+2026-11-26T02:35:42 DEBUG [extract] heartbeat ok lag_ms=3116
+2026-11-26T02:35:45 INFO [extract] processed batch 96 rows=54120
+2026-11-26T02:35:48 DEBUG [extract] schema check ok for partition 566
+2026-11-26T02:35:51 INFO [extract] processed batch 720 rows=23463
+2026-11-26T02:35:54 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:35:57 WARN [extract] slow partition 580 took 3670ms
+2026-11-26T02:36:00 INFO [extract] processed batch 236 rows=28710
+2026-11-26T02:36:03 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:36:06 DEBUG [extract] heartbeat ok lag_ms=3688
+2026-11-26T02:36:09 INFO [extract] processed batch 184 rows=42220
+2026-11-26T02:36:12 DEBUG [metrics] gc pause 3086ms
+2026-11-26T02:36:15 DEBUG [extract] schema check ok for partition 952
+2026-11-26T02:36:18 INFO [extract] committed offset 578
+2026-11-26T02:36:21 DEBUG [extract] schema check ok for partition 694
+2026-11-26T02:36:24 DEBUG [extract] schema check ok for partition 774
+2026-11-26T02:36:27 DEBUG [extract] heartbeat ok lag_ms=224
+2026-11-26T02:36:30 DEBUG [extract] heartbeat ok lag_ms=3440
+2026-11-26T02:36:33 DEBUG [extract] heartbeat ok lag_ms=3154
+2026-11-26T02:36:36 DEBUG [extract] schema check ok for partition 993
+2026-11-26T02:36:39 INFO [extract] partition 803 written rows=60054
+2026-11-26T02:36:42 DEBUG [metrics] gc pause 3859ms
+2026-11-26T02:36:45 DEBUG [extract] schema check ok for partition 443
+2026-11-26T02:36:48 DEBUG [extract] schema check ok for partition 88
+2026-11-26T02:36:51 DEBUG [metrics] gc pause 341ms
+2026-11-26T02:36:54 INFO [extract] partition 158 written rows=50807
+2026-11-26T02:36:57 INFO [extract] committed offset 758
+2026-11-26T02:37:00 WARN [extract] slow partition 110 took 26ms
+2026-11-26T02:37:03 INFO [extract] partition 456 written rows=48175
+2026-11-26T02:37:06 INFO [extract] partition 105 written rows=18367
+2026-11-26T02:37:09 INFO [extract] committed offset 442
+2026-11-26T02:37:12 DEBUG [extract] schema check ok for partition 106
+2026-11-26T02:37:15 WARN [extract] slow partition 568 took 2450ms
+2026-11-26T02:37:18 WARN [extract] slow partition 885 took 55ms
+2026-11-26T02:37:21 INFO [extract] partition 424 written rows=51829
+2026-11-26T02:37:24 DEBUG [extract] heartbeat ok lag_ms=3712
+2026-11-26T02:37:27 DEBUG [metrics] gc pause 699ms
+2026-11-26T02:37:30 DEBUG [extract] schema check ok for partition 174
+2026-11-26T02:37:33 INFO [extract] partition 275 written rows=65634
+2026-11-26T02:37:36 DEBUG [extract] heartbeat ok lag_ms=1135
+2026-11-26T02:37:39 DEBUG [extract] schema check ok for partition 307
+2026-11-26T02:37:42 DEBUG [extract] heartbeat ok lag_ms=3872
+2026-11-26T02:37:45 DEBUG [metrics] gc pause 2035ms
+2026-11-26T02:37:48 DEBUG [metrics] gc pause 559ms
+2026-11-26T02:37:51 INFO [extract] partition 7 written rows=52864
+2026-11-26T02:37:54 DEBUG [extract] schema check ok for partition 824
+2026-11-26T02:37:57 WARN [extract] slow partition 441 took 3995ms
+2026-11-26T02:38:00 INFO [extract] committed offset 308
+2026-11-26T02:38:03 DEBUG [metrics] gc pause 732ms
+2026-11-26T02:38:06 DEBUG [extract] schema check ok for partition 992
+2026-11-26T02:38:09 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:38:12 DEBUG [metrics] gc pause 1153ms
+2026-11-26T02:38:15 DEBUG [extract] schema check ok for partition 374
+2026-11-26T02:38:18 DEBUG [metrics] gc pause 741ms
+2026-11-26T02:38:21 INFO [extract] processed batch 976 rows=61505
+2026-11-26T02:38:24 DEBUG [metrics] gc pause 3409ms
+2026-11-26T02:38:27 DEBUG [extract] heartbeat ok lag_ms=2761
+2026-11-26T02:38:30 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:38:33 DEBUG [metrics] gc pause 636ms
+2026-11-26T02:38:36 DEBUG [extract] schema check ok for partition 809
+2026-11-26T02:38:39 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:38:42 DEBUG [extract] schema check ok for partition 548
+2026-11-26T02:38:45 DEBUG [extract] schema check ok for partition 557
+2026-11-26T02:38:48 WARN [extract] slow partition 719 took 2437ms
+2026-11-26T02:38:51 DEBUG [extract] heartbeat ok lag_ms=2698
+2026-11-26T02:38:54 WARN [extract] slow partition 171 took 2514ms
+2026-11-26T02:38:57 INFO [extract] processed batch 577 rows=85545
+2026-11-26T02:39:00 DEBUG [extract] schema check ok for partition 991
+2026-11-26T02:39:03 DEBUG [extract] schema check ok for partition 109
+2026-11-26T02:39:06 INFO [extract] partition 228 written rows=67935
+2026-11-26T02:39:09 DEBUG [metrics] gc pause 1607ms
+2026-11-26T02:39:12 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:39:15 INFO [extract] committed offset 354
+2026-11-26T02:39:18 DEBUG [extract] heartbeat ok lag_ms=3775
+2026-11-26T02:39:21 DEBUG [extract] heartbeat ok lag_ms=1431
+2026-11-26T02:39:24 INFO [extract] partition 352 written rows=60681
+2026-11-26T02:39:27 DEBUG [metrics] gc pause 1431ms
+2026-11-26T02:39:30 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:39:33 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:39:36 INFO [extract] processed batch 830 rows=16084
+2026-11-26T02:39:39 WARN [extract] slow partition 664 took 2778ms
+2026-11-26T02:39:42 INFO [extract] committed offset 953
+2026-11-26T02:39:45 INFO [extract] committed offset 566
+2026-11-26T02:39:48 DEBUG [extract] schema check ok for partition 982
+2026-11-26T02:39:51 DEBUG [extract] schema check ok for partition 645
+2026-11-26T02:39:54 DEBUG [extract] schema check ok for partition 406
+2026-11-26T02:39:57 DEBUG [metrics] gc pause 1764ms
+2026-11-26T02:40:00 DEBUG [extract] schema check ok for partition 5
+2026-11-26T02:40:03 INFO [extract] partition 771 written rows=9200
+2026-11-26T02:40:06 DEBUG [extract] heartbeat ok lag_ms=770
+2026-11-26T02:40:09 WARN [extract] slow partition 334 took 1879ms
+2026-11-26T02:40:12 DEBUG [extract] heartbeat ok lag_ms=3538
+2026-11-26T02:40:15 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:40:18 DEBUG [extract] schema check ok for partition 626
+2026-11-26T02:40:21 DEBUG [extract] heartbeat ok lag_ms=3468
+2026-11-26T02:40:24 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:40:27 INFO [extract] partition 941 written rows=81541
+2026-11-26T02:40:30 DEBUG [extract] heartbeat ok lag_ms=1287
+2026-11-26T02:40:33 DEBUG [extract] heartbeat ok lag_ms=484
+2026-11-26T02:40:36 INFO [extract] committed offset 383
+2026-11-26T02:40:39 DEBUG [extract] schema check ok for partition 429
+2026-11-26T02:40:42 DEBUG [extract] schema check ok for partition 434
+2026-11-26T02:40:45 INFO [extract] committed offset 569
+2026-11-26T02:40:48 INFO [extract] partition 144 written rows=25523
+2026-11-26T02:40:51 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:40:54 WARN [extract] slow partition 975 took 1989ms
+2026-11-26T02:40:57 INFO [extract] committed offset 200
+2026-11-26T02:41:00 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:41:03 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:41:06 INFO [extract] processed batch 815 rows=29905
+2026-11-26T02:41:09 INFO [extract] processed batch 282 rows=30470
+2026-11-26T02:41:12 INFO [extract] partition 173 written rows=60942
+2026-11-26T02:41:15 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:41:18 DEBUG [extract] heartbeat ok lag_ms=3377
+2026-11-26T02:41:21 WARN [extract] slow partition 556 took 3117ms
+2026-11-26T02:41:24 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:41:27 DEBUG [extract] heartbeat ok lag_ms=3082
+2026-11-26T02:41:30 DEBUG [metrics] gc pause 1847ms
+2026-11-26T02:41:33 INFO [extract] partition 357 written rows=12401
+2026-11-26T02:41:36 DEBUG [extract] heartbeat ok lag_ms=864
+2026-11-26T02:41:39 WARN [extract] slow partition 882 took 2596ms
+2026-11-26T02:41:42 DEBUG [extract] schema check ok for partition 170
+2026-11-26T02:41:45 DEBUG [metrics] gc pause 3304ms
+2026-11-26T02:41:48 INFO [extract] processed batch 584 rows=46982
+2026-11-26T02:41:51 INFO [extract] partition 612 written rows=71617
+2026-11-26T02:41:54 WARN [extract] slow partition 721 took 1190ms
+2026-11-26T02:41:57 INFO [extract] partition 976 written rows=68425
+2026-11-26T02:42:00 DEBUG [extract] heartbeat ok lag_ms=3768
+2026-11-26T02:42:03 INFO [extract] processed batch 284 rows=86969
+2026-11-26T02:42:06 INFO [extract] committed offset 256
+2026-11-26T02:42:09 WARN [extract] slow partition 849 took 3123ms
+2026-11-26T02:42:12 DEBUG [extract] schema check ok for partition 502
+2026-11-26T02:42:15 INFO [extract] partition 643 written rows=55293
+2026-11-26T02:42:18 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:42:21 DEBUG [extract] heartbeat ok lag_ms=3076
+2026-11-26T02:42:24 INFO [extract] partition 712 written rows=49374
+2026-11-26T02:42:27 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:42:30 DEBUG [extract] heartbeat ok lag_ms=2605
+2026-11-26T02:42:33 WARN [extract] slow partition 871 took 3264ms
+2026-11-26T02:42:36 DEBUG [extract] schema check ok for partition 224
+2026-11-26T02:42:39 DEBUG [metrics] gc pause 1327ms
+2026-11-26T02:42:42 INFO [extract] partition 346 written rows=72737
+2026-11-26T02:42:45 INFO [extract] committed offset 580
+2026-11-26T02:42:48 WARN [extract] slow partition 916 took 193ms
+2026-11-26T02:42:51 DEBUG [extract] heartbeat ok lag_ms=71
+2026-11-26T02:42:54 DEBUG [extract] heartbeat ok lag_ms=1812
+2026-11-26T02:42:57 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:43:00 INFO [extract] committed offset 904
+2026-11-26T02:43:03 INFO [extract] committed offset 896
+2026-11-26T02:43:06 WARN [extract] slow partition 257 took 1528ms
+2026-11-26T02:43:09 INFO [extract] committed offset 54
+2026-11-26T02:43:12 INFO [extract] partition 744 written rows=31689
+2026-11-26T02:43:15 DEBUG [extract] heartbeat ok lag_ms=9
+2026-11-26T02:43:18 DEBUG [metrics] gc pause 548ms
+2026-11-26T02:43:21 DEBUG [metrics] gc pause 43ms
+2026-11-26T02:43:24 INFO [extract] processed batch 713 rows=46032
+2026-11-26T02:43:27 DEBUG [extract] heartbeat ok lag_ms=2847
+2026-11-26T02:43:30 INFO [extract] committed offset 490
+2026-11-26T02:43:33 DEBUG [extract] schema check ok for partition 92
+2026-11-26T02:43:36 WARN [extract] slow partition 377 took 566ms
+2026-11-26T02:43:39 DEBUG [extract] schema check ok for partition 793
+2026-11-26T02:43:42 INFO [extract] committed offset 71
+2026-11-26T02:43:45 INFO [extract] processed batch 625 rows=86199
+2026-11-26T02:43:48 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:43:51 INFO [extract] committed offset 942
+2026-11-26T02:43:54 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:43:57 DEBUG [extract] heartbeat ok lag_ms=2419
+2026-11-26T02:44:00 DEBUG [extract] schema check ok for partition 360
+2026-11-26T02:44:03 INFO [extract] committed offset 254
+2026-11-26T02:44:06 DEBUG [extract] heartbeat ok lag_ms=2466
+2026-11-26T02:44:09 INFO [extract] partition 798 written rows=4515
+2026-11-26T02:44:12 INFO [extract] partition 211 written rows=68862
+2026-11-26T02:44:15 DEBUG [metrics] gc pause 1215ms
+2026-11-26T02:44:18 INFO [extract] processed batch 803 rows=32370
+2026-11-26T02:44:21 DEBUG [extract] schema check ok for partition 116
+2026-11-26T02:44:24 DEBUG [extract] heartbeat ok lag_ms=1484
+2026-11-26T02:44:27 WARN [extract] slow partition 136 took 3530ms
+2026-11-26T02:44:30 DEBUG [extract] schema check ok for partition 375
+2026-11-26T02:44:33 INFO [extract] committed offset 782
+2026-11-26T02:44:36 DEBUG [extract] heartbeat ok lag_ms=281
+2026-11-26T02:44:39 INFO [extract] processed batch 269 rows=29277
+2026-11-26T02:44:42 INFO [extract] processed batch 972 rows=53163
+2026-11-26T02:44:45 INFO [extract] partition 644 written rows=66673
+2026-11-26T02:44:48 DEBUG [extract] schema check ok for partition 434
+2026-11-26T02:44:51 INFO [extract] committed offset 285
+2026-11-26T02:44:54 DEBUG [extract] heartbeat ok lag_ms=3995
+2026-11-26T02:44:57 INFO [extract] committed offset 550
+2026-11-26T02:45:00 DEBUG [extract] heartbeat ok lag_ms=2994
+2026-11-26T02:45:03 DEBUG [metrics] gc pause 358ms
+2026-11-26T02:45:06 DEBUG [extract] schema check ok for partition 119
+2026-11-26T02:45:09 INFO [extract] processed batch 317 rows=88304
+2026-11-26T02:45:12 INFO [extract] committed offset 123
+2026-11-26T02:45:15 INFO [extract] committed offset 719
+2026-11-26T02:45:18 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:45:21 INFO [extract] partition 171 written rows=49741
+2026-11-26T02:45:24 INFO [extract] partition 751 written rows=16473
+2026-11-26T02:45:27 INFO [extract] processed batch 344 rows=57272
+2026-11-26T02:45:30 DEBUG [extract] heartbeat ok lag_ms=2575
+2026-11-26T02:45:33 DEBUG [extract] heartbeat ok lag_ms=2097
+2026-11-26T02:45:36 WARN [extract] slow partition 57 took 3524ms
+2026-11-26T02:45:39 INFO [extract] committed offset 377
+2026-11-26T02:45:42 DEBUG [extract] heartbeat ok lag_ms=2766
+2026-11-26T02:45:45 DEBUG [extract] heartbeat ok lag_ms=15
+2026-11-26T02:45:48 INFO [extract] processed batch 880 rows=2610
+2026-11-26T02:45:51 INFO [extract] processed batch 484 rows=48707
+2026-11-26T02:45:54 INFO [extract] committed offset 184
+2026-11-26T02:45:57 DEBUG [extract] schema check ok for partition 230
+2026-11-26T02:46:00 DEBUG [extract] schema check ok for partition 938
+2026-11-26T02:46:03 DEBUG [extract] heartbeat ok lag_ms=494
+2026-11-26T02:46:06 INFO [extract] processed batch 184 rows=30253
+2026-11-26T02:46:09 INFO [extract] processed batch 977 rows=53550
+2026-11-26T02:46:12 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:46:15 INFO [extract] partition 336 written rows=12322
+2026-11-26T02:46:18 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:46:21 INFO [extract] partition 578 written rows=40834
+2026-11-26T02:46:24 DEBUG [metrics] gc pause 2428ms
+2026-11-26T02:46:27 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:46:30 DEBUG [metrics] gc pause 3824ms
+2026-11-26T02:46:33 DEBUG [extract] schema check ok for partition 25
+2026-11-26T02:46:36 WARN [extract] slow partition 652 took 3900ms
+2026-11-26T02:46:39 WARN [extract] slow partition 2 took 1546ms
+2026-11-26T02:46:42 INFO [extract] partition 107 written rows=27895
+2026-11-26T02:46:45 DEBUG [metrics] gc pause 3942ms
+2026-11-26T02:46:48 INFO [extract] processed batch 996 rows=19661
+2026-11-26T02:46:51 INFO [extract] partition 96 written rows=6754
+2026-11-26T02:46:54 DEBUG [metrics] gc pause 1696ms
+2026-11-26T02:46:57 WARN [extract] slow partition 470 took 2383ms
+2026-11-26T02:47:00 DEBUG [extract] heartbeat ok lag_ms=2615
+2026-11-26T02:47:03 DEBUG [extract] schema check ok for partition 77
+2026-11-26T02:47:06 INFO [extract] processed batch 446 rows=87827
+2026-11-26T02:47:09 INFO [extract] committed offset 243
+2026-11-26T02:47:12 WARN [extract] slow partition 949 took 2875ms
+2026-11-26T02:47:15 WARN [extract] slow partition 326 took 1118ms
+2026-11-26T02:47:18 DEBUG [metrics] gc pause 562ms
+2026-11-26T02:47:21 DEBUG [extract] heartbeat ok lag_ms=678
+2026-11-26T02:47:24 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:47:27 DEBUG [extract] heartbeat ok lag_ms=3956
+2026-11-26T02:47:30 DEBUG [metrics] gc pause 1902ms
+2026-11-26T02:47:33 INFO [extract] partition 873 written rows=16717
+2026-11-26T02:47:36 INFO [extract] committed offset 827
+2026-11-26T02:47:39 INFO [extract] processed batch 221 rows=43964
+2026-11-26T02:47:42 DEBUG [extract] heartbeat ok lag_ms=3971
+2026-11-26T02:47:45 WARN [extract] slow partition 406 took 205ms
+2026-11-26T02:47:48 INFO [extract] partition 267 written rows=23789
+2026-11-26T02:47:51 DEBUG [extract] schema check ok for partition 876
+2026-11-26T02:47:54 DEBUG [metrics] gc pause 422ms
+2026-11-26T02:47:57 INFO [extract] committed offset 125
+2026-11-26T02:48:00 DEBUG [metrics] gc pause 3378ms
+2026-11-26T02:48:03 DEBUG [extract] schema check ok for partition 382
+2026-11-26T02:48:06 DEBUG [extract] heartbeat ok lag_ms=1065
+2026-11-26T02:48:09 DEBUG [extract] heartbeat ok lag_ms=814
+2026-11-26T02:48:12 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:48:15 WARN [extract] slow partition 126 took 3864ms
+2026-11-26T02:48:18 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:48:21 DEBUG [extract] schema check ok for partition 842
+2026-11-26T02:48:24 INFO [extract] processed batch 392 rows=56923
+2026-11-26T02:48:27 WARN [extract] slow partition 220 took 1131ms
+2026-11-26T02:48:30 INFO [extract] partition 457 written rows=20481
+2026-11-26T02:48:33 DEBUG [metrics] gc pause 2048ms
+2026-11-26T02:48:36 DEBUG [extract] schema check ok for partition 904
+2026-11-26T02:48:39 INFO [extract] processed batch 90 rows=37670
+2026-11-26T02:48:42 INFO [extract] committed offset 430
+2026-11-26T02:48:45 DEBUG [metrics] gc pause 3260ms
+2026-11-26T02:48:48 INFO [extract] processed batch 392 rows=48069
+2026-11-26T02:48:51 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:48:54 WARN [extract] slow partition 398 took 741ms
+2026-11-26T02:48:57 INFO [extract] processed batch 327 rows=79265
+2026-11-26T02:49:00 INFO [extract] processed batch 918 rows=37822
+2026-11-26T02:49:03 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:49:06 DEBUG [metrics] gc pause 415ms
+2026-11-26T02:49:09 DEBUG [metrics] gc pause 1096ms
+2026-11-26T02:49:12 INFO [extract] processed batch 783 rows=29758
+2026-11-26T02:49:15 DEBUG [extract] schema check ok for partition 364
+2026-11-26T02:49:18 DEBUG [metrics] gc pause 3307ms
+2026-11-26T02:49:21 WARN [extract] slow partition 936 took 120ms
+2026-11-26T02:49:24 WARN [extract] slow partition 971 took 2313ms
+2026-11-26T02:49:27 INFO [extract] committed offset 577
+2026-11-26T02:49:30 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:49:33 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:49:36 DEBUG [metrics] gc pause 86ms
+2026-11-26T02:49:39 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:49:42 DEBUG [metrics] gc pause 1400ms
+2026-11-26T02:49:45 INFO [extract] committed offset 941
+2026-11-26T02:49:48 INFO [extract] processed batch 152 rows=77888
+2026-11-26T02:49:51 INFO [extract] committed offset 793
+2026-11-26T02:49:54 WARN [extract] slow partition 984 took 1535ms
+2026-11-26T02:49:57 DEBUG [extract] schema check ok for partition 601
+2026-11-26T02:50:00 INFO [extract] partition 331 written rows=18884
+2026-11-26T02:50:03 DEBUG [extract] schema check ok for partition 811
+2026-11-26T02:50:06 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:50:09 WARN [extract] slow partition 229 took 2417ms
+2026-11-26T02:50:12 INFO [extract] committed offset 388
+2026-11-26T02:50:15 INFO [extract] partition 131 written rows=24292
+2026-11-26T02:50:18 INFO [extract] processed batch 972 rows=76082
+2026-11-26T02:50:21 INFO [extract] processed batch 187 rows=79956
+2026-11-26T02:50:24 DEBUG [metrics] gc pause 431ms
+2026-11-26T02:50:27 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:50:30 DEBUG [extract] heartbeat ok lag_ms=1313
+2026-11-26T02:50:33 INFO [extract] committed offset 652
+2026-11-26T02:50:36 WARN [extract] slow partition 458 took 1091ms
+2026-11-26T02:50:39 DEBUG [metrics] gc pause 1440ms
+2026-11-26T02:50:42 INFO [extract] partition 806 written rows=15160
+2026-11-26T02:50:45 INFO [extract] processed batch 50 rows=51585
+2026-11-26T02:50:48 DEBUG [extract] schema check ok for partition 993
+2026-11-26T02:50:51 DEBUG [extract] schema check ok for partition 505
+2026-11-26T02:50:54 DEBUG [extract] schema check ok for partition 104
+2026-11-26T02:50:57 DEBUG [metrics] gc pause 306ms
+2026-11-26T02:51:00 INFO [extract] processed batch 302 rows=3631
+2026-11-26T02:51:03 INFO [extract] partition 975 written rows=14726
+2026-11-26T02:51:06 WARN [extract] slow partition 175 took 664ms
+2026-11-26T02:51:09 DEBUG [extract] heartbeat ok lag_ms=1389
+2026-11-26T02:51:12 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:51:15 INFO [extract] committed offset 622
+2026-11-26T02:51:18 INFO [extract] processed batch 104 rows=44397
+2026-11-26T02:51:21 DEBUG [metrics] gc pause 2962ms
+2026-11-26T02:51:24 INFO [extract] partition 677 written rows=37899
+2026-11-26T02:51:27 DEBUG [metrics] gc pause 1614ms
+2026-11-26T02:51:30 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:51:33 INFO [extract] processed batch 438 rows=12485
+2026-11-26T02:51:36 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:51:39 DEBUG [metrics] gc pause 1200ms
+2026-11-26T02:51:42 DEBUG [extract] heartbeat ok lag_ms=1268
+2026-11-26T02:51:45 DEBUG [extract] schema check ok for partition 483
+2026-11-26T02:51:48 INFO [extract] partition 94 written rows=85130
+2026-11-26T02:51:51 DEBUG [extract] schema check ok for partition 190
+2026-11-26T02:51:54 DEBUG [extract] schema check ok for partition 379
+2026-11-26T02:51:57 INFO [extract] processed batch 270 rows=58637
+2026-11-26T02:52:00 INFO [extract] partition 232 written rows=36200
+2026-11-26T02:52:03 INFO [extract] processed batch 155 rows=88486
+2026-11-26T02:52:06 DEBUG [extract] heartbeat ok lag_ms=3315
+2026-11-26T02:52:09 DEBUG [extract] schema check ok for partition 995
+2026-11-26T02:52:12 INFO [extract] processed batch 861 rows=51738
+2026-11-26T02:52:15 DEBUG [extract] schema check ok for partition 989
+2026-11-26T02:52:18 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:52:21 INFO [extract] partition 81 written rows=52747
+2026-11-26T02:52:24 INFO [extract] processed batch 515 rows=75870
+2026-11-26T02:52:27 INFO [extract] committed offset 124
+2026-11-26T02:52:30 INFO [extract] committed offset 996
+2026-11-26T02:52:33 DEBUG [metrics] gc pause 1739ms
+2026-11-26T02:52:36 DEBUG [extract] heartbeat ok lag_ms=832
+2026-11-26T02:52:39 INFO [extract] committed offset 855
+2026-11-26T02:52:42 WARN [extract] slow partition 933 took 361ms
+2026-11-26T02:52:45 DEBUG [extract] schema check ok for partition 570
+2026-11-26T02:52:48 WARN [extract] slow partition 878 took 2133ms
+2026-11-26T02:52:51 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:52:54 DEBUG [extract] schema check ok for partition 116
+2026-11-26T02:52:57 INFO [extract] committed offset 581
+2026-11-26T02:53:00 DEBUG [extract] heartbeat ok lag_ms=2309
+2026-11-26T02:53:03 DEBUG [extract] heartbeat ok lag_ms=3558
+2026-11-26T02:53:06 WARN [extract] slow partition 899 took 1086ms
+2026-11-26T02:53:09 DEBUG [extract] schema check ok for partition 671
+2026-11-26T02:53:12 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:53:15 DEBUG [extract] schema check ok for partition 148
+2026-11-26T02:53:18 DEBUG [extract] schema check ok for partition 40
+2026-11-26T02:53:21 WARN [extract] slow partition 708 took 206ms
+2026-11-26T02:53:24 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:53:27 WARN [extract] slow partition 21 took 3353ms
+2026-11-26T02:53:30 INFO [extract] partition 319 written rows=37745
+2026-11-26T02:53:33 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:53:36 DEBUG [metrics] gc pause 3995ms
+2026-11-26T02:53:39 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:53:42 DEBUG [extract] schema check ok for partition 620
+2026-11-26T02:53:45 DEBUG [metrics] gc pause 3746ms
+2026-11-26T02:53:48 DEBUG [extract] schema check ok for partition 759
+2026-11-26T02:53:51 WARN [extract] slow partition 841 took 2115ms
+2026-11-26T02:53:54 INFO [extract] committed offset 68
+2026-11-26T02:53:57 DEBUG [extract] schema check ok for partition 139
+2026-11-26T02:54:00 INFO [extract] processed batch 178 rows=26265
+2026-11-26T02:54:03 DEBUG [metrics] gc pause 1026ms
+2026-11-26T02:54:06 INFO [extract] processed batch 468 rows=7626
+2026-11-26T02:54:09 WARN [extract] slow partition 722 took 1127ms
+2026-11-26T02:54:12 WARN [extract] slow partition 844 took 2073ms
+2026-11-26T02:54:15 DEBUG [extract] schema check ok for partition 651
+2026-11-26T02:54:18 INFO [extract] processed batch 248 rows=49819
+2026-11-26T02:54:21 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:54:24 WARN [extract] slow partition 353 took 3436ms
+2026-11-26T02:54:27 INFO [extract] partition 767 written rows=12847
+2026-11-26T02:54:30 INFO [extract] processed batch 396 rows=7507
+2026-11-26T02:54:33 DEBUG [metrics] gc pause 2656ms
+2026-11-26T02:54:36 DEBUG [metrics] gc pause 1107ms
+2026-11-26T02:54:39 DEBUG [extract] schema check ok for partition 526
+2026-11-26T02:54:42 INFO [extract] processed batch 486 rows=18342
+2026-11-26T02:54:45 INFO [extract] committed offset 616
+2026-11-26T02:54:48 INFO [extract] partition 623 written rows=41037
+2026-11-26T02:54:51 INFO [extract] partition 434 written rows=50345
+2026-11-26T02:54:54 WARN [extract] slow partition 471 took 898ms
+2026-11-26T02:54:57 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:55:00 DEBUG [extract] schema check ok for partition 599
+2026-11-26T02:55:03 WARN [extract] slow partition 575 took 2437ms
+2026-11-26T02:55:06 INFO [extract] partition 306 written rows=15169
+2026-11-26T02:55:09 DEBUG [extract] heartbeat ok lag_ms=2628
+2026-11-26T02:55:12 WARN [extract] slow partition 883 took 1074ms
+2026-11-26T02:55:15 INFO [extract] partition 193 written rows=20651
+2026-11-26T02:55:18 DEBUG [metrics] gc pause 3304ms
+2026-11-26T02:55:21 DEBUG [extract] schema check ok for partition 677
+2026-11-26T02:55:24 INFO [extract] committed offset 739
+2026-11-26T02:55:27 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:55:30 DEBUG [extract] schema check ok for partition 415
+2026-11-26T02:55:33 INFO [extract] processed batch 598 rows=75978
+2026-11-26T02:55:36 DEBUG [metrics] gc pause 2816ms
+2026-11-26T02:55:39 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:55:42 INFO [extract] partition 866 written rows=23280
+2026-11-26T02:55:45 INFO [extract] committed offset 301
+2026-11-26T02:55:48 INFO [extract] committed offset 759
+2026-11-26T02:55:51 INFO [extract] committed offset 970
+2026-11-26T02:55:54 DEBUG [extract] heartbeat ok lag_ms=919
+2026-11-26T02:55:57 INFO [extract] partition 431 written rows=44426
+2026-11-26T02:56:00 INFO [extract] partition 600 written rows=39541
+2026-11-26T02:56:03 DEBUG [extract] heartbeat ok lag_ms=3553
+2026-11-26T02:56:06 DEBUG [extract] heartbeat ok lag_ms=2054
+2026-11-26T02:56:09 DEBUG [extract] heartbeat ok lag_ms=2175
+2026-11-26T02:56:12 INFO [extract] partition 424 written rows=8086
+2026-11-26T02:56:15 INFO [extract] committed offset 141
+2026-11-26T02:56:18 DEBUG [extract] schema check ok for partition 584
+2026-11-26T02:56:21 WARN [extract] slow partition 884 took 3195ms
+2026-11-26T02:56:24 DEBUG [extract] heartbeat ok lag_ms=2589
+2026-11-26T02:56:27 INFO [extract] committed offset 321
+2026-11-26T02:56:30 INFO [extract] processed batch 463 rows=36851
+2026-11-26T02:56:33 INFO [extract] committed offset 591
+2026-11-26T02:56:36 DEBUG [extract] heartbeat ok lag_ms=1781
+2026-11-26T02:56:39 DEBUG [extract] schema check ok for partition 414
+2026-11-26T02:56:42 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:56:45 DEBUG [metrics] gc pause 3896ms
+2026-11-26T02:56:48 INFO [extract] processed batch 914 rows=43233
+2026-11-26T02:56:51 DEBUG [metrics] gc pause 21ms
+2026-11-26T02:56:54 DEBUG [metrics] gc pause 1283ms
+2026-11-26T02:56:57 INFO [extract] committed offset 106
+2026-11-26T02:57:00 INFO [extract] partition 172 written rows=9557
+2026-11-26T02:57:03 INFO [extract] processed batch 306 rows=39119
+2026-11-26T02:57:06 WARN [extract] slow partition 445 took 1408ms
+2026-11-26T02:57:09 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:57:12 DEBUG [extract] schema check ok for partition 20
+2026-11-26T02:57:15 INFO [extract] committed offset 217
+2026-11-26T02:57:18 INFO [extract] committed offset 127
+2026-11-26T02:57:21 INFO [extract] processed batch 385 rows=84928
+2026-11-26T02:57:24 INFO [extract] processed batch 609 rows=7286
+2026-11-26T02:57:27 DEBUG [extract] heartbeat ok lag_ms=202
+2026-11-26T02:57:30 DEBUG [extract] heartbeat ok lag_ms=1562
+2026-11-26T02:57:33 DEBUG [extract] heartbeat ok lag_ms=1948
+2026-11-26T02:57:36 INFO [extract] committed offset 211
+2026-11-26T02:57:39 INFO [extract] partition 431 written rows=87725
+2026-11-26T02:57:42 INFO [extract] partition 638 written rows=80381
+2026-11-26T02:57:45 INFO [extract] committed offset 429
+2026-11-26T02:57:48 DEBUG [extract] heartbeat ok lag_ms=3219
+2026-11-26T02:57:51 DEBUG [extract] heartbeat ok lag_ms=2499
+2026-11-26T02:57:54 DEBUG [metrics] gc pause 3410ms
+2026-11-26T02:57:57 DEBUG [metrics] gc pause 1214ms
+2026-11-26T02:58:00 INFO [extract] committed offset 41
+2026-11-26T02:58:03 DEBUG [metrics] gc pause 1359ms
+2026-11-26T02:58:06 DEBUG [metrics] gc pause 2756ms
+2026-11-26T02:58:09 DEBUG [extract] heartbeat ok lag_ms=3426
+2026-11-26T02:58:12 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:58:15 DEBUG [extract] heartbeat ok lag_ms=3710
+2026-11-26T02:58:18 INFO [extract] partition 660 written rows=31298
+2026-11-26T02:58:21 INFO [extract] partition 271 written rows=61853
+2026-11-26T02:58:24 DEBUG [extract] heartbeat ok lag_ms=3585
+2026-11-26T02:58:27 INFO [extract] processed batch 873 rows=39085
+2026-11-26T02:58:30 WARN [extract] slow partition 437 took 394ms
+2026-11-26T02:58:33 INFO [extract] processed batch 10 rows=19139
+2026-11-26T02:58:36 INFO [extract] committed offset 337
+2026-11-26T02:58:39 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:58:42 DEBUG [extract] heartbeat ok lag_ms=754
+2026-11-26T02:58:45 DEBUG [extract] heartbeat ok lag_ms=3946
+2026-11-26T02:58:48 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:58:51 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:58:54 INFO [extract] committed offset 116
+2026-11-26T02:58:57 INFO [extract] processed batch 966 rows=21892
+2026-11-26T02:59:00 DEBUG [extract] schema check ok for partition 934
+2026-11-26T02:59:03 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:59:06 WARN [extract] slow partition 627 took 3538ms
+2026-11-26T02:59:09 INFO [extract] committed offset 495
+2026-11-26T02:59:12 DEBUG [extract] schema check ok for partition 452
+2026-11-26T02:59:15 INFO [extract] partition 671 written rows=42187
+2026-11-26T02:59:18 DEBUG [metrics] gc pause 3581ms
+2026-11-26T02:59:21 WARN [extract] slow partition 532 took 2824ms
+2026-11-26T02:59:24 DEBUG [extract] heartbeat ok lag_ms=2981
+2026-11-26T02:59:27 DEBUG [metrics] gc pause 2723ms
+2026-11-26T02:59:30 DEBUG [extract] schema check ok for partition 153
+2026-11-26T02:59:33 INFO [extract] processed batch 12 rows=85331
+2026-11-26T02:59:36 INFO [extract] committed offset 518
+2026-11-26T02:59:39 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:59:42 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:59:45 INFO [extract] partition 52 written rows=67444
+2026-11-26T02:59:48 DEBUG [extract] schema check ok for partition 413
+2026-11-26T02:59:51 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:59:54 DEBUG [extract] heartbeat ok lag_ms=1836
+2026-11-26T02:59:57 WARN [extract] slow partition 122 took 3057ms
+2026-11-26T03:00:00 INFO [extract] processed batch 106 rows=53879
+2026-11-26T03:00:03 INFO [extract] processed batch 571 rows=72971
+2026-11-26T03:00:06 DEBUG [extract] heartbeat ok lag_ms=3950
+2026-11-26T03:00:09 INFO [extract] partition 912 written rows=67628
+2026-11-26T03:00:12 DEBUG [metrics] gc pause 1873ms
+2026-11-26T03:00:15 WARN [extract] slow partition 373 took 3349ms
+2026-11-26T03:00:18 DEBUG [metrics] gc pause 1364ms
+2026-11-26T03:00:21 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T03:00:24 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T03:00:27 DEBUG [metrics] gc pause 1459ms
+2026-11-26T03:00:30 INFO [extract] partition 561 written rows=69417
+2026-11-26T03:00:33 DEBUG [extract] heartbeat ok lag_ms=2021
+2026-11-26T03:00:36 INFO [extract] committed offset 842
+2026-11-26T03:00:39 INFO [extract] partition 626 written rows=26679
+2026-11-26T03:00:42 DEBUG [extract] heartbeat ok lag_ms=888
+2026-11-26T03:00:45 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T03:00:48 WARN [extract] slow partition 111 took 195ms
+2026-11-26T03:00:51 DEBUG [extract] heartbeat ok lag_ms=1878
+2026-11-26T03:00:54 INFO [extract] committed offset 987
+2026-11-26T03:00:57 INFO [extract] processed batch 567 rows=57729
+2026-11-26T03:01:00 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T03:01:03 INFO [extract] committed offset 709
+2026-11-26T03:01:06 INFO [extract] committed offset 107
+2026-11-26T03:01:09 WARN [extract] slow partition 517 took 1719ms
+2026-11-26T03:01:12 DEBUG [metrics] gc pause 3951ms
+2026-11-26T03:01:15 WARN [extract] slow partition 994 took 1859ms
+2026-11-26T03:01:18 INFO [extract] committed offset 142
+2026-11-26T03:01:21 INFO [extract] partition 864 written rows=72802
+2026-11-26T03:01:24 WARN [extract] slow partition 729 took 2596ms
+2026-11-26T03:01:27 DEBUG [metrics] gc pause 2561ms
+2026-11-26T03:01:30 INFO [extract] partition 704 written rows=46258
+2026-11-26T03:01:33 INFO [extract] committed offset 728
+2026-11-26T03:01:36 INFO [extract] committed offset 516
+2026-11-26T03:01:39 WARN [extract] slow partition 728 took 3121ms
+2026-11-26T03:01:42 WARN [extract] slow partition 576 took 2392ms
+2026-11-26T03:01:45 DEBUG [extract] schema check ok for partition 691
+2026-11-26T03:01:48 DEBUG [extract] schema check ok for partition 828
+2026-11-26T03:01:51 DEBUG [extract] heartbeat ok lag_ms=600
+2026-11-26T03:01:54 INFO [extract] processed batch 687 rows=8419
+2026-11-26T03:01:57 INFO [extract] partition 769 written rows=22094
+2026-11-26T03:02:00 INFO [extract] partition 150 written rows=9130
+2026-11-26T03:02:03 INFO [extract] partition 209 written rows=71932
+2026-11-26T03:02:06 WARN [extract] slow partition 834 took 424ms
+2026-11-26T03:02:09 DEBUG [metrics] gc pause 2303ms
+2026-11-26T03:02:12 DEBUG [extract] schema check ok for partition 244
+2026-11-26T03:02:15 INFO [extract] partition 710 written rows=88096
+2026-11-26T03:02:18 DEBUG [extract] schema check ok for partition 397
+2026-11-26T03:02:21 WARN [extract] slow partition 990 took 225ms
+2026-11-26T03:02:24 INFO [extract] processed batch 762 rows=33943
+2026-11-26T03:02:27 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T03:02:30 WARN [extract] slow partition 774 took 2243ms
+2026-11-26T03:02:33 DEBUG [metrics] gc pause 1209ms
+2026-11-26T03:02:36 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T03:02:39 INFO [extract] committed offset 753
+2026-11-26T03:02:42 DEBUG [extract] schema check ok for partition 42
+2026-11-26T03:02:45 INFO [extract] partition 134 written rows=22093
+2026-11-26T03:02:48 INFO [extract] partition 6 written rows=44327
+2026-11-26T03:02:51 INFO [extract] committed offset 41
+2026-11-26T03:02:54 WARN [extract] slow partition 612 took 3173ms
+2026-11-26T03:02:57 INFO [extract] partition 503 written rows=76061
+2026-11-26T03:03:00 WARN [extract] slow partition 75 took 2157ms
+2026-11-26T03:03:03 DEBUG [metrics] gc pause 2137ms
+2026-11-26T03:03:06 DEBUG [extract] heartbeat ok lag_ms=657
+2026-11-26T03:03:09 DEBUG [extract] schema check ok for partition 557
+2026-11-26T03:03:12 DEBUG [extract] heartbeat ok lag_ms=3623
+2026-11-26T03:03:15 DEBUG [metrics] gc pause 1361ms
+2026-11-26T03:03:18 WARN [extract] slow partition 301 took 3897ms
+2026-11-26T03:03:21 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T03:03:24 DEBUG [extract] heartbeat ok lag_ms=1830
+2026-11-26T03:03:27 DEBUG [metrics] gc pause 2518ms
+2026-11-26T03:03:30 DEBUG [metrics] gc pause 2800ms
+2026-11-26T03:03:33 WARN [extract] slow partition 391 took 1585ms
+2026-11-26T03:03:36 INFO [extract] partition 554 written rows=38070
+2026-11-26T03:03:39 WARN [extract] slow partition 527 took 1830ms
+2026-11-26T03:03:42 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T03:03:45 DEBUG [metrics] gc pause 342ms
+2026-11-26T03:03:48 DEBUG [extract] heartbeat ok lag_ms=2189
+2026-11-26T03:03:51 INFO [extract] processed batch 642 rows=9581
+2026-11-26T03:03:54 DEBUG [metrics] gc pause 3427ms
+2026-11-26T03:03:57 DEBUG [extract] heartbeat ok lag_ms=3399
+2026-11-26T03:04:00 DEBUG [extract] schema check ok for partition 663
+2026-11-26T03:04:03 INFO [extract] committed offset 25
+2026-11-26T03:04:06 WARN [extract] slow partition 39 took 305ms
+2026-11-26T03:04:09 INFO [extract] processed batch 183 rows=34018
+2026-11-26T03:04:12 DEBUG [extract] heartbeat ok lag_ms=3736
+2026-11-26T03:04:15 INFO [extract] partition 418 written rows=51860
+2026-11-26T03:04:18 DEBUG [extract] schema check ok for partition 444
+2026-11-26T03:04:21 DEBUG [extract] schema check ok for partition 690
+2026-11-26T03:04:24 INFO [extract] processed batch 657 rows=82048
+2026-11-26T03:04:27 INFO [extract] processed batch 718 rows=10514
+2026-11-26T03:04:30 DEBUG [extract] heartbeat ok lag_ms=2489
+2026-11-26T03:04:33 DEBUG [extract] heartbeat ok lag_ms=1567
+2026-11-26T03:04:36 DEBUG [extract] schema check ok for partition 842
+2026-11-26T03:04:39 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T03:04:42 INFO [extract] committed offset 765
+2026-11-26T03:04:45 INFO [extract] partition 984 written rows=84105
+2026-11-26T03:04:48 INFO [extract] partition 694 written rows=85926
+2026-11-26T03:04:51 INFO [extract] processed batch 567 rows=73754
+2026-11-26T03:04:54 DEBUG [extract] heartbeat ok lag_ms=2350
+2026-11-26T03:04:57 WARN [FileWatcher] waiting for /landing/kyc_docs/kyc_docs_20261126.dat.gz (attempt 23/24)
+2026-11-26T03:05:00 ERROR [FileWatcher] upstream file /landing/kyc_docs/kyc_docs_20261126.dat.gz not arrived after 120 min; SLA window 02:00 exceeded
+2026-11-26T03:05:03 FATAL [extract] step failed: UpstreamFileMissing(kyc_docs)
+2026-11-26T03:05:06 DEBUG [extract] schema check ok for partition 551
+2026-11-26T03:05:09 DEBUG [extract] heartbeat ok lag_ms=3070
+2026-11-26T03:05:12 WARN [extract] slow partition 217 took 3714ms
+2026-11-26T03:05:15 INFO [extract] committed offset 165
+2026-11-26T03:05:18 INFO [extract] partition 199 written rows=16023

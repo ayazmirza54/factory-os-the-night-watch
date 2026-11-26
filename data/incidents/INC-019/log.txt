@@ -1,0 +1,468 @@
+2026-11-26T02:30:00 DEBUG [validate] heartbeat ok lag_ms=3490
+2026-11-26T02:30:03 INFO [validate] committed offset 791
+2026-11-26T02:30:06 INFO [validate] processed batch 345 rows=10102
+2026-11-26T02:30:09 DEBUG [validate] schema check ok for partition 442
+2026-11-26T02:30:12 DEBUG [validate] heartbeat ok lag_ms=895
+2026-11-26T02:30:15 INFO [validate] committed offset 500
+2026-11-26T02:30:18 INFO [validate] partition 790 written rows=37098
+2026-11-26T02:30:21 INFO [validate] processed batch 598 rows=73990
+2026-11-26T02:30:24 DEBUG [metrics] gc pause 1341ms
+2026-11-26T02:30:27 INFO [validate] committed offset 486
+2026-11-26T02:30:30 WARN [validate] slow partition 850 took 3324ms
+2026-11-26T02:30:33 INFO [validate] partition 311 written rows=40705
+2026-11-26T02:30:36 INFO [validate] processed batch 149 rows=21980
+2026-11-26T02:30:39 INFO [validate] partition 711 written rows=73787
+2026-11-26T02:30:42 INFO [validate] partition 550 written rows=72331
+2026-11-26T02:30:45 DEBUG [validate] schema check ok for partition 196
+2026-11-26T02:30:48 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:30:51 INFO [validate] partition 376 written rows=6446
+2026-11-26T02:30:54 DEBUG [validate] heartbeat ok lag_ms=3746
+2026-11-26T02:30:57 INFO [validate] processed batch 713 rows=20988
+2026-11-26T02:31:00 DEBUG [validate] schema check ok for partition 647
+2026-11-26T02:31:03 DEBUG [validate] heartbeat ok lag_ms=3232
+2026-11-26T02:31:06 DEBUG [validate] heartbeat ok lag_ms=2747
+2026-11-26T02:31:09 DEBUG [validate] schema check ok for partition 7
+2026-11-26T02:31:12 INFO [validate] processed batch 271 rows=60532
+2026-11-26T02:31:15 DEBUG [validate] heartbeat ok lag_ms=2330
+2026-11-26T02:31:18 DEBUG [validate] heartbeat ok lag_ms=3341
+2026-11-26T02:31:21 INFO [validate] committed offset 752
+2026-11-26T02:31:24 DEBUG [validate] schema check ok for partition 980
+2026-11-26T02:31:27 INFO [validate] committed offset 910
+2026-11-26T02:31:30 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:31:33 DEBUG [metrics] gc pause 3973ms
+2026-11-26T02:31:36 INFO [validate] processed batch 226 rows=35319
+2026-11-26T02:31:39 INFO [validate] partition 96 written rows=26952
+2026-11-26T02:31:42 DEBUG [validate] heartbeat ok lag_ms=459
+2026-11-26T02:31:45 DEBUG [validate] heartbeat ok lag_ms=3891
+2026-11-26T02:31:48 WARN [validate] slow partition 944 took 2861ms
+2026-11-26T02:31:51 DEBUG [metrics] gc pause 2610ms
+2026-11-26T02:31:54 DEBUG [validate] heartbeat ok lag_ms=2743
+2026-11-26T02:31:57 INFO [validate] processed batch 318 rows=41870
+2026-11-26T02:32:00 INFO [validate] processed batch 515 rows=48337
+2026-11-26T02:32:03 INFO [validate] processed batch 587 rows=37030
+2026-11-26T02:32:06 INFO [validate] processed batch 827 rows=51645
+2026-11-26T02:32:09 DEBUG [validate] heartbeat ok lag_ms=3353
+2026-11-26T02:32:12 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:32:15 INFO [validate] processed batch 203 rows=14705
+2026-11-26T02:32:18 WARN [validate] slow partition 782 took 1118ms
+2026-11-26T02:32:21 WARN [validate] slow partition 486 took 3881ms
+2026-11-26T02:32:24 INFO [validate] committed offset 469
+2026-11-26T02:32:27 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:32:30 INFO [validate] processed batch 466 rows=36091
+2026-11-26T02:32:33 DEBUG [metrics] gc pause 1092ms
+2026-11-26T02:32:36 INFO [validate] partition 634 written rows=83232
+2026-11-26T02:32:39 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:32:42 DEBUG [metrics] gc pause 441ms
+2026-11-26T02:32:45 DEBUG [metrics] gc pause 1188ms
+2026-11-26T02:32:48 DEBUG [validate] heartbeat ok lag_ms=1661
+2026-11-26T02:32:51 INFO [validate] partition 73 written rows=1564
+2026-11-26T02:32:54 DEBUG [validate] schema check ok for partition 18
+2026-11-26T02:32:57 DEBUG [validate] schema check ok for partition 778
+2026-11-26T02:33:00 DEBUG [metrics] gc pause 2883ms
+2026-11-26T02:33:03 INFO [validate] processed batch 357 rows=65082
+2026-11-26T02:33:06 DEBUG [validate] schema check ok for partition 248
+2026-11-26T02:33:09 INFO [validate] processed batch 84 rows=4507
+2026-11-26T02:33:12 DEBUG [validate] schema check ok for partition 660
+2026-11-26T02:33:15 DEBUG [validate] schema check ok for partition 806
+2026-11-26T02:33:18 WARN [validate] slow partition 232 took 158ms
+2026-11-26T02:33:21 DEBUG [validate] schema check ok for partition 954
+2026-11-26T02:33:24 INFO [validate] processed batch 288 rows=58778
+2026-11-26T02:33:27 DEBUG [validate] schema check ok for partition 476
+2026-11-26T02:33:30 DEBUG [validate] schema check ok for partition 794
+2026-11-26T02:33:33 INFO [validate] partition 521 written rows=34072
+2026-11-26T02:33:36 DEBUG [validate] heartbeat ok lag_ms=3683
+2026-11-26T02:33:39 DEBUG [metrics] gc pause 108ms
+2026-11-26T02:33:42 INFO [validate] processed batch 944 rows=60768
+2026-11-26T02:33:45 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:33:48 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:33:51 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:33:54 INFO [validate] partition 610 written rows=26856
+2026-11-26T02:33:57 DEBUG [metrics] gc pause 1824ms
+2026-11-26T02:34:00 DEBUG [validate] heartbeat ok lag_ms=1816
+2026-11-26T02:34:03 DEBUG [validate] heartbeat ok lag_ms=3413
+2026-11-26T02:34:06 INFO [validate] processed batch 38 rows=37442
+2026-11-26T02:34:09 INFO [validate] processed batch 175 rows=13166
+2026-11-26T02:34:12 INFO [validate] partition 301 written rows=12289
+2026-11-26T02:34:15 WARN [validate] slow partition 343 took 1737ms
+2026-11-26T02:34:18 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:34:21 DEBUG [metrics] gc pause 2130ms
+2026-11-26T02:34:24 INFO [validate] partition 680 written rows=75009
+2026-11-26T02:34:27 DEBUG [validate] schema check ok for partition 719
+2026-11-26T02:34:30 INFO [validate] committed offset 235
+2026-11-26T02:34:33 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:34:36 DEBUG [metrics] gc pause 1480ms
+2026-11-26T02:34:39 DEBUG [metrics] gc pause 3594ms
+2026-11-26T02:34:42 INFO [validate] processed batch 319 rows=81896
+2026-11-26T02:34:45 INFO [validate] committed offset 394
+2026-11-26T02:34:48 WARN [validate] slow partition 220 took 2944ms
+2026-11-26T02:34:51 DEBUG [validate] heartbeat ok lag_ms=1961
+2026-11-26T02:34:54 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:34:57 DEBUG [metrics] gc pause 3564ms
+2026-11-26T02:35:00 INFO [validate] partition 782 written rows=57042
+2026-11-26T02:35:03 INFO [validate] committed offset 280
+2026-11-26T02:35:06 INFO [validate] committed offset 952
+2026-11-26T02:35:09 WARN [validate] slow partition 867 took 1545ms
+2026-11-26T02:35:12 WARN [validate] slow partition 994 took 1002ms
+2026-11-26T02:35:15 INFO [validate] committed offset 887
+2026-11-26T02:35:18 DEBUG [validate] schema check ok for partition 567
+2026-11-26T02:35:21 DEBUG [validate] heartbeat ok lag_ms=3795
+2026-11-26T02:35:24 DEBUG [metrics] gc pause 827ms
+2026-11-26T02:35:27 DEBUG [validate] heartbeat ok lag_ms=3762
+2026-11-26T02:35:30 DEBUG [validate] schema check ok for partition 451
+2026-11-26T02:35:33 INFO [validate] processed batch 375 rows=48688
+2026-11-26T02:35:36 DEBUG [validate] heartbeat ok lag_ms=3383
+2026-11-26T02:35:39 WARN [validate] slow partition 474 took 518ms
+2026-11-26T02:35:42 DEBUG [validate] heartbeat ok lag_ms=1596
+2026-11-26T02:35:45 INFO [validate] committed offset 348
+2026-11-26T02:35:48 DEBUG [metrics] gc pause 3077ms
+2026-11-26T02:35:51 INFO [validate] partition 403 written rows=40617
+2026-11-26T02:35:54 DEBUG [metrics] gc pause 2196ms
+2026-11-26T02:35:57 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:36:00 INFO [validate] partition 679 written rows=83364
+2026-11-26T02:36:03 WARN [validate] slow partition 370 took 25ms
+2026-11-26T02:36:06 DEBUG [metrics] gc pause 1031ms
+2026-11-26T02:36:09 INFO [validate] committed offset 487
+2026-11-26T02:36:12 DEBUG [validate] schema check ok for partition 408
+2026-11-26T02:36:15 INFO [validate] committed offset 371
+2026-11-26T02:36:18 INFO [validate] processed batch 338 rows=4126
+2026-11-26T02:36:21 INFO [validate] committed offset 399
+2026-11-26T02:36:24 INFO [validate] processed batch 683 rows=11512
+2026-11-26T02:36:27 DEBUG [validate] heartbeat ok lag_ms=345
+2026-11-26T02:36:30 WARN [validate] slow partition 435 took 1705ms
+2026-11-26T02:36:33 DEBUG [validate] heartbeat ok lag_ms=1887
+2026-11-26T02:36:36 DEBUG [metrics] gc pause 3231ms
+2026-11-26T02:36:39 INFO [validate] partition 992 written rows=82721
+2026-11-26T02:36:42 DEBUG [validate] heartbeat ok lag_ms=3508
+2026-11-26T02:36:45 DEBUG [metrics] gc pause 2759ms
+2026-11-26T02:36:48 INFO [validate] committed offset 671
+2026-11-26T02:36:51 INFO [validate] partition 682 written rows=50213
+2026-11-26T02:36:54 INFO [validate] processed batch 783 rows=74489
+2026-11-26T02:36:57 DEBUG [validate] schema check ok for partition 490
+2026-11-26T02:37:00 DEBUG [metrics] gc pause 1085ms
+2026-11-26T02:37:03 INFO [validate] partition 542 written rows=17366
+2026-11-26T02:37:06 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:37:09 DEBUG [validate] schema check ok for partition 877
+2026-11-26T02:37:12 WARN [validate] slow partition 743 took 292ms
+2026-11-26T02:37:15 INFO [validate] committed offset 130
+2026-11-26T02:37:18 INFO [validate] committed offset 900
+2026-11-26T02:37:21 DEBUG [validate] schema check ok for partition 219
+2026-11-26T02:37:24 DEBUG [validate] schema check ok for partition 842
+2026-11-26T02:37:27 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:37:30 DEBUG [metrics] gc pause 642ms
+2026-11-26T02:37:33 DEBUG [metrics] gc pause 3136ms
+2026-11-26T02:37:36 DEBUG [validate] heartbeat ok lag_ms=1792
+2026-11-26T02:37:39 DEBUG [metrics] gc pause 780ms
+2026-11-26T02:37:42 WARN [validate] slow partition 935 took 2501ms
+2026-11-26T02:37:45 DEBUG [validate] heartbeat ok lag_ms=1784
+2026-11-26T02:37:48 INFO [validate] partition 16 written rows=32957
+2026-11-26T02:37:51 DEBUG [metrics] gc pause 2734ms
+2026-11-26T02:37:54 DEBUG [validate] heartbeat ok lag_ms=3012
+2026-11-26T02:37:57 DEBUG [metrics] gc pause 1411ms
+2026-11-26T02:38:00 INFO [validate] committed offset 808
+2026-11-26T02:38:03 DEBUG [validate] schema check ok for partition 825
+2026-11-26T02:38:06 DEBUG [validate] heartbeat ok lag_ms=3642
+2026-11-26T02:38:09 DEBUG [metrics] gc pause 1070ms
+2026-11-26T02:38:12 WARN [validate] slow partition 866 took 3840ms
+2026-11-26T02:38:15 INFO [validate] committed offset 321
+2026-11-26T02:38:18 DEBUG [validate] schema check ok for partition 780
+2026-11-26T02:38:21 INFO [validate] partition 701 written rows=69188
+2026-11-26T02:38:24 DEBUG [metrics] gc pause 1763ms
+2026-11-26T02:38:27 DEBUG [validate] schema check ok for partition 520
+2026-11-26T02:38:30 DEBUG [validate] heartbeat ok lag_ms=3212
+2026-11-26T02:38:33 DEBUG [metrics] gc pause 1750ms
+2026-11-26T02:38:36 INFO [validate] partition 25 written rows=80298
+2026-11-26T02:38:39 INFO [validate] processed batch 329 rows=74653
+2026-11-26T02:38:42 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:38:45 WARN [validate] slow partition 609 took 2708ms
+2026-11-26T02:38:48 INFO [validate] processed batch 790 rows=84926
+2026-11-26T02:38:51 DEBUG [validate] schema check ok for partition 716
+2026-11-26T02:38:54 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:38:57 INFO [validate] processed batch 176 rows=47704
+2026-11-26T02:39:00 DEBUG [validate] heartbeat ok lag_ms=69
+2026-11-26T02:39:03 INFO [validate] partition 978 written rows=52140
+2026-11-26T02:39:06 DEBUG [metrics] gc pause 481ms
+2026-11-26T02:39:09 DEBUG [validate] schema check ok for partition 183
+2026-11-26T02:39:12 INFO [validate] processed batch 222 rows=20104
+2026-11-26T02:39:15 WARN [validate] slow partition 521 took 301ms
+2026-11-26T02:39:18 INFO [validate] processed batch 180 rows=82590
+2026-11-26T02:39:21 WARN [validate] slow partition 674 took 2419ms
+2026-11-26T02:39:24 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:39:27 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:39:30 WARN [validate] slow partition 501 took 1298ms
+2026-11-26T02:39:33 WARN [validate] slow partition 70 took 3944ms
+2026-11-26T02:39:36 INFO [validate] committed offset 261
+2026-11-26T02:39:39 DEBUG [validate] heartbeat ok lag_ms=1968
+2026-11-26T02:39:42 DEBUG [metrics] gc pause 53ms
+2026-11-26T02:39:45 DEBUG [metrics] gc pause 1748ms
+2026-11-26T02:39:48 INFO [validate] committed offset 985
+2026-11-26T02:39:51 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:39:54 DEBUG [validate] heartbeat ok lag_ms=3888
+2026-11-26T02:39:57 INFO [validate] partition 748 written rows=22019
+2026-11-26T02:40:00 DEBUG [metrics] gc pause 2229ms
+2026-11-26T02:40:03 INFO [validate] processed batch 371 rows=53156
+2026-11-26T02:40:06 DEBUG [metrics] gc pause 2869ms
+2026-11-26T02:40:09 INFO [validate] committed offset 592
+2026-11-26T02:40:12 INFO [validate] partition 653 written rows=74219
+2026-11-26T02:40:15 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:40:18 DEBUG [validate] heartbeat ok lag_ms=2802
+2026-11-26T02:40:21 DEBUG [metrics] gc pause 2612ms
+2026-11-26T02:40:24 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:40:27 INFO [validate] partition 558 written rows=46735
+2026-11-26T02:40:30 INFO [validate] committed offset 3
+2026-11-26T02:40:33 INFO [validate] processed batch 66 rows=81895
+2026-11-26T02:40:36 INFO [validate] processed batch 564 rows=39656
+2026-11-26T02:40:39 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:40:42 DEBUG [validate] schema check ok for partition 699
+2026-11-26T02:40:45 DEBUG [validate] schema check ok for partition 781
+2026-11-26T02:40:48 DEBUG [validate] schema check ok for partition 335
+2026-11-26T02:40:51 WARN [validate] slow partition 362 took 379ms
+2026-11-26T02:40:54 INFO [validate] processed batch 19 rows=48635
+2026-11-26T02:40:57 DEBUG [validate] heartbeat ok lag_ms=475
+2026-11-26T02:41:00 INFO [validate] partition 706 written rows=71486
+2026-11-26T02:41:03 INFO [validate] partition 728 written rows=17894
+2026-11-26T02:41:06 DEBUG [validate] schema check ok for partition 899
+2026-11-26T02:41:09 INFO [validate] processed batch 14 rows=28499
+2026-11-26T02:41:12 INFO [validate] processed batch 463 rows=18647
+2026-11-26T02:41:15 DEBUG [metrics] gc pause 633ms
+2026-11-26T02:41:18 DEBUG [metrics] gc pause 2747ms
+2026-11-26T02:41:21 INFO [validate] partition 700 written rows=19657
+2026-11-26T02:41:24 INFO [validate] partition 203 written rows=60886
+2026-11-26T02:41:27 DEBUG [metrics] gc pause 1785ms
+2026-11-26T02:41:30 INFO [validate] committed offset 870
+2026-11-26T02:41:33 DEBUG [validate] heartbeat ok lag_ms=2910
+2026-11-26T02:41:36 DEBUG [validate] schema check ok for partition 227
+2026-11-26T02:41:39 DEBUG [validate] schema check ok for partition 627
+2026-11-26T02:41:42 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:41:45 INFO [validate] processed batch 255 rows=28045
+2026-11-26T02:41:48 INFO [validate] processed batch 261 rows=49996
+2026-11-26T02:41:51 INFO [validate] partition 66 written rows=3472
+2026-11-26T02:41:54 DEBUG [validate] heartbeat ok lag_ms=1085
+2026-11-26T02:41:57 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:42:00 INFO [validate] partition 298 written rows=44422
+2026-11-26T02:42:03 INFO [validate] processed batch 103 rows=44148
+2026-11-26T02:42:06 DEBUG [validate] heartbeat ok lag_ms=1231
+2026-11-26T02:42:09 INFO [validate] committed offset 595
+2026-11-26T02:42:12 INFO [validate] committed offset 529
+2026-11-26T02:42:15 INFO [validate] committed offset 303
+2026-11-26T02:42:18 WARN [validate] slow partition 7 took 3356ms
+2026-11-26T02:42:21 INFO [validate] processed batch 670 rows=80932
+2026-11-26T02:42:24 DEBUG [validate] schema check ok for partition 631
+2026-11-26T02:42:27 DEBUG [validate] schema check ok for partition 102
+2026-11-26T02:42:30 WARN [validate] slow partition 857 took 2906ms
+2026-11-26T02:42:33 WARN [validate] slow partition 382 took 2864ms
+2026-11-26T02:42:36 DEBUG [metrics] gc pause 550ms
+2026-11-26T02:42:39 INFO [validate] processed batch 333 rows=66957
+2026-11-26T02:42:42 DEBUG [metrics] gc pause 1827ms
+2026-11-26T02:42:45 INFO [validate] partition 241 written rows=46854
+2026-11-26T02:42:48 INFO [validate] partition 758 written rows=8505
+2026-11-26T02:42:51 INFO [validate] partition 509 written rows=54030
+2026-11-26T02:42:54 WARN [validate] slow partition 765 took 817ms
+2026-11-26T02:42:57 WARN [validate] slow partition 48 took 361ms
+2026-11-26T02:43:00 DEBUG [validate] heartbeat ok lag_ms=3184
+2026-11-26T02:43:03 INFO [validate] committed offset 837
+2026-11-26T02:43:06 DEBUG [validate] schema check ok for partition 855
+2026-11-26T02:43:09 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:43:12 INFO [validate] committed offset 412
+2026-11-26T02:43:15 DEBUG [validate] heartbeat ok lag_ms=2182
+2026-11-26T02:43:18 INFO [validate] processed batch 993 rows=32189
+2026-11-26T02:43:21 INFO [validate] partition 931 written rows=48021
+2026-11-26T02:43:24 INFO [validate] processed batch 724 rows=78726
+2026-11-26T02:43:27 DEBUG [validate] heartbeat ok lag_ms=1773
+2026-11-26T02:43:30 DEBUG [validate] heartbeat ok lag_ms=3391
+2026-11-26T02:43:33 INFO [validate] committed offset 183
+2026-11-26T02:43:36 DEBUG [metrics] gc pause 3935ms
+2026-11-26T02:43:39 INFO [validate] partition 677 written rows=48771
+2026-11-26T02:43:42 INFO [validate] committed offset 47
+2026-11-26T02:43:45 WARN [validate] slow partition 578 took 1819ms
+2026-11-26T02:43:48 WARN [validate] slow partition 456 took 2460ms
+2026-11-26T02:43:51 DEBUG [validate] heartbeat ok lag_ms=3221
+2026-11-26T02:43:54 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:43:57 INFO [validate] processed batch 726 rows=41035
+2026-11-26T02:44:00 WARN [validate] slow partition 479 took 3984ms
+2026-11-26T02:44:03 INFO [validate] committed offset 453
+2026-11-26T02:44:06 DEBUG [validate] heartbeat ok lag_ms=7
+2026-11-26T02:44:09 WARN [validate] slow partition 992 took 2341ms
+2026-11-26T02:44:12 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:44:15 DEBUG [validate] heartbeat ok lag_ms=2705
+2026-11-26T02:44:18 INFO [validate] committed offset 186
+2026-11-26T02:44:21 DEBUG [metrics] gc pause 2910ms
+2026-11-26T02:44:24 DEBUG [validate] schema check ok for partition 63
+2026-11-26T02:44:27 DEBUG [metrics] gc pause 1777ms
+2026-11-26T02:44:30 DEBUG [validate] heartbeat ok lag_ms=2084
+2026-11-26T02:44:33 DEBUG [metrics] gc pause 1155ms
+2026-11-26T02:44:36 DEBUG [validate] schema check ok for partition 925
+2026-11-26T02:44:39 DEBUG [validate] heartbeat ok lag_ms=2997
+2026-11-26T02:44:42 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:44:45 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:44:48 WARN [validate] slow partition 713 took 3834ms
+2026-11-26T02:44:51 INFO [validate] processed batch 935 rows=29878
+2026-11-26T02:44:54 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:44:57 WARN [validate] slow partition 904 took 2107ms
+2026-11-26T02:45:00 WARN [validate] slow partition 752 took 3950ms
+2026-11-26T02:45:03 DEBUG [validate] schema check ok for partition 525
+2026-11-26T02:45:06 INFO [validate] partition 795 written rows=31782
+2026-11-26T02:45:09 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:45:12 INFO [validate] processed batch 661 rows=1533
+2026-11-26T02:45:15 DEBUG [metrics] gc pause 1170ms
+2026-11-26T02:45:18 INFO [validate] partition 801 written rows=37266
+2026-11-26T02:45:21 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:45:24 INFO [validate] partition 891 written rows=41593
+2026-11-26T02:45:27 DEBUG [validate] heartbeat ok lag_ms=1855
+2026-11-26T02:45:30 DEBUG [validate] schema check ok for partition 596
+2026-11-26T02:45:33 DEBUG [validate] schema check ok for partition 139
+2026-11-26T02:45:36 WARN [validate] slow partition 292 took 956ms
+2026-11-26T02:45:39 INFO [validate] partition 788 written rows=60234
+2026-11-26T02:45:42 WARN [validate] slow partition 582 took 2828ms
+2026-11-26T02:45:45 DEBUG [validate] schema check ok for partition 32
+2026-11-26T02:45:48 WARN [validate] slow partition 594 took 3771ms
+2026-11-26T02:45:51 DEBUG [metrics] gc pause 2117ms
+2026-11-26T02:45:54 WARN [validate] slow partition 978 took 2613ms
+2026-11-26T02:45:57 INFO [validate] processed batch 474 rows=80425
+2026-11-26T02:46:00 DEBUG [validate] schema check ok for partition 373
+2026-11-26T02:46:03 WARN [validate] slow partition 462 took 3102ms
+2026-11-26T02:46:06 DEBUG [metrics] gc pause 2040ms
+2026-11-26T02:46:09 WARN [validate] slow partition 427 took 3271ms
+2026-11-26T02:46:12 DEBUG [validate] heartbeat ok lag_ms=2160
+2026-11-26T02:46:15 INFO [validate] partition 844 written rows=29584
+2026-11-26T02:46:18 INFO [validate] processed batch 501 rows=28592
+2026-11-26T02:46:21 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:46:24 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:46:27 DEBUG [metrics] gc pause 109ms
+2026-11-26T02:46:30 INFO [validate] processed batch 504 rows=67566
+2026-11-26T02:46:33 DEBUG [metrics] gc pause 646ms
+2026-11-26T02:46:36 INFO [validate] committed offset 196
+2026-11-26T02:46:39 WARN [validate] slow partition 290 took 972ms
+2026-11-26T02:46:42 DEBUG [metrics] gc pause 2412ms
+2026-11-26T02:46:45 WARN [validate] slow partition 134 took 1369ms
+2026-11-26T02:46:48 INFO [validate] processed batch 746 rows=25548
+2026-11-26T02:46:51 DEBUG [validate] heartbeat ok lag_ms=3813
+2026-11-26T02:46:54 DEBUG [validate] schema check ok for partition 323
+2026-11-26T02:46:57 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:47:00 WARN [validate] slow partition 829 took 1171ms
+2026-11-26T02:47:03 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:47:06 INFO [validate] processed batch 193 rows=19304
+2026-11-26T02:47:09 INFO [validate] committed offset 252
+2026-11-26T02:47:12 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:47:15 WARN [validate] slow partition 908 took 2401ms
+2026-11-26T02:47:18 DEBUG [metrics] gc pause 1290ms
+2026-11-26T02:47:21 WARN [validate] slow partition 353 took 176ms
+2026-11-26T02:47:24 INFO [validate] committed offset 38
+2026-11-26T02:47:27 DEBUG [validate] heartbeat ok lag_ms=306
+2026-11-26T02:47:30 DEBUG [metrics] gc pause 1092ms
+2026-11-26T02:47:33 WARN [validate] slow partition 578 took 3279ms
+2026-11-26T02:47:36 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:47:39 INFO [validate] committed offset 111
+2026-11-26T02:47:42 DEBUG [metrics] gc pause 2450ms
+2026-11-26T02:47:45 DEBUG [validate] heartbeat ok lag_ms=609
+2026-11-26T02:47:48 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:47:51 DEBUG [validate] schema check ok for partition 333
+2026-11-26T02:47:54 DEBUG [validate] schema check ok for partition 106
+2026-11-26T02:47:57 INFO [validate] committed offset 929
+2026-11-26T02:48:00 DEBUG [metrics] gc pause 113ms
+2026-11-26T02:48:03 WARN [validate] slow partition 396 took 1165ms
+2026-11-26T02:48:06 DEBUG [validate] schema check ok for partition 571
+2026-11-26T02:48:09 INFO [validate] processed batch 960 rows=34642
+2026-11-26T02:48:12 WARN [validate] slow partition 332 took 2383ms
+2026-11-26T02:48:15 WARN [validate] slow partition 53 took 3976ms
+2026-11-26T02:48:18 DEBUG [validate] schema check ok for partition 218
+2026-11-26T02:48:21 INFO [validate] processed batch 512 rows=66328
+2026-11-26T02:48:24 INFO [validate] partition 946 written rows=29362
+2026-11-26T02:48:27 INFO [validate] committed offset 500
+2026-11-26T02:48:30 DEBUG [metrics] gc pause 257ms
+2026-11-26T02:48:33 INFO [validate] partition 695 written rows=54878
+2026-11-26T02:48:36 INFO [validate] processed batch 533 rows=24323
+2026-11-26T02:48:39 DEBUG [metrics] gc pause 1549ms
+2026-11-26T02:48:42 INFO [validate] committed offset 971
+2026-11-26T02:48:45 INFO [validate] processed batch 189 rows=25085
+2026-11-26T02:48:48 INFO [validate] processed batch 578 rows=59212
+2026-11-26T02:48:51 WARN [validate] slow partition 693 took 1645ms
+2026-11-26T02:48:54 DEBUG [validate] heartbeat ok lag_ms=157
+2026-11-26T02:48:57 DEBUG [validate] schema check ok for partition 659
+2026-11-26T02:49:00 DEBUG [validate] heartbeat ok lag_ms=2782
+2026-11-26T02:49:03 DEBUG [validate] heartbeat ok lag_ms=233
+2026-11-26T02:49:06 DEBUG [metrics] gc pause 1040ms
+2026-11-26T02:49:09 INFO [validate] partition 627 written rows=5346
+2026-11-26T02:49:12 DEBUG [validate] schema check ok for partition 614
+2026-11-26T02:49:15 INFO [validate] committed offset 935
+2026-11-26T02:49:18 INFO [validate] committed offset 746
+2026-11-26T02:49:21 DEBUG [metrics] gc pause 3097ms
+2026-11-26T02:49:24 DEBUG [metrics] gc pause 3507ms
+2026-11-26T02:49:27 DEBUG [validate] heartbeat ok lag_ms=650
+2026-11-26T02:49:30 DEBUG [validate] schema check ok for partition 802
+2026-11-26T02:49:33 INFO [validate] committed offset 116
+2026-11-26T02:49:36 WARN [validate] slow partition 230 took 1972ms
+2026-11-26T02:49:39 DEBUG [validate] heartbeat ok lag_ms=3771
+2026-11-26T02:49:42 DEBUG [validate] schema check ok for partition 44
+2026-11-26T02:49:45 INFO [validate] committed offset 906
+2026-11-26T02:49:48 DEBUG [metrics] gc pause 1825ms
+2026-11-26T02:49:51 INFO [validate] partition 187 written rows=60510
+2026-11-26T02:49:54 INFO [validate] processed batch 324 rows=38496
+2026-11-26T02:49:57 WARN [validate] slow partition 503 took 2198ms
+2026-11-26T02:50:00 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:50:03 INFO [validate] committed offset 64
+2026-11-26T02:50:06 INFO [validate] committed offset 163
+2026-11-26T02:50:09 INFO [validate] processed batch 984 rows=11374
+2026-11-26T02:50:12 DEBUG [validate] schema check ok for partition 591
+2026-11-26T02:50:15 INFO [validate] partition 265 written rows=55520
+2026-11-26T02:50:18 DEBUG [validate] schema check ok for partition 375
+2026-11-26T02:50:21 WARN [validate] slow partition 141 took 2016ms
+2026-11-26T02:50:24 DEBUG [validate] schema check ok for partition 14
+2026-11-26T02:50:27 INFO [validate] processed batch 663 rows=56913
+2026-11-26T02:50:30 INFO [validate] partition 451 written rows=21398
+2026-11-26T02:50:33 INFO [validate] partition 939 written rows=45910
+2026-11-26T02:50:36 WARN [validate] slow partition 473 took 1860ms
+2026-11-26T02:50:39 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:50:42 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:50:45 INFO [validate] processed batch 453 rows=1472
+2026-11-26T02:50:48 INFO [validate] partition 427 written rows=42691
+2026-11-26T02:50:51 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:50:54 DEBUG [validate] heartbeat ok lag_ms=2110
+2026-11-26T02:50:57 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:51:00 INFO [validate] partition 159 written rows=53282
+2026-11-26T02:51:03 INFO [validate] processed batch 815 rows=79477
+2026-11-26T02:51:06 INFO [validate] committed offset 916
+2026-11-26T02:51:09 DEBUG [validate] heartbeat ok lag_ms=3101
+2026-11-26T02:51:12 DEBUG [validate] schema check ok for partition 264
+2026-11-26T02:51:15 INFO [validate] processed batch 2 rows=45774
+2026-11-26T02:51:18 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:51:21 DEBUG [validate] schema check ok for partition 35
+2026-11-26T02:51:24 DEBUG [validate] schema check ok for partition 556
+2026-11-26T02:51:27 DEBUG [metrics] gc pause 1649ms
+2026-11-26T02:51:30 DEBUG [validate] schema check ok for partition 313
+2026-11-26T02:51:33 WARN [validate] slow partition 652 took 596ms
+2026-11-26T02:51:36 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:51:39 DEBUG [validate] heartbeat ok lag_ms=3121
+2026-11-26T02:51:42 INFO [validate] partition 137 written rows=73960
+2026-11-26T02:51:45 WARN [validate] slow partition 244 took 2758ms
+2026-11-26T02:51:48 INFO [validate] partition 86 written rows=53285
+2026-11-26T02:51:51 INFO [validate] processed batch 87 rows=76602
+2026-11-26T02:51:54 DEBUG [validate] heartbeat ok lag_ms=2794
+2026-11-26T02:51:57 INFO [validate] partition 570 written rows=3584
+2026-11-26T02:52:00 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:52:03 INFO [validate] processed batch 709 rows=68428
+2026-11-26T02:52:06 DEBUG [validate] schema check ok for partition 498
+2026-11-26T02:52:09 INFO [validate] committed offset 41
+2026-11-26T02:52:12 DEBUG [validate] heartbeat ok lag_ms=1935
+2026-11-26T02:52:15 INFO [validate] partition 60 written rows=38353
+2026-11-26T02:52:18 DEBUG [metrics] gc pause 2376ms
+2026-11-26T02:52:21 WARN [validate] slow partition 750 took 2450ms
+2026-11-26T02:52:24 DEBUG [validate] schema check ok for partition 464
+2026-11-26T02:52:27 INFO [validate] partition 423 written rows=11910
+2026-11-26T02:52:30 INFO [validate] processed batch 336 rows=9830
+2026-11-26T02:52:33 INFO [validate] processed batch 949 rows=75796
+2026-11-26T02:52:36 INFO [validate] processed batch 53 rows=89642
+2026-11-26T02:52:39 INFO [validate] processed batch 835 rows=14911
+2026-11-26T02:52:42 WARN [validate] slow partition 29 took 53ms
+2026-11-26T02:52:45 WARN [validate] slow partition 50 took 1430ms
+2026-11-26T02:52:48 INFO [validate] partition 579 written rows=63069
+2026-11-26T02:52:51 DEBUG [metrics] gc pause 724ms
+2026-11-26T02:52:54 INFO [validate] processed batch 84 rows=2566
+2026-11-26T02:52:57 INFO [validate] committed offset 635
+2026-11-26T02:53:00 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:53:03 WARN [validate] slow partition 656 took 3560ms
+2026-11-26T02:53:06 DEBUG [validate] schema check ok for partition 330
+2026-11-26T02:53:09 INFO [scheduler] lease renewed for KYC_REFRESH
+2026-11-26T02:53:12 INFO [validate] committed offset 355
+2026-11-26T02:53:15 INFO [validate] partition 686 written rows=85993
+2026-11-26T02:53:18 ERROR [validate] DQ rule null_ratio(pan_hash) = 0.31 exceeds threshold 0.05; batch 20261126 rejected
+2026-11-26T02:53:21 FATAL [validate] step failed: DataQualityReject(rule=null_ratio,pan_hash)

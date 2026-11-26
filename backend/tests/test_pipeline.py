@@ -1,0 +1,95 @@
+import pytest
+
+from nightwatch import executor, intake
+from nightwatch.pipeline import NightWatch
+from nightwatch.store import MemoryStore, verify_chain
+
+
+@pytest.fixture
+def nw(monkeypatch):
+    monkeypatch.delenv("GEMINI_API_KEY", raising=False)
+    monkeypatch.delenv("GOOGLE_API_KEY", raising=False)
+    return NightWatch(store=MemoryStore())
+
+
+def alert(ref, job):
+    return {"job": job, "log_ref": ref}
+
+
+def test_intake_generic_cloudwatch_datadog_same_shape():
+    g = intake.normalize({"job": "CDR_DAILY_LOAD", "log_ref": "INC-001"})
+    cw = intake.normalize({"AlarmName": "x", "StateChangeTime": "t", "Trigger": {"Dimensions": [
+        {"name": "JobName", "value": "CDR_DAILY_LOAD"}, {"name": "LogRef", "value": "INC-001"}]}})
+    dd = intake.normalize({"title": "x", "tags": ["job:CDR_DAILY_LOAD", "log_ref:INC-001"], "date": 1764126420})
+    for a in (g, cw, dd):
+        assert a["job"] == "CDR_DAILY_LOAD" and a["log_ref"] == "INC-001"
+    assert dd["failed_at"].startswith("2025-")
+
+
+def test_intake_rejects_missing_job():
+    with pytest.raises(intake.BadPayload):
+        intake.normalize({"log_ref": "INC-001"})
+
+
+def test_log_ref_path_traversal_rejected(nw):
+    with pytest.raises(ValueError):
+        nw.handle_alert({"job": "CDR_DAILY_LOAD", "log_ref": "../../etc"})
+
+
+def test_late_file_auto_executes(nw):
+    inc = nw.handle_alert(alert("INC-001", "CDR_DAILY_LOAD"))
+    assert inc["gate"]["tier"] == "AUTO" and inc["executed"]["by"] == "gate:AUTO"
+    assert nw.sim.jobs["CDR_DAILY_LOAD"]["file_wait_extra_min"] == 30
+
+
+def test_gate_incident_waits_then_button_approve(nw):
+    inc = nw.handle_alert(alert("INC-011", "KYC_REFRESH"))  # DB_TIMEOUT
+    assert inc["state"] == "GATE" and inc["executed"] is None
+    inc = nw.human_decision(inc["id"], "approve", action="RERUN_FROM_CHECKPOINT")
+    assert inc["state"] == "DONE" and nw.sim.jobs["KYC_REFRESH"]["status"] == "RUNNING"
+
+
+def test_approve_wrong_action_refused(nw):
+    inc = nw.handle_alert(alert("INC-011", "KYC_REFRESH"))
+    with pytest.raises(executor.NotReleased):
+        nw.human_decision(inc["id"], "approve", action="CLEAR_TEMP_SPACE")
+
+
+def test_voice_approve_needs_confirm_phrase(nw):
+    inc = nw.handle_alert(alert("INC-011", "KYC_REFRESH"))
+    with pytest.raises(executor.NotReleased):
+        nw.human_decision(inc["id"], "approve", channel="voice", transcript="haan rerun kar do")
+    assert nw.store.get("incidents", inc["id"])["executed"] is None
+    inc = nw.human_decision(inc["id"], "approve", channel="voice", transcript="confirm rerun")
+    assert inc["executed"]["by"] == "human:voice"
+
+
+def test_cannot_approve_escalated_or_twice(nw):
+    red = nw.handle_alert(alert("INC-021", "USAGE_ROLLUP"))  # CODE_OR_CONFIG_BUG
+    assert red["state"] == "HUMAN" and red["routed_to"].endswith("example.invalid")
+    with pytest.raises(executor.NotReleased):
+        nw.human_decision(red["id"], "approve")
+    inc = nw.handle_alert(alert("INC-011", "KYC_REFRESH"))
+    nw.human_decision(inc["id"], "approve")
+    with pytest.raises(executor.NotReleased):
+        nw.human_decision(inc["id"], "approve")
+
+
+def test_hold_then_approve(nw):
+    inc = nw.handle_alert(alert("INC-011", "KYC_REFRESH"))
+    assert nw.human_decision(inc["id"], "hold", until="09:00")["state"] == "HELD"
+    assert nw.human_decision(inc["id"], "approve")["state"] == "DONE"
+
+
+def test_audit_chain_detects_tampering(nw):
+    nw.handle_alert(alert("INC-001", "CDR_DAILY_LOAD"))
+    nw.handle_alert(alert("INC-021", "USAGE_ROLLUP"))
+    entries = nw.store.list("audit")
+    assert len(entries) >= 4 and verify_chain(entries)
+    entries[1]["payload"] = {"tampered": True}
+    assert not verify_chain(entries)
+
+
+def test_job_must_match_log_ref(nw):
+    with pytest.raises(ValueError):
+        nw.handle_alert(alert("INC-021", "AML_SCREEN"))

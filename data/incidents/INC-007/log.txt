@@ -1,0 +1,454 @@
+2026-11-26T02:30:00 DEBUG [metrics] gc pause 10ms
+2026-11-26T02:30:03 WARN [transform] slow partition 648 took 3987ms
+2026-11-26T02:30:06 WARN [transform] slow partition 333 took 3881ms
+2026-11-26T02:30:09 INFO [transform] partition 740 written rows=18512
+2026-11-26T02:30:12 INFO [transform] partition 333 written rows=8505
+2026-11-26T02:30:15 INFO [transform] processed batch 844 rows=47593
+2026-11-26T02:30:18 INFO [transform] partition 181 written rows=34552
+2026-11-26T02:30:21 INFO [transform] processed batch 551 rows=87155
+2026-11-26T02:30:24 DEBUG [transform] heartbeat ok lag_ms=3878
+2026-11-26T02:30:27 INFO [transform] partition 891 written rows=83081
+2026-11-26T02:30:30 DEBUG [metrics] gc pause 908ms
+2026-11-26T02:30:33 WARN [transform] slow partition 276 took 2387ms
+2026-11-26T02:30:36 DEBUG [transform] schema check ok for partition 160
+2026-11-26T02:30:39 DEBUG [transform] schema check ok for partition 378
+2026-11-26T02:30:42 INFO [scheduler] lease renewed for CHURN_FEATURES
+2026-11-26T02:30:45 INFO [scheduler] lease renewed for CHURN_FEATURES
+2026-11-26T02:30:48 INFO [scheduler] lease renewed for CHURN_FEATURES
+2026-11-26T02:30:51 INFO [transform] partition 22 written rows=41653
+2026-11-26T02:30:54 INFO [transform] committed offset 838
+2026-11-26T02:30:57 DEBUG [metrics] gc pause 300ms
+2026-11-26T02:31:00 DEBUG [transform] schema check ok for partition 252
+2026-11-26T02:31:03 DEBUG [transform] schema check ok for partition 103
+2026-11-26T02:31:06 INFO [transform] processed batch 618 rows=14071
+2026-11-26T02:31:09 DEBUG [transform] schema check ok for partition 22
+2026-11-26T02:31:12 INFO [transform] processed batch 782 rows=85473
+2026-11-26T02:31:15 INFO [transform] processed batch 136 rows=33550
+2026-11-26T02:31:18 DEBUG [transform] heartbeat ok lag_ms=3849
+2026-11-26T02:31:21 INFO [transform] processed batch 812 rows=2231
+2026-11-26T02:31:24 DEBUG [transform] heartbeat ok lag_ms=3497
+2026-11-26T02:31:27 DEBUG [transform] heartbeat ok lag_ms=1972
+2026-11-26T02:31:30 INFO [scheduler] lease renewed for CHURN_FEATURES
+2026-11-26T02:31:33 WARN [transform] slow partition 491 took 1003ms
+2026-11-26T02:31:36 INFO [transform] processed batch 557 rows=36056
+2026-11-26T02:31:39 DEBUG [transform] heartbeat ok lag_ms=426
+2026-11-26T02:31:42 INFO [transform] partition 106 written rows=68048
+2026-11-26T02:31:45 DEBUG [transform] schema check ok for partition 146
+2026-11-26T02:31:48 DEBUG [metrics] gc pause 1754ms
+2026-11-26T02:31:51 DEBUG [transform] schema check ok for partition 151
+2026-11-26T02:31:54 INFO [transform] partition 232 written rows=51429
+2026-11-26T02:31:57 DEBUG [transform] heartbeat ok lag_ms=456
+2026-11-26T02:32:00 DEBUG [metrics] gc pause 1468ms
+2026-11-26T02:32:03 DEBUG [transform] heartbeat ok lag_ms=489
+2026-11-26T02:32:06 WARN [transform] slow partition 946 took 3673ms
+2026-11-26T02:32:09 INFO [transform] processed batch 620 rows=20805
+2026-11-26T02:32:12 DEBUG [transform] schema check ok for partition 544
+2026-11-26T02:32:15 INFO [transform] committed offset 696
+2026-11-26T02:32:18 INFO [transform] partition 640 written rows=38618
+2026-11-26T02:32:21 DEBUG [transform] heartbeat ok lag_ms=2715
+2026-11-26T02:32:24 WARN [transform] slow partition 956 took 3325ms
+2026-11-26T02:32:27 DEBUG [transform] heartbeat ok lag_ms=3534
+2026-11-26T02:32:30 INFO [transform] committed offset 797
+2026-11-26T02:32:33 WARN [transform] slow partition 152 took 1834ms
+2026-11-26T02:32:36 INFO [scheduler] lease renewed for CHURN_FEATURES
+2026-11-26T02:32:39 DEBUG [transform] schema check ok for partition 983
+2026-11-26T02:32:42 DEBUG [transform] heartbeat ok lag_ms=749
+2026-11-26T02:32:45 DEBUG [transform] schema check ok for partition 362
+2026-11-26T02:32:48 DEBUG [transform] schema check ok for partition 493
+2026-11-26T02:32:51 WARN [transform] slow partition 142 took 3779ms
+2026-11-26T02:32:54 DEBUG [metrics] gc pause 2255ms
+2026-11-26T02:32:57 INFO [scheduler] lease renewed for CHURN_FEATURES
+2026-11-26T02:33:00 DEBUG [metrics] gc pause 2384ms
+2026-11-26T02:33:03 DEBUG [transform] schema check ok for partition 540
+2026-11-26T02:33:06 DEBUG [metrics] gc pause 968ms
+2026-11-26T02:33:09 WARN [transform] slow partition 3 took 3489ms
+2026-11-26T02:33:12 INFO [transform] processed batch 372 rows=74187
+2026-11-26T02:33:15 INFO [transform] committed offset 944
+2026-11-26T02:33:18 WARN [transform] slow partition 370 took 1212ms
+2026-11-26T02:33:21 INFO [scheduler] lease renewed for CHURN_FEATURES
+2026-11-26T02:33:24 DEBUG [transform] schema check ok for partition 249
+2026-11-26T02:33:27 DEBUG [metrics] gc pause 485ms
+2026-11-26T02:33:30 INFO [transform] committed offset 387
+2026-11-26T02:33:33 DEBUG [transform] schema check ok for partition 381
+2026-11-26T02:33:36 DEBUG [transform] heartbeat ok lag_ms=307
+2026-11-26T02:33:39 INFO [scheduler] lease renewed for CHURN_FEATURES
+2026-11-26T02:33:42 INFO [transform] committed offset 31
+2026-11-26T02:33:45 INFO [transform] committed offset 81
+2026-11-26T02:33:48 INFO [transform] processed batch 583 rows=55590
+2026-11-26T02:33:51 INFO [transform] committed offset 482
+2026-11-26T02:33:54 INFO [transform] partition 482 written rows=54939
+2026-11-26T02:33:57 WARN [transform] slow partition 455 took 2852ms
+2026-11-26T02:34:00 INFO [transform] processed batch 294 rows=15583
+2026-11-26T02:34:03 INFO [transform] processed batch 903 rows=85207
+2026-11-26T02:34:06 INFO [transform] committed offset 516
+2026-11-26T02:34:09 DEBUG [transform] schema check ok for partition 853
+2026-11-26T02:34:12 INFO [scheduler] lease renewed for CHURN_FEATURES
+2026-11-26T02:34:15 INFO [transform] partition 727 written rows=30794
+2026-11-26T02:34:18 INFO [transform] committed offset 279
+2026-11-26T02:34:21 DEBUG [transform] schema check ok for partition 974
+2026-11-26T02:34:24 DEBUG [metrics] gc pause 234ms
+2026-11-26T02:34:27 DEBUG [metrics] gc pause 3373ms
+2026-11-26T02:34:30 DEBUG [transform] heartbeat ok lag_ms=1960
+2026-11-26T02:34:33 WARN [transform] slow partition 669 took 1664ms
+2026-11-26T02:34:36 DEBUG [transform] schema check ok for partition 169
+2026-11-26T02:34:39 WARN [transform] slow partition 663 took 802ms
+2026-11-26T02:34:42 INFO [transform] partition 112 written rows=14683
+2026-11-26T02:34:45 WARN [transform] slow partition 618 took 119ms
+2026-11-26T02:34:48 DEBUG [metrics] gc pause 2223ms
+2026-11-26T02:34:51 DEBUG [transform] heartbeat ok lag_ms=2450
+2026-11-26T02:34:54 INFO [transform] processed batch 775 rows=41516
+2026-11-26T02:34:57 DEBUG [metrics] gc pause 989ms
+2026-11-26T02:35:00 INFO [transform] partition 88 written rows=75727
+2026-11-26T02:35:03 INFO [transform] processed batch 578 rows=64413
+2026-11-26T02:35:06 INFO [transform] processed batch 323 rows=13217
+2026-11-26T02:35:09 INFO [transform] partition 9 written rows=47746
+2026-11-26T02:35:12 INFO [transform] partition 982 written rows=53184
+2026-11-26T02:35:15 DEBUG [metrics] gc pause 2977ms
+2026-11-26T02:35:18 WARN [transform] slow partition 998 took 2883ms
+2026-11-26T02:35:21 DEBUG [transform] heartbeat ok lag_ms=3677
+2026-11-26T02:35:24 DEBUG [transform] heartbeat ok lag_ms=102
+2026-11-26T02:35:27 DEBUG [transform] schema check ok for partition 489
+2026-11-26T02:35:30 INFO [transform] processed batch 298 rows=22131
+2026-11-26T02:35:33 INFO [scheduler] lease renewed for CHURN_FEATURES
+2026-11-26T02:35:36 DEBUG [metrics] gc pause 3312ms
+2026-11-26T02:35:39 INFO [transform] committed offset 788
+2026-11-26T02:35:42 WARN [transform] slow partition 459 took 1393ms
+2026-11-26T02:35:45 INFO [transform] partition 369 written rows=82719
+2026-11-26T02:35:48 DEBUG [transform] schema check ok for partition 41
+2026-11-26T02:35:51 DEBUG [metrics] gc pause 312ms
+2026-11-26T02:35:54 INFO [transform] committed offset 581
+2026-11-26T02:35:57 DEBUG [transform] heartbeat ok lag_ms=589
+2026-11-26T02:36:00 INFO [transform] partition 561 written rows=12425
+2026-11-26T02:36:03 DEBUG [transform] heartbeat ok lag_ms=700
+2026-11-26T02:36:06 INFO [transform] partition 166 written rows=9934
+2026-11-26T02:36:09 WARN [transform] slow partition 362 took 296ms
+2026-11-26T02:36:12 INFO [transform] committed offset 728
+2026-11-26T02:36:15 INFO [scheduler] lease renewed for CHURN_FEATURES
+2026-11-26T02:36:18 INFO [transform] committed offset 963
+2026-11-26T02:36:21 INFO [scheduler] lease renewed for CHURN_FEATURES
+2026-11-26T02:36:24 INFO [transform] partition 411 written rows=54612
+2026-11-26T02:36:27 INFO [transform] committed offset 452
+2026-11-26T02:36:30 WARN [transform] slow partition 383 took 2799ms
+2026-11-26T02:36:33 DEBUG [transform] schema check ok for partition 519
+2026-11-26T02:36:36 INFO [transform] processed batch 636 rows=85392
+2026-11-26T02:36:39 DEBUG [metrics] gc pause 37ms
+2026-11-26T02:36:42 INFO [transform] committed offset 874
+2026-11-26T02:36:45 DEBUG [transform] schema check ok for partition 163
+2026-11-26T02:36:48 DEBUG [transform] heartbeat ok lag_ms=3585
+2026-11-26T02:36:51 INFO [scheduler] lease renewed for CHURN_FEATURES
+2026-11-26T02:36:54 INFO [scheduler] lease renewed for CHURN_FEATURES
+2026-11-26T02:36:57 INFO [scheduler] lease renewed for CHURN_FEATURES
+2026-11-26T02:37:00 DEBUG [transform] heartbeat ok lag_ms=3151
+2026-11-26T02:37:03 DEBUG [transform] schema check ok for partition 205
+2026-11-26T02:37:06 DEBUG [transform] heartbeat ok lag_ms=2480
+2026-11-26T02:37:09 INFO [scheduler] lease renewed for CHURN_FEATURES
+2026-11-26T02:37:12 INFO [transform] partition 466 written rows=6017
+2026-11-26T02:37:15 INFO [transform] committed offset 972
+2026-11-26T02:37:18 DEBUG [metrics] gc pause 133ms
+2026-11-26T02:37:21 DEBUG [transform] schema check ok for partition 64
+2026-11-26T02:37:24 DEBUG [transform] schema check ok for partition 485
+2026-11-26T02:37:27 DEBUG [metrics] gc pause 3907ms
+2026-11-26T02:37:30 DEBUG [transform] schema check ok for partition 277
+2026-11-26T02:37:33 INFO [transform] committed offset 86
+2026-11-26T02:37:36 INFO [transform] partition 415 written rows=11709
+2026-11-26T02:37:39 INFO [scheduler] lease renewed for CHURN_FEATURES
+2026-11-26T02:37:42 DEBUG [metrics] gc pause 758ms
+2026-11-26T02:37:45 INFO [transform] processed batch 95 rows=57168
+2026-11-26T02:37:48 INFO [transform] partition 169 written rows=27031
+2026-11-26T02:37:51 DEBUG [transform] schema check ok for partition 494
+2026-11-26T02:37:54 INFO [transform] committed offset 989
+2026-11-26T02:37:57 DEBUG [transform] schema check ok for partition 843
+2026-11-26T02:38:00 DEBUG [metrics] gc pause 2374ms
+2026-11-26T02:38:03 INFO [transform] committed offset 332
+2026-11-26T02:38:06 WARN [transform] slow partition 15 took 3677ms
+2026-11-26T02:38:09 INFO [scheduler] lease renewed for CHURN_FEATURES
+2026-11-26T02:38:12 WARN [transform] slow partition 117 took 1669ms
+2026-11-26T02:38:15 INFO [transform] partition 534 written rows=1481
+2026-11-26T02:38:18 INFO [transform] committed offset 650
+2026-11-26T02:38:21 DEBUG [transform] heartbeat ok lag_ms=3059
+2026-11-26T02:38:24 DEBUG [metrics] gc pause 3176ms
+2026-11-26T02:38:27 INFO [transform] committed offset 616
+2026-11-26T02:38:30 WARN [transform] slow partition 215 took 3985ms
+2026-11-26T02:38:33 INFO [transform] processed batch 380 rows=48683
+2026-11-26T02:38:36 INFO [transform] partition 919 written rows=41234
+2026-11-26T02:38:39 DEBUG [transform] heartbeat ok lag_ms=2662
+2026-11-26T02:38:42 INFO [scheduler] lease renewed for CHURN_FEATURES
+2026-11-26T02:38:45 WARN [transform] slow partition 849 took 1749ms
+2026-11-26T02:38:48 WARN [transform] slow partition 117 took 1884ms
+2026-11-26T02:38:51 DEBUG [transform] schema check ok for partition 383
+2026-11-26T02:38:54 INFO [transform] committed offset 556
+2026-11-26T02:38:57 INFO [transform] partition 866 written rows=87455
+2026-11-26T02:39:00 DEBUG [transform] schema check ok for partition 650
+2026-11-26T02:39:03 DEBUG [transform] heartbeat ok lag_ms=372
+2026-11-26T02:39:06 INFO [transform] processed batch 632 rows=54907
+2026-11-26T02:39:09 INFO [scheduler] lease renewed for CHURN_FEATURES
+2026-11-26T02:39:12 DEBUG [transform] heartbeat ok lag_ms=2066
+2026-11-26T02:39:15 INFO [transform] processed batch 684 rows=38998
+2026-11-26T02:39:18 DEBUG [transform] schema check ok for partition 217
+2026-11-26T02:39:21 INFO [scheduler] lease renewed for CHURN_FEATURES
+2026-11-26T02:39:24 DEBUG [metrics] gc pause 3898ms
+2026-11-26T02:39:27 DEBUG [transform] heartbeat ok lag_ms=1696
+2026-11-26T02:39:30 DEBUG [transform] schema check ok for partition 8
+2026-11-26T02:39:33 DEBUG [metrics] gc pause 1101ms
+2026-11-26T02:39:36 INFO [transform] partition 315 written rows=55357
+2026-11-26T02:39:39 DEBUG [metrics] gc pause 138ms
+2026-11-26T02:39:42 INFO [transform] processed batch 27 rows=21103
+2026-11-26T02:39:45 WARN [transform] slow partition 861 took 3363ms
+2026-11-26T02:39:48 WARN [transform] slow partition 344 took 3933ms
+2026-11-26T02:39:51 DEBUG [transform] schema check ok for partition 248
+2026-11-26T02:39:54 DEBUG [transform] schema check ok for partition 198
+2026-11-26T02:39:57 DEBUG [transform] schema check ok for partition 849
+2026-11-26T02:40:00 DEBUG [transform] schema check ok for partition 132
+2026-11-26T02:40:03 INFO [transform] committed offset 413
+2026-11-26T02:40:06 INFO [transform] committed offset 448
+2026-11-26T02:40:09 INFO [transform] committed offset 517
+2026-11-26T02:40:12 DEBUG [transform] schema check ok for partition 864
+2026-11-26T02:40:15 INFO [transform] partition 858 written rows=73470
+2026-11-26T02:40:18 WARN [transform] slow partition 209 took 387ms
+2026-11-26T02:40:21 INFO [transform] processed batch 448 rows=2512
+2026-11-26T02:40:24 INFO [transform] committed offset 29
+2026-11-26T02:40:27 DEBUG [transform] heartbeat ok lag_ms=108
+2026-11-26T02:40:30 INFO [transform] committed offset 465
+2026-11-26T02:40:33 WARN [transform] slow partition 192 took 2677ms
+2026-11-26T02:40:36 DEBUG [metrics] gc pause 2198ms
+2026-11-26T02:40:39 DEBUG [metrics] gc pause 3160ms
+2026-11-26T02:40:42 INFO [transform] partition 676 written rows=7782
+2026-11-26T02:40:45 DEBUG [transform] heartbeat ok lag_ms=2574
+2026-11-26T02:40:48 INFO [transform] processed batch 654 rows=76937
+2026-11-26T02:40:51 DEBUG [transform] heartbeat ok lag_ms=3802
+2026-11-26T02:40:54 DEBUG [transform] heartbeat ok lag_ms=1161
+2026-11-26T02:40:57 INFO [transform] partition 917 written rows=24675
+2026-11-26T02:41:00 DEBUG [transform] heartbeat ok lag_ms=3743
+2026-11-26T02:41:03 DEBUG [metrics] gc pause 2016ms
+2026-11-26T02:41:06 INFO [transform] processed batch 424 rows=10643
+2026-11-26T02:41:09 DEBUG [transform] heartbeat ok lag_ms=1542
+2026-11-26T02:41:12 WARN [transform] slow partition 649 took 3316ms
+2026-11-26T02:41:15 INFO [transform] committed offset 185
+2026-11-26T02:41:18 INFO [transform] committed offset 676
+2026-11-26T02:41:21 INFO [transform] processed batch 121 rows=45932
+2026-11-26T02:41:24 INFO [scheduler] lease renewed for CHURN_FEATURES
+2026-11-26T02:41:27 INFO [transform] processed batch 163 rows=69386
+2026-11-26T02:41:30 INFO [transform] partition 949 written rows=16937
+2026-11-26T02:41:33 INFO [transform] processed batch 549 rows=4019
+2026-11-26T02:41:36 INFO [transform] committed offset 222
+2026-11-26T02:41:39 DEBUG [metrics] gc pause 572ms
+2026-11-26T02:41:42 DEBUG [metrics] gc pause 1101ms
+2026-11-26T02:41:45 INFO [transform] partition 494 written rows=27114
+2026-11-26T02:41:48 DEBUG [transform] heartbeat ok lag_ms=2675
+2026-11-26T02:41:51 INFO [transform] partition 479 written rows=65985
+2026-11-26T02:41:54 DEBUG [transform] schema check ok for partition 945
+2026-11-26T02:41:57 INFO [transform] committed offset 203
+2026-11-26T02:42:00 DEBUG [transform] schema check ok for partition 106
+2026-11-26T02:42:03 INFO [transform] partition 170 written rows=27978
+2026-11-26T02:42:06 INFO [scheduler] lease renewed for CHURN_FEATURES
+2026-11-26T02:42:09 INFO [transform] partition 836 written rows=42779
+2026-11-26T02:42:12 DEBUG [transform] heartbeat ok lag_ms=1763
+2026-11-26T02:42:15 DEBUG [metrics] gc pause 1536ms
+2026-11-26T02:42:18 DEBUG [transform] heartbeat ok lag_ms=3648
+2026-11-26T02:42:21 INFO [transform] processed batch 982 rows=68024
+2026-11-26T02:42:24 DEBUG [transform] schema check ok for partition 301
+2026-11-26T02:42:27 WARN [transform] slow partition 408 took 474ms
+2026-11-26T02:42:30 INFO [transform] committed offset 829
+2026-11-26T02:42:33 INFO [transform] committed offset 367
+2026-11-26T02:42:36 DEBUG [metrics] gc pause 1528ms
+2026-11-26T02:42:39 INFO [transform] committed offset 799
+2026-11-26T02:42:42 INFO [transform] processed batch 327 rows=2428
+2026-11-26T02:42:45 WARN [transform] slow partition 219 took 2329ms
+2026-11-26T02:42:48 WARN [transform] slow partition 921 took 2305ms
+2026-11-26T02:42:51 DEBUG [transform] heartbeat ok lag_ms=2469
+2026-11-26T02:42:54 DEBUG [metrics] gc pause 426ms
+2026-11-26T02:42:57 INFO [transform] partition 734 written rows=80679
+2026-11-26T02:43:00 DEBUG [transform] heartbeat ok lag_ms=1732
+2026-11-26T02:43:03 DEBUG [transform] schema check ok for partition 326
+2026-11-26T02:43:06 DEBUG [metrics] gc pause 2047ms
+2026-11-26T02:43:09 INFO [transform] processed batch 282 rows=56212
+2026-11-26T02:43:12 DEBUG [transform] heartbeat ok lag_ms=2468
+2026-11-26T02:43:15 WARN [transform] slow partition 606 took 973ms
+2026-11-26T02:43:18 INFO [transform] processed batch 292 rows=3337
+2026-11-26T02:43:21 INFO [transform] processed batch 934 rows=61525
+2026-11-26T02:43:24 INFO [transform] committed offset 862
+2026-11-26T02:43:27 INFO [transform] processed batch 346 rows=85512
+2026-11-26T02:43:30 DEBUG [transform] heartbeat ok lag_ms=3404
+2026-11-26T02:43:33 DEBUG [transform] schema check ok for partition 741
+2026-11-26T02:43:36 WARN [transform] slow partition 772 took 1644ms
+2026-11-26T02:43:39 DEBUG [transform] heartbeat ok lag_ms=2027
+2026-11-26T02:43:42 INFO [transform] processed batch 403 rows=40117
+2026-11-26T02:43:45 INFO [scheduler] lease renewed for CHURN_FEATURES
+2026-11-26T02:43:48 DEBUG [transform] heartbeat ok lag_ms=3845
+2026-11-26T02:43:51 DEBUG [transform] heartbeat ok lag_ms=200
+2026-11-26T02:43:54 INFO [transform] processed batch 143 rows=14780
+2026-11-26T02:43:57 DEBUG [transform] schema check ok for partition 232
+2026-11-26T02:44:00 DEBUG [metrics] gc pause 3347ms
+2026-11-26T02:44:03 INFO [transform] processed batch 957 rows=7880
+2026-11-26T02:44:06 INFO [transform] processed batch 114 rows=7291
+2026-11-26T02:44:09 INFO [transform] partition 77 written rows=35567
+2026-11-26T02:44:12 DEBUG [transform] schema check ok for partition 277
+2026-11-26T02:44:15 INFO [transform] committed offset 598
+2026-11-26T02:44:18 INFO [transform] committed offset 327
+2026-11-26T02:44:21 DEBUG [transform] schema check ok for partition 653
+2026-11-26T02:44:24 DEBUG [transform] heartbeat ok lag_ms=990
+2026-11-26T02:44:27 INFO [scheduler] lease renewed for CHURN_FEATURES
+2026-11-26T02:44:30 WARN [transform] slow partition 792 took 930ms
+2026-11-26T02:44:33 DEBUG [transform] heartbeat ok lag_ms=2918
+2026-11-26T02:44:36 DEBUG [transform] heartbeat ok lag_ms=3427
+2026-11-26T02:44:39 DEBUG [metrics] gc pause 3016ms
+2026-11-26T02:44:42 DEBUG [metrics] gc pause 312ms
+2026-11-26T02:44:45 INFO [scheduler] lease renewed for CHURN_FEATURES
+2026-11-26T02:44:48 DEBUG [metrics] gc pause 774ms
+2026-11-26T02:44:51 INFO [scheduler] lease renewed for CHURN_FEATURES
+2026-11-26T02:44:54 WARN [transform] slow partition 779 took 2907ms
+2026-11-26T02:44:57 INFO [scheduler] lease renewed for CHURN_FEATURES
+2026-11-26T02:45:00 DEBUG [transform] heartbeat ok lag_ms=901
+2026-11-26T02:45:03 WARN [transform] slow partition 395 took 3559ms
+2026-11-26T02:45:06 DEBUG [metrics] gc pause 774ms
+2026-11-26T02:45:09 DEBUG [transform] heartbeat ok lag_ms=677
+2026-11-26T02:45:12 INFO [transform] partition 975 written rows=76660
+2026-11-26T02:45:15 DEBUG [transform] heartbeat ok lag_ms=3593
+2026-11-26T02:45:18 DEBUG [transform] heartbeat ok lag_ms=990
+2026-11-26T02:45:21 INFO [transform] processed batch 916 rows=61404
+2026-11-26T02:45:24 INFO [transform] partition 30 written rows=63421
+2026-11-26T02:45:27 INFO [scheduler] lease renewed for CHURN_FEATURES
+2026-11-26T02:45:30 DEBUG [transform] heartbeat ok lag_ms=873
+2026-11-26T02:45:33 INFO [transform] committed offset 407
+2026-11-26T02:45:36 WARN [transform] slow partition 55 took 1121ms
+2026-11-26T02:45:39 WARN [transform] slow partition 101 took 2661ms
+2026-11-26T02:45:42 DEBUG [transform] schema check ok for partition 750
+2026-11-26T02:45:45 INFO [transform] partition 194 written rows=53781
+2026-11-26T02:45:48 INFO [transform] partition 543 written rows=80619
+2026-11-26T02:45:51 DEBUG [transform] schema check ok for partition 112
+2026-11-26T02:45:54 DEBUG [metrics] gc pause 904ms
+2026-11-26T02:45:57 DEBUG [transform] heartbeat ok lag_ms=2361
+2026-11-26T02:46:00 INFO [transform] partition 245 written rows=9630
+2026-11-26T02:46:03 DEBUG [transform] heartbeat ok lag_ms=3620
+2026-11-26T02:46:06 DEBUG [transform] schema check ok for partition 402
+2026-11-26T02:46:09 DEBUG [metrics] gc pause 2033ms
+2026-11-26T02:46:12 DEBUG [metrics] gc pause 1428ms
+2026-11-26T02:46:15 INFO [transform] partition 723 written rows=79159
+2026-11-26T02:46:18 INFO [transform] processed batch 97 rows=25258
+2026-11-26T02:46:21 INFO [scheduler] lease renewed for CHURN_FEATURES
+2026-11-26T02:46:24 DEBUG [metrics] gc pause 2796ms
+2026-11-26T02:46:27 DEBUG [transform] heartbeat ok lag_ms=1365
+2026-11-26T02:46:30 INFO [scheduler] lease renewed for CHURN_FEATURES
+2026-11-26T02:46:33 INFO [scheduler] lease renewed for CHURN_FEATURES
+2026-11-26T02:46:36 INFO [transform] committed offset 998
+2026-11-26T02:46:39 DEBUG [transform] heartbeat ok lag_ms=2438
+2026-11-26T02:46:42 WARN [transform] slow partition 993 took 2393ms
+2026-11-26T02:46:45 INFO [transform] processed batch 501 rows=33441
+2026-11-26T02:46:48 DEBUG [transform] heartbeat ok lag_ms=2328
+2026-11-26T02:46:51 INFO [transform] partition 856 written rows=30922
+2026-11-26T02:46:54 INFO [transform] committed offset 774
+2026-11-26T02:46:57 DEBUG [transform] heartbeat ok lag_ms=3297
+2026-11-26T02:47:00 WARN [transform] slow partition 464 took 3014ms
+2026-11-26T02:47:03 WARN [transform] slow partition 559 took 2722ms
+2026-11-26T02:47:06 INFO [scheduler] lease renewed for CHURN_FEATURES
+2026-11-26T02:47:09 INFO [transform] processed batch 848 rows=47219
+2026-11-26T02:47:12 WARN [transform] slow partition 913 took 3177ms
+2026-11-26T02:47:15 INFO [scheduler] lease renewed for CHURN_FEATURES
+2026-11-26T02:47:18 INFO [transform] processed batch 152 rows=54781
+2026-11-26T02:47:21 DEBUG [metrics] gc pause 1468ms
+2026-11-26T02:47:24 INFO [scheduler] lease renewed for CHURN_FEATURES
+2026-11-26T02:47:27 DEBUG [transform] schema check ok for partition 369
+2026-11-26T02:47:30 DEBUG [transform] heartbeat ok lag_ms=2621
+2026-11-26T02:47:33 DEBUG [transform] heartbeat ok lag_ms=3597
+2026-11-26T02:47:36 INFO [scheduler] lease renewed for CHURN_FEATURES
+2026-11-26T02:47:39 INFO [transform] partition 933 written rows=46723
+2026-11-26T02:47:42 WARN [transform] slow partition 401 took 1714ms
+2026-11-26T02:47:45 INFO [transform] partition 317 written rows=25978
+2026-11-26T02:47:48 WARN [transform] slow partition 855 took 508ms
+2026-11-26T02:47:51 DEBUG [transform] schema check ok for partition 815
+2026-11-26T02:47:54 WARN [transform] slow partition 296 took 3975ms
+2026-11-26T02:47:57 INFO [transform] processed batch 511 rows=20284
+2026-11-26T02:48:00 INFO [transform] committed offset 536
+2026-11-26T02:48:03 INFO [transform] committed offset 311
+2026-11-26T02:48:06 DEBUG [transform] heartbeat ok lag_ms=68
+2026-11-26T02:48:09 INFO [scheduler] lease renewed for CHURN_FEATURES
+2026-11-26T02:48:12 DEBUG [transform] heartbeat ok lag_ms=1257
+2026-11-26T02:48:15 INFO [transform] processed batch 441 rows=47170
+2026-11-26T02:48:18 INFO [transform] processed batch 52 rows=33955
+2026-11-26T02:48:21 WARN [transform] slow partition 900 took 3221ms
+2026-11-26T02:48:24 INFO [transform] committed offset 977
+2026-11-26T02:48:27 INFO [transform] partition 147 written rows=26785
+2026-11-26T02:48:30 DEBUG [transform] heartbeat ok lag_ms=136
+2026-11-26T02:48:33 INFO [scheduler] lease renewed for CHURN_FEATURES
+2026-11-26T02:48:36 DEBUG [transform] schema check ok for partition 433
+2026-11-26T02:48:39 DEBUG [transform] heartbeat ok lag_ms=3774
+2026-11-26T02:48:42 INFO [transform] partition 612 written rows=41728
+2026-11-26T02:48:45 DEBUG [transform] schema check ok for partition 696
+2026-11-26T02:48:48 INFO [transform] committed offset 700
+2026-11-26T02:48:51 INFO [transform] committed offset 427
+2026-11-26T02:48:54 INFO [transform] partition 313 written rows=12219
+2026-11-26T02:48:57 INFO [scheduler] lease renewed for CHURN_FEATURES
+2026-11-26T02:49:00 DEBUG [transform] schema check ok for partition 99
+2026-11-26T02:49:03 INFO [scheduler] lease renewed for CHURN_FEATURES
+2026-11-26T02:49:06 WARN [transform] slow partition 480 took 1756ms
+2026-11-26T02:49:09 INFO [scheduler] lease renewed for CHURN_FEATURES
+2026-11-26T02:49:12 INFO [transform] processed batch 935 rows=74257
+2026-11-26T02:49:15 DEBUG [transform] schema check ok for partition 91
+2026-11-26T02:49:18 INFO [transform] partition 806 written rows=32804
+2026-11-26T02:49:21 WARN [transform] slow partition 131 took 2230ms
+2026-11-26T02:49:24 INFO [transform] partition 55 written rows=52466
+2026-11-26T02:49:27 DEBUG [transform] schema check ok for partition 687
+2026-11-26T02:49:30 INFO [scheduler] lease renewed for CHURN_FEATURES
+2026-11-26T02:49:33 INFO [transform] processed batch 277 rows=86181
+2026-11-26T02:49:36 WARN [transform] slow partition 609 took 3371ms
+2026-11-26T02:49:39 INFO [transform] partition 580 written rows=64106
+2026-11-26T02:49:42 WARN [transform] slow partition 886 took 502ms
+2026-11-26T02:49:45 INFO [transform] processed batch 719 rows=27878
+2026-11-26T02:49:48 INFO [transform] committed offset 576
+2026-11-26T02:49:51 DEBUG [metrics] gc pause 2625ms
+2026-11-26T02:49:54 INFO [transform] committed offset 309
+2026-11-26T02:49:57 INFO [transform] processed batch 825 rows=64564
+2026-11-26T02:50:00 DEBUG [metrics] gc pause 5ms
+2026-11-26T02:50:03 INFO [transform] committed offset 619
+2026-11-26T02:50:06 DEBUG [transform] heartbeat ok lag_ms=429
+2026-11-26T02:50:09 INFO [scheduler] lease renewed for CHURN_FEATURES
+2026-11-26T02:50:12 DEBUG [transform] schema check ok for partition 57
+2026-11-26T02:50:15 DEBUG [transform] schema check ok for partition 496
+2026-11-26T02:50:18 DEBUG [metrics] gc pause 1071ms
+2026-11-26T02:50:21 INFO [scheduler] lease renewed for CHURN_FEATURES
+2026-11-26T02:50:24 DEBUG [transform] heartbeat ok lag_ms=2610
+2026-11-26T02:50:27 INFO [transform] processed batch 190 rows=19571
+2026-11-26T02:50:30 DEBUG [metrics] gc pause 3042ms
+2026-11-26T02:50:33 DEBUG [metrics] gc pause 1192ms
+2026-11-26T02:50:36 INFO [transform] partition 684 written rows=14109
+2026-11-26T02:50:39 INFO [scheduler] lease renewed for CHURN_FEATURES
+2026-11-26T02:50:42 DEBUG [transform] schema check ok for partition 396
+2026-11-26T02:50:45 DEBUG [transform] schema check ok for partition 834
+2026-11-26T02:50:48 INFO [transform] processed batch 291 rows=60910
+2026-11-26T02:50:51 DEBUG [transform] schema check ok for partition 12
+2026-11-26T02:50:54 INFO [transform] processed batch 661 rows=86252
+2026-11-26T02:50:57 INFO [scheduler] lease renewed for CHURN_FEATURES
+2026-11-26T02:51:00 INFO [transform] committed offset 480
+2026-11-26T02:51:03 INFO [transform] processed batch 163 rows=47890
+2026-11-26T02:51:06 DEBUG [metrics] gc pause 1604ms
+2026-11-26T02:51:09 DEBUG [transform] heartbeat ok lag_ms=625
+2026-11-26T02:51:12 WARN [transform] slow partition 672 took 1394ms
+2026-11-26T02:51:15 INFO [scheduler] lease renewed for CHURN_FEATURES
+2026-11-26T02:51:18 INFO [transform] partition 946 written rows=52633
+2026-11-26T02:51:21 INFO [scheduler] lease renewed for CHURN_FEATURES
+2026-11-26T02:51:24 INFO [transform] committed offset 590
+2026-11-26T02:51:27 INFO [transform] partition 133 written rows=43477
+2026-11-26T02:51:30 WARN [transform] slow partition 599 took 3404ms
+2026-11-26T02:51:33 DEBUG [transform] schema check ok for partition 70
+2026-11-26T02:51:36 INFO [transform] committed offset 238
+2026-11-26T02:51:39 DEBUG [transform] heartbeat ok lag_ms=1330
+2026-11-26T02:51:42 DEBUG [metrics] gc pause 436ms
+2026-11-26T02:51:45 INFO [transform] committed offset 746
+2026-11-26T02:51:48 DEBUG [transform] schema check ok for partition 945
+2026-11-26T02:51:51 INFO [transform] partition 118 written rows=5904
+2026-11-26T02:51:54 DEBUG [transform] heartbeat ok lag_ms=2489
+2026-11-26T02:51:57 INFO [transform] processed batch 946 rows=23815
+2026-11-26T02:52:00 DEBUG [transform] heartbeat ok lag_ms=1551
+2026-11-26T02:52:03 INFO [transform] committed offset 653
+2026-11-26T02:52:06 DEBUG [metrics] gc pause 2016ms
+2026-11-26T02:52:09 INFO [scheduler] lease renewed for CHURN_FEATURES
+2026-11-26T02:52:12 DEBUG [metrics] gc pause 1782ms
+2026-11-26T02:52:15 DEBUG [metrics] gc pause 104ms
+2026-11-26T02:52:18 DEBUG [transform] heartbeat ok lag_ms=3322
+2026-11-26T02:52:21 INFO [transform] committed offset 915
+2026-11-26T02:52:24 ERROR [transform] OSError: [Errno 28] No space left on device: '/tmp/nw_stage/CHURN_FEATURES/part-0016.parquet'
+2026-11-26T02:52:27 ERROR [transform] df /tmp on sim-etl-03: 100% used (49.9G/50G)
+2026-11-26T02:52:30 FATAL [transform] step failed: OSError
+2026-11-26T02:52:33 DEBUG [transform] schema check ok for partition 582
+2026-11-26T02:52:36 DEBUG [transform] heartbeat ok lag_ms=2799
+2026-11-26T02:52:39 INFO [scheduler] lease renewed for CHURN_FEATURES

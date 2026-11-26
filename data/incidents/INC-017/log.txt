@@ -1,0 +1,680 @@
+2026-11-26T02:30:00 DEBUG [stage] heartbeat ok lag_ms=3421
+2026-11-26T02:30:03 DEBUG [stage] schema check ok for partition 958
+2026-11-26T02:30:06 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:30:09 DEBUG [stage] schema check ok for partition 359
+2026-11-26T02:30:12 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:30:15 DEBUG [stage] schema check ok for partition 537
+2026-11-26T02:30:18 INFO [stage] partition 798 written rows=35867
+2026-11-26T02:30:21 INFO [stage] processed batch 630 rows=49056
+2026-11-26T02:30:24 INFO [stage] committed offset 959
+2026-11-26T02:30:27 INFO [stage] committed offset 691
+2026-11-26T02:30:30 WARN [stage] slow partition 201 took 2561ms
+2026-11-26T02:30:33 DEBUG [metrics] gc pause 525ms
+2026-11-26T02:30:36 DEBUG [stage] heartbeat ok lag_ms=3118
+2026-11-26T02:30:39 INFO [stage] partition 250 written rows=82758
+2026-11-26T02:30:42 INFO [stage] processed batch 470 rows=3785
+2026-11-26T02:30:45 INFO [stage] partition 490 written rows=89049
+2026-11-26T02:30:48 DEBUG [stage] schema check ok for partition 52
+2026-11-26T02:30:51 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:30:54 DEBUG [stage] heartbeat ok lag_ms=157
+2026-11-26T02:30:57 DEBUG [stage] heartbeat ok lag_ms=1630
+2026-11-26T02:31:00 INFO [stage] committed offset 430
+2026-11-26T02:31:03 INFO [stage] processed batch 138 rows=53602
+2026-11-26T02:31:06 DEBUG [metrics] gc pause 3464ms
+2026-11-26T02:31:09 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:31:12 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:31:15 DEBUG [metrics] gc pause 1188ms
+2026-11-26T02:31:18 DEBUG [metrics] gc pause 3668ms
+2026-11-26T02:31:21 DEBUG [stage] heartbeat ok lag_ms=446
+2026-11-26T02:31:24 INFO [stage] partition 585 written rows=53811
+2026-11-26T02:31:27 DEBUG [stage] heartbeat ok lag_ms=1579
+2026-11-26T02:31:30 DEBUG [metrics] gc pause 3790ms
+2026-11-26T02:31:33 DEBUG [stage] schema check ok for partition 649
+2026-11-26T02:31:36 INFO [stage] partition 696 written rows=32465
+2026-11-26T02:31:39 INFO [stage] committed offset 24
+2026-11-26T02:31:42 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:31:45 DEBUG [stage] schema check ok for partition 434
+2026-11-26T02:31:48 INFO [stage] committed offset 318
+2026-11-26T02:31:51 WARN [stage] slow partition 271 took 3698ms
+2026-11-26T02:31:54 INFO [stage] committed offset 738
+2026-11-26T02:31:57 INFO [stage] committed offset 298
+2026-11-26T02:32:00 INFO [stage] processed batch 706 rows=89513
+2026-11-26T02:32:03 INFO [stage] committed offset 22
+2026-11-26T02:32:06 INFO [stage] processed batch 89 rows=40871
+2026-11-26T02:32:09 DEBUG [stage] schema check ok for partition 809
+2026-11-26T02:32:12 DEBUG [stage] heartbeat ok lag_ms=2296
+2026-11-26T02:32:15 WARN [stage] slow partition 287 took 3379ms
+2026-11-26T02:32:18 INFO [stage] committed offset 508
+2026-11-26T02:32:21 DEBUG [metrics] gc pause 3605ms
+2026-11-26T02:32:24 DEBUG [metrics] gc pause 3685ms
+2026-11-26T02:32:27 DEBUG [stage] schema check ok for partition 866
+2026-11-26T02:32:30 DEBUG [metrics] gc pause 2924ms
+2026-11-26T02:32:33 DEBUG [metrics] gc pause 371ms
+2026-11-26T02:32:36 INFO [stage] processed batch 59 rows=5943
+2026-11-26T02:32:39 INFO [stage] processed batch 539 rows=79012
+2026-11-26T02:32:42 DEBUG [metrics] gc pause 1821ms
+2026-11-26T02:32:45 DEBUG [stage] heartbeat ok lag_ms=3320
+2026-11-26T02:32:48 INFO [stage] partition 875 written rows=70690
+2026-11-26T02:32:51 INFO [stage] processed batch 178 rows=70039
+2026-11-26T02:32:54 DEBUG [metrics] gc pause 269ms
+2026-11-26T02:32:57 WARN [stage] slow partition 557 took 3101ms
+2026-11-26T02:33:00 INFO [stage] committed offset 640
+2026-11-26T02:33:03 DEBUG [metrics] gc pause 2897ms
+2026-11-26T02:33:06 DEBUG [metrics] gc pause 1713ms
+2026-11-26T02:33:09 DEBUG [stage] schema check ok for partition 91
+2026-11-26T02:33:12 DEBUG [stage] schema check ok for partition 404
+2026-11-26T02:33:15 INFO [stage] processed batch 525 rows=11793
+2026-11-26T02:33:18 INFO [stage] committed offset 691
+2026-11-26T02:33:21 DEBUG [stage] heartbeat ok lag_ms=1246
+2026-11-26T02:33:24 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:33:27 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:33:30 WARN [stage] slow partition 934 took 306ms
+2026-11-26T02:33:33 DEBUG [stage] heartbeat ok lag_ms=2793
+2026-11-26T02:33:36 DEBUG [metrics] gc pause 39ms
+2026-11-26T02:33:39 DEBUG [stage] schema check ok for partition 510
+2026-11-26T02:33:42 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:33:45 INFO [stage] committed offset 97
+2026-11-26T02:33:48 DEBUG [stage] heartbeat ok lag_ms=578
+2026-11-26T02:33:51 DEBUG [stage] schema check ok for partition 621
+2026-11-26T02:33:54 DEBUG [stage] schema check ok for partition 752
+2026-11-26T02:33:57 INFO [stage] processed batch 776 rows=14611
+2026-11-26T02:34:00 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:34:03 DEBUG [stage] heartbeat ok lag_ms=1965
+2026-11-26T02:34:06 DEBUG [stage] schema check ok for partition 891
+2026-11-26T02:34:09 DEBUG [metrics] gc pause 1776ms
+2026-11-26T02:34:12 WARN [stage] slow partition 26 took 2989ms
+2026-11-26T02:34:15 DEBUG [stage] schema check ok for partition 901
+2026-11-26T02:34:18 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:34:21 INFO [stage] committed offset 189
+2026-11-26T02:34:24 DEBUG [stage] schema check ok for partition 455
+2026-11-26T02:34:27 INFO [stage] processed batch 584 rows=26521
+2026-11-26T02:34:30 DEBUG [stage] schema check ok for partition 88
+2026-11-26T02:34:33 WARN [stage] slow partition 174 took 2259ms
+2026-11-26T02:34:36 INFO [stage] processed batch 475 rows=39198
+2026-11-26T02:34:39 DEBUG [metrics] gc pause 2321ms
+2026-11-26T02:34:42 DEBUG [stage] heartbeat ok lag_ms=1403
+2026-11-26T02:34:45 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:34:48 DEBUG [stage] schema check ok for partition 331
+2026-11-26T02:34:51 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:34:54 DEBUG [metrics] gc pause 1517ms
+2026-11-26T02:34:57 INFO [stage] processed batch 325 rows=4843
+2026-11-26T02:35:00 DEBUG [stage] heartbeat ok lag_ms=516
+2026-11-26T02:35:03 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:35:06 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:35:09 DEBUG [stage] heartbeat ok lag_ms=2422
+2026-11-26T02:35:12 WARN [stage] slow partition 889 took 1442ms
+2026-11-26T02:35:15 DEBUG [stage] heartbeat ok lag_ms=1812
+2026-11-26T02:35:18 DEBUG [stage] heartbeat ok lag_ms=3451
+2026-11-26T02:35:21 INFO [stage] partition 539 written rows=57168
+2026-11-26T02:35:24 INFO [stage] processed batch 894 rows=86391
+2026-11-26T02:35:27 INFO [stage] processed batch 5 rows=80097
+2026-11-26T02:35:30 INFO [stage] partition 277 written rows=78904
+2026-11-26T02:35:33 INFO [stage] committed offset 536
+2026-11-26T02:35:36 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:35:39 INFO [stage] processed batch 642 rows=31528
+2026-11-26T02:35:42 INFO [stage] processed batch 793 rows=19519
+2026-11-26T02:35:45 DEBUG [metrics] gc pause 421ms
+2026-11-26T02:35:48 INFO [stage] committed offset 349
+2026-11-26T02:35:51 DEBUG [stage] heartbeat ok lag_ms=1608
+2026-11-26T02:35:54 INFO [stage] processed batch 506 rows=37075
+2026-11-26T02:35:57 INFO [stage] processed batch 412 rows=87712
+2026-11-26T02:36:00 WARN [stage] slow partition 153 took 668ms
+2026-11-26T02:36:03 DEBUG [metrics] gc pause 1676ms
+2026-11-26T02:36:06 DEBUG [metrics] gc pause 2601ms
+2026-11-26T02:36:09 INFO [stage] processed batch 394 rows=23039
+2026-11-26T02:36:12 INFO [stage] processed batch 14 rows=66336
+2026-11-26T02:36:15 DEBUG [metrics] gc pause 3332ms
+2026-11-26T02:36:18 INFO [stage] partition 805 written rows=23644
+2026-11-26T02:36:21 DEBUG [stage] schema check ok for partition 667
+2026-11-26T02:36:24 INFO [stage] partition 719 written rows=76263
+2026-11-26T02:36:27 WARN [stage] slow partition 245 took 3876ms
+2026-11-26T02:36:30 INFO [stage] partition 26 written rows=43812
+2026-11-26T02:36:33 DEBUG [stage] heartbeat ok lag_ms=3128
+2026-11-26T02:36:36 INFO [stage] partition 313 written rows=52252
+2026-11-26T02:36:39 WARN [stage] slow partition 923 took 2783ms
+2026-11-26T02:36:42 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:36:45 DEBUG [stage] schema check ok for partition 556
+2026-11-26T02:36:48 DEBUG [metrics] gc pause 1249ms
+2026-11-26T02:36:51 INFO [stage] partition 963 written rows=49847
+2026-11-26T02:36:54 INFO [stage] partition 339 written rows=9596
+2026-11-26T02:36:57 DEBUG [stage] schema check ok for partition 672
+2026-11-26T02:37:00 DEBUG [stage] schema check ok for partition 363
+2026-11-26T02:37:03 INFO [stage] partition 519 written rows=26991
+2026-11-26T02:37:06 INFO [stage] partition 576 written rows=30968
+2026-11-26T02:37:09 WARN [stage] slow partition 671 took 3874ms
+2026-11-26T02:37:12 DEBUG [stage] schema check ok for partition 646
+2026-11-26T02:37:15 DEBUG [stage] schema check ok for partition 853
+2026-11-26T02:37:18 DEBUG [stage] schema check ok for partition 402
+2026-11-26T02:37:21 WARN [stage] slow partition 247 took 125ms
+2026-11-26T02:37:24 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:37:27 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:37:30 INFO [stage] partition 250 written rows=21849
+2026-11-26T02:37:33 DEBUG [stage] schema check ok for partition 790
+2026-11-26T02:37:36 DEBUG [metrics] gc pause 1036ms
+2026-11-26T02:37:39 INFO [stage] partition 250 written rows=57442
+2026-11-26T02:37:42 WARN [stage] slow partition 888 took 134ms
+2026-11-26T02:37:45 WARN [stage] slow partition 25 took 1312ms
+2026-11-26T02:37:48 INFO [stage] processed batch 370 rows=5178
+2026-11-26T02:37:51 INFO [stage] committed offset 545
+2026-11-26T02:37:54 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:37:57 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:38:00 DEBUG [metrics] gc pause 2859ms
+2026-11-26T02:38:03 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:38:06 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:38:09 WARN [stage] slow partition 277 took 3234ms
+2026-11-26T02:38:12 WARN [stage] slow partition 683 took 3976ms
+2026-11-26T02:38:15 INFO [stage] processed batch 248 rows=74692
+2026-11-26T02:38:18 INFO [stage] processed batch 65 rows=56274
+2026-11-26T02:38:21 WARN [stage] slow partition 573 took 455ms
+2026-11-26T02:38:24 WARN [stage] slow partition 40 took 548ms
+2026-11-26T02:38:27 INFO [stage] processed batch 308 rows=46022
+2026-11-26T02:38:30 INFO [stage] committed offset 983
+2026-11-26T02:38:33 INFO [stage] partition 215 written rows=46012
+2026-11-26T02:38:36 DEBUG [stage] heartbeat ok lag_ms=2448
+2026-11-26T02:38:39 INFO [stage] partition 791 written rows=89124
+2026-11-26T02:38:42 DEBUG [metrics] gc pause 3079ms
+2026-11-26T02:38:45 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:38:48 DEBUG [stage] heartbeat ok lag_ms=462
+2026-11-26T02:38:51 INFO [stage] committed offset 245
+2026-11-26T02:38:54 INFO [stage] processed batch 282 rows=22871
+2026-11-26T02:38:57 WARN [stage] slow partition 190 took 3351ms
+2026-11-26T02:39:00 INFO [stage] partition 153 written rows=73267
+2026-11-26T02:39:03 DEBUG [stage] schema check ok for partition 928
+2026-11-26T02:39:06 WARN [stage] slow partition 114 took 2149ms
+2026-11-26T02:39:09 WARN [stage] slow partition 508 took 2169ms
+2026-11-26T02:39:12 DEBUG [metrics] gc pause 1438ms
+2026-11-26T02:39:15 WARN [stage] slow partition 300 took 3914ms
+2026-11-26T02:39:18 DEBUG [stage] heartbeat ok lag_ms=3104
+2026-11-26T02:39:21 DEBUG [stage] schema check ok for partition 42
+2026-11-26T02:39:24 DEBUG [stage] heartbeat ok lag_ms=1332
+2026-11-26T02:39:27 DEBUG [stage] heartbeat ok lag_ms=2731
+2026-11-26T02:39:30 INFO [stage] partition 353 written rows=47855
+2026-11-26T02:39:33 DEBUG [metrics] gc pause 2866ms
+2026-11-26T02:39:36 INFO [stage] processed batch 946 rows=55772
+2026-11-26T02:39:39 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:39:42 DEBUG [stage] heartbeat ok lag_ms=823
+2026-11-26T02:39:45 DEBUG [metrics] gc pause 1583ms
+2026-11-26T02:39:48 DEBUG [stage] heartbeat ok lag_ms=3469
+2026-11-26T02:39:51 DEBUG [stage] heartbeat ok lag_ms=3406
+2026-11-26T02:39:54 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:39:57 INFO [stage] committed offset 780
+2026-11-26T02:40:00 DEBUG [stage] heartbeat ok lag_ms=122
+2026-11-26T02:40:03 INFO [stage] partition 539 written rows=16535
+2026-11-26T02:40:06 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:40:09 INFO [stage] processed batch 435 rows=75844
+2026-11-26T02:40:12 DEBUG [stage] heartbeat ok lag_ms=990
+2026-11-26T02:40:15 INFO [stage] processed batch 810 rows=31785
+2026-11-26T02:40:18 WARN [stage] slow partition 973 took 1790ms
+2026-11-26T02:40:21 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:40:24 WARN [stage] slow partition 34 took 2958ms
+2026-11-26T02:40:27 INFO [stage] committed offset 940
+2026-11-26T02:40:30 DEBUG [stage] schema check ok for partition 452
+2026-11-26T02:40:33 DEBUG [stage] heartbeat ok lag_ms=3905
+2026-11-26T02:40:36 DEBUG [metrics] gc pause 3395ms
+2026-11-26T02:40:39 INFO [stage] processed batch 316 rows=66808
+2026-11-26T02:40:42 DEBUG [stage] heartbeat ok lag_ms=2668
+2026-11-26T02:40:45 INFO [stage] committed offset 59
+2026-11-26T02:40:48 DEBUG [metrics] gc pause 1505ms
+2026-11-26T02:40:51 INFO [stage] processed batch 880 rows=19973
+2026-11-26T02:40:54 INFO [stage] committed offset 805
+2026-11-26T02:40:57 DEBUG [metrics] gc pause 1935ms
+2026-11-26T02:41:00 WARN [stage] slow partition 786 took 1813ms
+2026-11-26T02:41:03 DEBUG [stage] schema check ok for partition 478
+2026-11-26T02:41:06 DEBUG [stage] heartbeat ok lag_ms=1204
+2026-11-26T02:41:09 INFO [stage] processed batch 767 rows=38386
+2026-11-26T02:41:12 INFO [stage] partition 199 written rows=12151
+2026-11-26T02:41:15 DEBUG [metrics] gc pause 1023ms
+2026-11-26T02:41:18 DEBUG [stage] schema check ok for partition 905
+2026-11-26T02:41:21 DEBUG [metrics] gc pause 3636ms
+2026-11-26T02:41:24 INFO [stage] processed batch 703 rows=86612
+2026-11-26T02:41:27 INFO [stage] committed offset 681
+2026-11-26T02:41:30 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:41:33 DEBUG [stage] heartbeat ok lag_ms=1676
+2026-11-26T02:41:36 INFO [stage] committed offset 700
+2026-11-26T02:41:39 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:41:42 WARN [stage] slow partition 829 took 3731ms
+2026-11-26T02:41:45 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:41:48 DEBUG [stage] heartbeat ok lag_ms=583
+2026-11-26T02:41:51 DEBUG [stage] heartbeat ok lag_ms=2999
+2026-11-26T02:41:54 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:41:57 INFO [stage] committed offset 101
+2026-11-26T02:42:00 DEBUG [metrics] gc pause 3690ms
+2026-11-26T02:42:03 DEBUG [stage] heartbeat ok lag_ms=1818
+2026-11-26T02:42:06 DEBUG [metrics] gc pause 1787ms
+2026-11-26T02:42:09 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:42:12 INFO [stage] committed offset 579
+2026-11-26T02:42:15 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:42:18 INFO [stage] partition 355 written rows=78969
+2026-11-26T02:42:21 DEBUG [stage] heartbeat ok lag_ms=236
+2026-11-26T02:42:24 INFO [stage] partition 281 written rows=42654
+2026-11-26T02:42:27 INFO [stage] processed batch 829 rows=24275
+2026-11-26T02:42:30 INFO [stage] committed offset 795
+2026-11-26T02:42:33 DEBUG [metrics] gc pause 2278ms
+2026-11-26T02:42:36 INFO [stage] processed batch 909 rows=28924
+2026-11-26T02:42:39 INFO [stage] partition 654 written rows=46379
+2026-11-26T02:42:42 INFO [stage] processed batch 175 rows=78915
+2026-11-26T02:42:45 DEBUG [stage] schema check ok for partition 464
+2026-11-26T02:42:48 DEBUG [metrics] gc pause 1119ms
+2026-11-26T02:42:51 INFO [stage] processed batch 620 rows=27963
+2026-11-26T02:42:54 DEBUG [stage] schema check ok for partition 702
+2026-11-26T02:42:57 WARN [stage] slow partition 305 took 286ms
+2026-11-26T02:43:00 INFO [stage] committed offset 246
+2026-11-26T02:43:03 DEBUG [stage] heartbeat ok lag_ms=3644
+2026-11-26T02:43:06 DEBUG [metrics] gc pause 2728ms
+2026-11-26T02:43:09 INFO [stage] committed offset 458
+2026-11-26T02:43:12 INFO [stage] processed batch 893 rows=42100
+2026-11-26T02:43:15 DEBUG [metrics] gc pause 1542ms
+2026-11-26T02:43:18 INFO [stage] processed batch 103 rows=72498
+2026-11-26T02:43:21 INFO [stage] committed offset 153
+2026-11-26T02:43:24 DEBUG [metrics] gc pause 2245ms
+2026-11-26T02:43:27 INFO [stage] committed offset 371
+2026-11-26T02:43:30 INFO [stage] processed batch 790 rows=73112
+2026-11-26T02:43:33 DEBUG [metrics] gc pause 3615ms
+2026-11-26T02:43:36 DEBUG [stage] schema check ok for partition 536
+2026-11-26T02:43:39 DEBUG [stage] schema check ok for partition 228
+2026-11-26T02:43:42 INFO [stage] processed batch 244 rows=71447
+2026-11-26T02:43:45 DEBUG [stage] heartbeat ok lag_ms=1010
+2026-11-26T02:43:48 DEBUG [stage] schema check ok for partition 615
+2026-11-26T02:43:51 INFO [stage] partition 664 written rows=64713
+2026-11-26T02:43:54 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:43:57 INFO [stage] processed batch 363 rows=17960
+2026-11-26T02:44:00 INFO [stage] partition 716 written rows=14070
+2026-11-26T02:44:03 INFO [stage] processed batch 990 rows=63113
+2026-11-26T02:44:06 INFO [stage] processed batch 468 rows=15960
+2026-11-26T02:44:09 DEBUG [metrics] gc pause 1500ms
+2026-11-26T02:44:12 INFO [stage] processed batch 814 rows=86748
+2026-11-26T02:44:15 WARN [stage] slow partition 107 took 892ms
+2026-11-26T02:44:18 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:44:21 DEBUG [stage] heartbeat ok lag_ms=3618
+2026-11-26T02:44:24 DEBUG [stage] heartbeat ok lag_ms=3275
+2026-11-26T02:44:27 INFO [stage] partition 371 written rows=35018
+2026-11-26T02:44:30 WARN [stage] slow partition 431 took 1940ms
+2026-11-26T02:44:33 INFO [stage] committed offset 632
+2026-11-26T02:44:36 WARN [stage] slow partition 399 took 2462ms
+2026-11-26T02:44:39 INFO [stage] committed offset 465
+2026-11-26T02:44:42 DEBUG [stage] heartbeat ok lag_ms=1832
+2026-11-26T02:44:45 DEBUG [stage] heartbeat ok lag_ms=2057
+2026-11-26T02:44:48 DEBUG [stage] schema check ok for partition 769
+2026-11-26T02:44:51 DEBUG [stage] schema check ok for partition 247
+2026-11-26T02:44:54 DEBUG [stage] schema check ok for partition 110
+2026-11-26T02:44:57 DEBUG [stage] schema check ok for partition 784
+2026-11-26T02:45:00 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:45:03 INFO [stage] processed batch 382 rows=48638
+2026-11-26T02:45:06 DEBUG [metrics] gc pause 806ms
+2026-11-26T02:45:09 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:45:12 INFO [stage] processed batch 170 rows=19322
+2026-11-26T02:45:15 INFO [stage] partition 684 written rows=50909
+2026-11-26T02:45:18 DEBUG [stage] heartbeat ok lag_ms=3230
+2026-11-26T02:45:21 DEBUG [stage] schema check ok for partition 908
+2026-11-26T02:45:24 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:45:27 DEBUG [metrics] gc pause 3902ms
+2026-11-26T02:45:30 DEBUG [stage] heartbeat ok lag_ms=1709
+2026-11-26T02:45:33 DEBUG [stage] heartbeat ok lag_ms=718
+2026-11-26T02:45:36 DEBUG [stage] heartbeat ok lag_ms=1215
+2026-11-26T02:45:39 DEBUG [metrics] gc pause 1630ms
+2026-11-26T02:45:42 DEBUG [stage] schema check ok for partition 213
+2026-11-26T02:45:45 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:45:48 WARN [stage] slow partition 387 took 2320ms
+2026-11-26T02:45:51 DEBUG [stage] schema check ok for partition 608
+2026-11-26T02:45:54 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:45:57 DEBUG [stage] schema check ok for partition 565
+2026-11-26T02:46:00 DEBUG [metrics] gc pause 1144ms
+2026-11-26T02:46:03 DEBUG [metrics] gc pause 3775ms
+2026-11-26T02:46:06 DEBUG [metrics] gc pause 2831ms
+2026-11-26T02:46:09 DEBUG [stage] heartbeat ok lag_ms=2366
+2026-11-26T02:46:12 INFO [stage] committed offset 765
+2026-11-26T02:46:15 DEBUG [stage] heartbeat ok lag_ms=691
+2026-11-26T02:46:18 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:46:21 WARN [stage] slow partition 613 took 1152ms
+2026-11-26T02:46:24 DEBUG [stage] heartbeat ok lag_ms=209
+2026-11-26T02:46:27 DEBUG [stage] schema check ok for partition 761
+2026-11-26T02:46:30 DEBUG [stage] heartbeat ok lag_ms=1855
+2026-11-26T02:46:33 INFO [stage] committed offset 132
+2026-11-26T02:46:36 INFO [stage] partition 492 written rows=17263
+2026-11-26T02:46:39 DEBUG [metrics] gc pause 2202ms
+2026-11-26T02:46:42 DEBUG [stage] heartbeat ok lag_ms=3169
+2026-11-26T02:46:45 DEBUG [stage] schema check ok for partition 668
+2026-11-26T02:46:48 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:46:51 INFO [stage] partition 853 written rows=76569
+2026-11-26T02:46:54 INFO [stage] partition 596 written rows=81517
+2026-11-26T02:46:57 INFO [stage] processed batch 324 rows=22132
+2026-11-26T02:47:00 INFO [stage] committed offset 110
+2026-11-26T02:47:03 DEBUG [stage] heartbeat ok lag_ms=3501
+2026-11-26T02:47:06 DEBUG [stage] schema check ok for partition 810
+2026-11-26T02:47:09 WARN [stage] slow partition 530 took 2269ms
+2026-11-26T02:47:12 DEBUG [stage] heartbeat ok lag_ms=1777
+2026-11-26T02:47:15 DEBUG [stage] heartbeat ok lag_ms=2593
+2026-11-26T02:47:18 WARN [stage] slow partition 417 took 392ms
+2026-11-26T02:47:21 DEBUG [stage] schema check ok for partition 205
+2026-11-26T02:47:24 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:47:27 WARN [stage] slow partition 460 took 3055ms
+2026-11-26T02:47:30 DEBUG [stage] schema check ok for partition 106
+2026-11-26T02:47:33 INFO [stage] partition 624 written rows=54807
+2026-11-26T02:47:36 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:47:39 DEBUG [stage] heartbeat ok lag_ms=3442
+2026-11-26T02:47:42 DEBUG [metrics] gc pause 2660ms
+2026-11-26T02:47:45 INFO [stage] processed batch 402 rows=70520
+2026-11-26T02:47:48 INFO [stage] committed offset 715
+2026-11-26T02:47:51 DEBUG [metrics] gc pause 2051ms
+2026-11-26T02:47:54 DEBUG [stage] heartbeat ok lag_ms=1430
+2026-11-26T02:47:57 DEBUG [metrics] gc pause 475ms
+2026-11-26T02:48:00 DEBUG [stage] schema check ok for partition 228
+2026-11-26T02:48:03 DEBUG [stage] heartbeat ok lag_ms=319
+2026-11-26T02:48:06 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:48:09 INFO [stage] partition 593 written rows=5801
+2026-11-26T02:48:12 INFO [stage] processed batch 318 rows=79912
+2026-11-26T02:48:15 INFO [stage] processed batch 249 rows=63419
+2026-11-26T02:48:18 INFO [stage] committed offset 616
+2026-11-26T02:48:21 INFO [stage] partition 381 written rows=68618
+2026-11-26T02:48:24 WARN [stage] slow partition 516 took 1404ms
+2026-11-26T02:48:27 DEBUG [stage] schema check ok for partition 926
+2026-11-26T02:48:30 DEBUG [stage] heartbeat ok lag_ms=3489
+2026-11-26T02:48:33 INFO [stage] partition 751 written rows=29551
+2026-11-26T02:48:36 INFO [stage] committed offset 149
+2026-11-26T02:48:39 WARN [stage] slow partition 109 took 3317ms
+2026-11-26T02:48:42 INFO [stage] partition 72 written rows=79669
+2026-11-26T02:48:45 INFO [stage] committed offset 331
+2026-11-26T02:48:48 DEBUG [stage] heartbeat ok lag_ms=3413
+2026-11-26T02:48:51 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:48:54 INFO [stage] committed offset 927
+2026-11-26T02:48:57 INFO [stage] committed offset 724
+2026-11-26T02:49:00 INFO [stage] processed batch 125 rows=72041
+2026-11-26T02:49:03 DEBUG [metrics] gc pause 1074ms
+2026-11-26T02:49:06 WARN [stage] slow partition 265 took 3383ms
+2026-11-26T02:49:09 DEBUG [metrics] gc pause 1035ms
+2026-11-26T02:49:12 WARN [stage] slow partition 240 took 1290ms
+2026-11-26T02:49:15 DEBUG [stage] schema check ok for partition 223
+2026-11-26T02:49:18 DEBUG [metrics] gc pause 2453ms
+2026-11-26T02:49:21 DEBUG [stage] schema check ok for partition 534
+2026-11-26T02:49:24 WARN [stage] slow partition 794 took 193ms
+2026-11-26T02:49:27 DEBUG [stage] schema check ok for partition 713
+2026-11-26T02:49:30 WARN [stage] slow partition 904 took 2210ms
+2026-11-26T02:49:33 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:49:36 INFO [stage] processed batch 576 rows=81121
+2026-11-26T02:49:39 INFO [stage] committed offset 720
+2026-11-26T02:49:42 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:49:45 DEBUG [stage] heartbeat ok lag_ms=2086
+2026-11-26T02:49:48 DEBUG [stage] heartbeat ok lag_ms=888
+2026-11-26T02:49:51 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:49:54 INFO [stage] processed batch 490 rows=18836
+2026-11-26T02:49:57 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:50:00 INFO [stage] partition 999 written rows=2468
+2026-11-26T02:50:03 INFO [stage] committed offset 313
+2026-11-26T02:50:06 INFO [stage] committed offset 662
+2026-11-26T02:50:09 INFO [stage] partition 97 written rows=81835
+2026-11-26T02:50:12 DEBUG [metrics] gc pause 1691ms
+2026-11-26T02:50:15 DEBUG [metrics] gc pause 1782ms
+2026-11-26T02:50:18 WARN [stage] slow partition 316 took 390ms
+2026-11-26T02:50:21 DEBUG [stage] heartbeat ok lag_ms=1193
+2026-11-26T02:50:24 INFO [stage] partition 173 written rows=39866
+2026-11-26T02:50:27 INFO [stage] partition 160 written rows=88739
+2026-11-26T02:50:30 INFO [stage] processed batch 162 rows=37636
+2026-11-26T02:50:33 WARN [stage] slow partition 8 took 1265ms
+2026-11-26T02:50:36 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:50:39 DEBUG [stage] heartbeat ok lag_ms=3018
+2026-11-26T02:50:42 DEBUG [stage] schema check ok for partition 674
+2026-11-26T02:50:45 DEBUG [stage] schema check ok for partition 281
+2026-11-26T02:50:48 INFO [stage] partition 106 written rows=41491
+2026-11-26T02:50:51 WARN [stage] slow partition 198 took 2213ms
+2026-11-26T02:50:54 DEBUG [stage] heartbeat ok lag_ms=1919
+2026-11-26T02:50:57 INFO [stage] processed batch 328 rows=41769
+2026-11-26T02:51:00 INFO [stage] committed offset 308
+2026-11-26T02:51:03 INFO [stage] processed batch 521 rows=24472
+2026-11-26T02:51:06 DEBUG [stage] heartbeat ok lag_ms=116
+2026-11-26T02:51:09 DEBUG [metrics] gc pause 1313ms
+2026-11-26T02:51:12 INFO [stage] partition 186 written rows=76747
+2026-11-26T02:51:15 INFO [stage] committed offset 37
+2026-11-26T02:51:18 INFO [stage] committed offset 248
+2026-11-26T02:51:21 DEBUG [stage] schema check ok for partition 444
+2026-11-26T02:51:24 DEBUG [stage] schema check ok for partition 615
+2026-11-26T02:51:27 INFO [stage] committed offset 584
+2026-11-26T02:51:30 DEBUG [metrics] gc pause 387ms
+2026-11-26T02:51:33 INFO [stage] partition 96 written rows=9575
+2026-11-26T02:51:36 DEBUG [metrics] gc pause 71ms
+2026-11-26T02:51:39 DEBUG [metrics] gc pause 524ms
+2026-11-26T02:51:42 INFO [stage] partition 670 written rows=83696
+2026-11-26T02:51:45 INFO [stage] committed offset 302
+2026-11-26T02:51:48 DEBUG [stage] schema check ok for partition 690
+2026-11-26T02:51:51 DEBUG [metrics] gc pause 788ms
+2026-11-26T02:51:54 DEBUG [metrics] gc pause 2767ms
+2026-11-26T02:51:57 DEBUG [metrics] gc pause 1059ms
+2026-11-26T02:52:00 DEBUG [metrics] gc pause 424ms
+2026-11-26T02:52:03 DEBUG [stage] schema check ok for partition 447
+2026-11-26T02:52:06 INFO [stage] processed batch 520 rows=57971
+2026-11-26T02:52:09 WARN [stage] slow partition 832 took 724ms
+2026-11-26T02:52:12 INFO [stage] partition 256 written rows=74665
+2026-11-26T02:52:15 DEBUG [stage] schema check ok for partition 967
+2026-11-26T02:52:18 INFO [stage] committed offset 568
+2026-11-26T02:52:21 INFO [stage] processed batch 461 rows=36256
+2026-11-26T02:52:24 WARN [stage] slow partition 841 took 2370ms
+2026-11-26T02:52:27 WARN [stage] slow partition 168 took 2600ms
+2026-11-26T02:52:30 WARN [stage] slow partition 624 took 3605ms
+2026-11-26T02:52:33 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:52:36 INFO [stage] processed batch 255 rows=75621
+2026-11-26T02:52:39 DEBUG [stage] schema check ok for partition 291
+2026-11-26T02:52:42 WARN [stage] slow partition 616 took 3443ms
+2026-11-26T02:52:45 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:52:48 INFO [stage] partition 469 written rows=17331
+2026-11-26T02:52:51 DEBUG [metrics] gc pause 3126ms
+2026-11-26T02:52:54 WARN [stage] slow partition 281 took 2259ms
+2026-11-26T02:52:57 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:53:00 DEBUG [stage] schema check ok for partition 683
+2026-11-26T02:53:03 DEBUG [stage] schema check ok for partition 441
+2026-11-26T02:53:06 INFO [stage] partition 468 written rows=3149
+2026-11-26T02:53:09 DEBUG [stage] heartbeat ok lag_ms=96
+2026-11-26T02:53:12 DEBUG [stage] schema check ok for partition 599
+2026-11-26T02:53:15 INFO [stage] partition 637 written rows=58712
+2026-11-26T02:53:18 DEBUG [stage] heartbeat ok lag_ms=3950
+2026-11-26T02:53:21 DEBUG [metrics] gc pause 1072ms
+2026-11-26T02:53:24 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:53:27 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:53:30 DEBUG [stage] schema check ok for partition 746
+2026-11-26T02:53:33 WARN [stage] slow partition 79 took 2986ms
+2026-11-26T02:53:36 DEBUG [stage] schema check ok for partition 967
+2026-11-26T02:53:39 DEBUG [stage] heartbeat ok lag_ms=2717
+2026-11-26T02:53:42 INFO [stage] partition 268 written rows=74790
+2026-11-26T02:53:45 INFO [stage] committed offset 210
+2026-11-26T02:53:48 DEBUG [metrics] gc pause 2506ms
+2026-11-26T02:53:51 DEBUG [stage] schema check ok for partition 590
+2026-11-26T02:53:54 INFO [stage] processed batch 905 rows=37469
+2026-11-26T02:53:57 INFO [stage] processed batch 662 rows=44925
+2026-11-26T02:54:00 DEBUG [stage] schema check ok for partition 419
+2026-11-26T02:54:03 DEBUG [metrics] gc pause 1278ms
+2026-11-26T02:54:06 INFO [stage] processed batch 139 rows=35641
+2026-11-26T02:54:09 INFO [stage] committed offset 815
+2026-11-26T02:54:12 DEBUG [stage] heartbeat ok lag_ms=2412
+2026-11-26T02:54:15 INFO [stage] committed offset 922
+2026-11-26T02:54:18 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:54:21 INFO [stage] processed batch 865 rows=18046
+2026-11-26T02:54:24 INFO [stage] processed batch 883 rows=32551
+2026-11-26T02:54:27 WARN [stage] slow partition 893 took 1757ms
+2026-11-26T02:54:30 INFO [stage] committed offset 774
+2026-11-26T02:54:33 INFO [stage] partition 527 written rows=10351
+2026-11-26T02:54:36 DEBUG [stage] schema check ok for partition 779
+2026-11-26T02:54:39 INFO [stage] partition 587 written rows=33046
+2026-11-26T02:54:42 DEBUG [stage] schema check ok for partition 881
+2026-11-26T02:54:45 INFO [stage] processed batch 688 rows=51510
+2026-11-26T02:54:48 WARN [stage] slow partition 525 took 909ms
+2026-11-26T02:54:51 INFO [stage] processed batch 738 rows=12086
+2026-11-26T02:54:54 DEBUG [stage] heartbeat ok lag_ms=1804
+2026-11-26T02:54:57 DEBUG [stage] schema check ok for partition 616
+2026-11-26T02:55:00 DEBUG [metrics] gc pause 2637ms
+2026-11-26T02:55:03 WARN [stage] slow partition 151 took 1887ms
+2026-11-26T02:55:06 WARN [stage] slow partition 537 took 3113ms
+2026-11-26T02:55:09 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:55:12 WARN [stage] slow partition 425 took 216ms
+2026-11-26T02:55:15 DEBUG [metrics] gc pause 888ms
+2026-11-26T02:55:18 INFO [stage] partition 312 written rows=37865
+2026-11-26T02:55:21 INFO [stage] partition 413 written rows=67672
+2026-11-26T02:55:24 DEBUG [stage] schema check ok for partition 766
+2026-11-26T02:55:27 DEBUG [stage] heartbeat ok lag_ms=2766
+2026-11-26T02:55:30 INFO [stage] committed offset 201
+2026-11-26T02:55:33 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:55:36 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:55:39 DEBUG [metrics] gc pause 3633ms
+2026-11-26T02:55:42 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:55:45 WARN [stage] slow partition 473 took 3634ms
+2026-11-26T02:55:48 DEBUG [stage] schema check ok for partition 178
+2026-11-26T02:55:51 INFO [stage] committed offset 398
+2026-11-26T02:55:54 DEBUG [stage] schema check ok for partition 456
+2026-11-26T02:55:57 INFO [stage] processed batch 522 rows=81511
+2026-11-26T02:56:00 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:56:03 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:56:06 INFO [stage] partition 701 written rows=38598
+2026-11-26T02:56:09 DEBUG [metrics] gc pause 3442ms
+2026-11-26T02:56:12 WARN [stage] slow partition 142 took 1455ms
+2026-11-26T02:56:15 DEBUG [metrics] gc pause 3229ms
+2026-11-26T02:56:18 INFO [stage] partition 900 written rows=4604
+2026-11-26T02:56:21 DEBUG [metrics] gc pause 1912ms
+2026-11-26T02:56:24 DEBUG [stage] schema check ok for partition 571
+2026-11-26T02:56:27 INFO [stage] processed batch 272 rows=20699
+2026-11-26T02:56:30 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:56:33 DEBUG [stage] heartbeat ok lag_ms=1828
+2026-11-26T02:56:36 WARN [stage] slow partition 205 took 366ms
+2026-11-26T02:56:39 DEBUG [stage] heartbeat ok lag_ms=3144
+2026-11-26T02:56:42 DEBUG [metrics] gc pause 248ms
+2026-11-26T02:56:45 INFO [stage] processed batch 808 rows=5236
+2026-11-26T02:56:48 INFO [stage] processed batch 585 rows=37406
+2026-11-26T02:56:51 INFO [stage] processed batch 816 rows=54613
+2026-11-26T02:56:54 DEBUG [stage] schema check ok for partition 366
+2026-11-26T02:56:57 DEBUG [metrics] gc pause 2963ms
+2026-11-26T02:57:00 INFO [stage] partition 352 written rows=33003
+2026-11-26T02:57:03 WARN [stage] slow partition 671 took 1736ms
+2026-11-26T02:57:06 WARN [stage] slow partition 252 took 3911ms
+2026-11-26T02:57:09 INFO [stage] committed offset 936
+2026-11-26T02:57:12 INFO [stage] committed offset 965
+2026-11-26T02:57:15 INFO [stage] processed batch 647 rows=88963
+2026-11-26T02:57:18 INFO [stage] processed batch 883 rows=5825
+2026-11-26T02:57:21 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:57:24 DEBUG [stage] heartbeat ok lag_ms=3018
+2026-11-26T02:57:27 DEBUG [metrics] gc pause 2400ms
+2026-11-26T02:57:30 WARN [stage] slow partition 845 took 323ms
+2026-11-26T02:57:33 DEBUG [stage] heartbeat ok lag_ms=2060
+2026-11-26T02:57:36 DEBUG [stage] schema check ok for partition 854
+2026-11-26T02:57:39 DEBUG [stage] heartbeat ok lag_ms=2801
+2026-11-26T02:57:42 WARN [stage] slow partition 515 took 3072ms
+2026-11-26T02:57:45 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:57:48 DEBUG [stage] schema check ok for partition 79
+2026-11-26T02:57:51 INFO [stage] partition 482 written rows=59809
+2026-11-26T02:57:54 DEBUG [stage] heartbeat ok lag_ms=3134
+2026-11-26T02:57:57 DEBUG [stage] schema check ok for partition 524
+2026-11-26T02:58:00 INFO [stage] processed batch 288 rows=61497
+2026-11-26T02:58:03 DEBUG [stage] schema check ok for partition 410
+2026-11-26T02:58:06 DEBUG [stage] schema check ok for partition 561
+2026-11-26T02:58:09 INFO [stage] processed batch 759 rows=49872
+2026-11-26T02:58:12 INFO [stage] committed offset 378
+2026-11-26T02:58:15 WARN [stage] slow partition 18 took 2634ms
+2026-11-26T02:58:18 DEBUG [stage] heartbeat ok lag_ms=2877
+2026-11-26T02:58:21 DEBUG [metrics] gc pause 19ms
+2026-11-26T02:58:24 INFO [stage] committed offset 589
+2026-11-26T02:58:27 DEBUG [stage] schema check ok for partition 931
+2026-11-26T02:58:30 INFO [stage] processed batch 324 rows=37469
+2026-11-26T02:58:33 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:58:36 DEBUG [stage] schema check ok for partition 179
+2026-11-26T02:58:39 INFO [stage] partition 57 written rows=47472
+2026-11-26T02:58:42 DEBUG [metrics] gc pause 2183ms
+2026-11-26T02:58:45 DEBUG [stage] schema check ok for partition 386
+2026-11-26T02:58:48 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:58:51 DEBUG [metrics] gc pause 2424ms
+2026-11-26T02:58:54 DEBUG [stage] heartbeat ok lag_ms=3008
+2026-11-26T02:58:57 WARN [stage] slow partition 172 took 1869ms
+2026-11-26T02:59:00 INFO [stage] partition 886 written rows=40642
+2026-11-26T02:59:03 INFO [stage] committed offset 3
+2026-11-26T02:59:06 INFO [stage] partition 289 written rows=14515
+2026-11-26T02:59:09 INFO [stage] committed offset 939
+2026-11-26T02:59:12 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:59:15 WARN [stage] slow partition 85 took 3756ms
+2026-11-26T02:59:18 DEBUG [stage] schema check ok for partition 424
+2026-11-26T02:59:21 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T02:59:24 DEBUG [metrics] gc pause 3767ms
+2026-11-26T02:59:27 WARN [stage] slow partition 79 took 2766ms
+2026-11-26T02:59:30 DEBUG [metrics] gc pause 1460ms
+2026-11-26T02:59:33 WARN [stage] slow partition 201 took 3694ms
+2026-11-26T02:59:36 DEBUG [stage] schema check ok for partition 791
+2026-11-26T02:59:39 DEBUG [stage] heartbeat ok lag_ms=3899
+2026-11-26T02:59:42 WARN [stage] slow partition 654 took 2846ms
+2026-11-26T02:59:45 DEBUG [stage] heartbeat ok lag_ms=2472
+2026-11-26T02:59:48 WARN [stage] slow partition 352 took 3309ms
+2026-11-26T02:59:51 INFO [stage] processed batch 829 rows=76672
+2026-11-26T02:59:54 INFO [stage] partition 723 written rows=89790
+2026-11-26T02:59:57 DEBUG [stage] heartbeat ok lag_ms=3982
+2026-11-26T03:00:00 DEBUG [stage] schema check ok for partition 339
+2026-11-26T03:00:03 DEBUG [stage] heartbeat ok lag_ms=1418
+2026-11-26T03:00:06 INFO [stage] committed offset 221
+2026-11-26T03:00:09 DEBUG [stage] heartbeat ok lag_ms=1279
+2026-11-26T03:00:12 DEBUG [stage] heartbeat ok lag_ms=3004
+2026-11-26T03:00:15 INFO [stage] processed batch 201 rows=70844
+2026-11-26T03:00:18 INFO [stage] partition 887 written rows=51486
+2026-11-26T03:00:21 INFO [stage] partition 131 written rows=80521
+2026-11-26T03:00:24 INFO [stage] committed offset 320
+2026-11-26T03:00:27 WARN [stage] slow partition 589 took 3054ms
+2026-11-26T03:00:30 DEBUG [metrics] gc pause 3447ms
+2026-11-26T03:00:33 DEBUG [stage] heartbeat ok lag_ms=2114
+2026-11-26T03:00:36 WARN [stage] slow partition 159 took 3710ms
+2026-11-26T03:00:39 DEBUG [metrics] gc pause 361ms
+2026-11-26T03:00:42 INFO [stage] partition 742 written rows=53635
+2026-11-26T03:00:45 DEBUG [metrics] gc pause 1366ms
+2026-11-26T03:00:48 WARN [stage] slow partition 372 took 3482ms
+2026-11-26T03:00:51 INFO [stage] processed batch 976 rows=9227
+2026-11-26T03:00:54 DEBUG [metrics] gc pause 246ms
+2026-11-26T03:00:57 INFO [stage] partition 304 written rows=2345
+2026-11-26T03:01:00 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T03:01:03 DEBUG [stage] heartbeat ok lag_ms=2530
+2026-11-26T03:01:06 DEBUG [stage] schema check ok for partition 370
+2026-11-26T03:01:09 INFO [stage] partition 680 written rows=42007
+2026-11-26T03:01:12 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T03:01:15 INFO [stage] partition 334 written rows=40790
+2026-11-26T03:01:18 INFO [stage] committed offset 612
+2026-11-26T03:01:21 INFO [stage] committed offset 417
+2026-11-26T03:01:24 INFO [stage] partition 350 written rows=21014
+2026-11-26T03:01:27 DEBUG [stage] schema check ok for partition 315
+2026-11-26T03:01:30 DEBUG [stage] heartbeat ok lag_ms=3985
+2026-11-26T03:01:33 DEBUG [stage] heartbeat ok lag_ms=2629
+2026-11-26T03:01:36 DEBUG [stage] schema check ok for partition 707
+2026-11-26T03:01:39 INFO [stage] processed batch 61 rows=70001
+2026-11-26T03:01:42 INFO [stage] committed offset 164
+2026-11-26T03:01:45 INFO [stage] committed offset 820
+2026-11-26T03:01:48 INFO [stage] committed offset 428
+2026-11-26T03:01:51 INFO [stage] committed offset 156
+2026-11-26T03:01:54 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T03:01:57 INFO [stage] committed offset 666
+2026-11-26T03:02:00 DEBUG [stage] schema check ok for partition 978
+2026-11-26T03:02:03 DEBUG [metrics] gc pause 2038ms
+2026-11-26T03:02:06 DEBUG [stage] heartbeat ok lag_ms=50
+2026-11-26T03:02:09 WARN [stage] slow partition 583 took 574ms
+2026-11-26T03:02:12 WARN [stage] slow partition 505 took 3118ms
+2026-11-26T03:02:15 INFO [stage] committed offset 565
+2026-11-26T03:02:18 INFO [stage] processed batch 721 rows=27376
+2026-11-26T03:02:21 INFO [stage] committed offset 32
+2026-11-26T03:02:24 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T03:02:27 WARN [stage] slow partition 631 took 3015ms
+2026-11-26T03:02:30 INFO [stage] committed offset 261
+2026-11-26T03:02:33 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T03:02:36 WARN [stage] slow partition 91 took 1375ms
+2026-11-26T03:02:39 INFO [stage] committed offset 923
+2026-11-26T03:02:42 INFO [stage] processed batch 724 rows=20322
+2026-11-26T03:02:45 DEBUG [stage] schema check ok for partition 17
+2026-11-26T03:02:48 INFO [stage] partition 566 written rows=4759
+2026-11-26T03:02:51 INFO [stage] committed offset 269
+2026-11-26T03:02:54 WARN [stage] slow partition 868 took 3635ms
+2026-11-26T03:02:57 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T03:03:00 DEBUG [stage] schema check ok for partition 710
+2026-11-26T03:03:03 WARN [stage] slow partition 43 took 100ms
+2026-11-26T03:03:06 INFO [stage] partition 892 written rows=11935
+2026-11-26T03:03:09 WARN [stage] slow partition 447 took 3949ms
+2026-11-26T03:03:12 INFO [stage] partition 210 written rows=5623
+2026-11-26T03:03:15 DEBUG [stage] schema check ok for partition 338
+2026-11-26T03:03:18 WARN [stage] slow partition 442 took 908ms
+2026-11-26T03:03:21 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T03:03:24 INFO [scheduler] lease renewed for CDR_DAILY_LOAD
+2026-11-26T03:03:27 DEBUG [stage] schema check ok for partition 714
+2026-11-26T03:03:30 DEBUG [metrics] gc pause 1599ms
+2026-11-26T03:03:33 INFO [stage] processed batch 427 rows=85823
+2026-11-26T03:03:36 INFO [stage] committed offset 864
+2026-11-26T03:03:39 DEBUG [stage] heartbeat ok lag_ms=2282
+2026-11-26T03:03:42 DEBUG [stage] schema check ok for partition 10
+2026-11-26T03:03:45 INFO [stage] partition 682 written rows=59617
+2026-11-26T03:03:48 DEBUG [stage] heartbeat ok lag_ms=2525
+2026-11-26T03:03:51 ERROR [stage] DQ rule null_ratio(account_id) = 0.31 exceeds threshold 0.05; batch 20261126 rejected
+2026-11-26T03:03:54 FATAL [stage] step failed: DataQualityReject(rule=null_ratio,account_id)
+2026-11-26T03:03:57 INFO [stage] processed batch 220 rows=67707
