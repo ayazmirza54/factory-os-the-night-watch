@@ -1,16 +1,24 @@
 import "./globals.css";
+import { GeistSans } from "geist/font/sans";
+import { GeistMono } from "geist/font/mono";
+import { TooltipProvider } from "@/components/ui/tooltip";
+import { Toaster } from "@/components/ui/sonner";
+import { cn } from "@/lib/utils";
 
 export const metadata = {
   title: "Night Watch",
   description: "Overnight data-pipeline failure triage with a human voice gate. Synthetic data.",
   manifest: "/manifest.json",
 };
-export const viewport = { themeColor: "#0b0f14", width: "device-width", initialScale: 1 };
+export const viewport = { themeColor: "#0a0a0a", width: "device-width", initialScale: 1 };
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
-      <body className="min-h-screen antialiased">{children}</body>
+    <html lang="en" className={cn("dark", GeistSans.variable, GeistMono.variable)}>
+      <body className="min-h-screen bg-background font-sans text-foreground antialiased">
+        <TooltipProvider delayDuration={150}>{children}</TooltipProvider>
+        <Toaster theme="dark" position="bottom-right" />
+      </body>
     </html>
   );
 }
