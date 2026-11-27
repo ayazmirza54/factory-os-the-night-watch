@@ -40,7 +40,7 @@ export function IncidentCard({ inc, onDecide, busy, showGateLink = true }) {
 
   return (
     <SpotlightCard theme="dark" spotlightColor={t.hex} intensity={0.08} borderGlow={0.35}
-      className="rounded-xl border p-0 [box-shadow:none]">
+      className="nw-incident rounded-xl border p-0 [box-shadow:none]">
       {inc.state === "GATE" && <BorderBeam size={90} duration={7} colorFrom={t.hex} colorTo="#ffffff" />}
       <div className="p-5">
         <div className="flex items-center justify-between gap-3">

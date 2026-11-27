@@ -9,6 +9,7 @@ import { Separator } from "@/components/ui/separator";
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip";
 import { AnimatedShinyText } from "@/components/ui/animated-shiny-text";
 import { NumberTicker } from "@/components/ui/number-ticker";
+import { ThemeToggle } from "@/components/theme-toggle";
 import { cn } from "@/lib/utils";
 
 const NAV = [
@@ -63,14 +64,16 @@ export function SiteHeader({ children }) {
           <div className="grid size-7 place-items-center rounded-md bg-foreground text-background">
             <MoonStar className="size-4" />
           </div>
-          <span className="hidden whitespace-nowrap text-sm font-semibold tracking-tight sm:inline">Night Watch</span>
+          <span className="hidden whitespace-nowrap text-sm font-semibold tracking-tight sm:inline frost:[font-family:var(--font-heading)] frost:tracking-widest frost:uppercase">Night Watch</span>
         </Link>
         <span className="hidden text-muted-foreground/50 lg:inline">/</span>
         <span className="hidden truncate font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground lg:inline">
-          The Office Line · 09:00
+          <span className="frost:hidden">The Office Line · 09:00</span>
+          <span className="hidden frost:inline">The Watch · Nightfall</span>
         </span>
         <div className="ml-auto flex items-center gap-2">
           <LiveBadge />
+          <ThemeToggle />
           {children}
         </div>
       </div>
