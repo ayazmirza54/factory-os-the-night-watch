@@ -1,0 +1,57 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; background: #070708; overflow: hidden; font-family: Geist; color: #f4f4f5; }
+    #wm-ask { position: absolute; left: 50%; top: 470px; transform: translateX(-50%); font: 500 64px/1.2 Geist; letter-spacing: -0.02em;
+      padding: 24px 42px; border-radius: 34px; border-top-right-radius: 10px; background: #f4f4f5; color: #0b0b0c; white-space: nowrap; }
+    #wm-ask span, #wm-title span, #wm-cap span { display: inline-block; }
+    #wm-shot { opacity: 0; position: absolute; inset: 0; background: #0a0a0a; clip-path: inset(272px 0px 0px 0px round 0px); }
+    #wm-cam { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; transform-origin: 0 0; }
+    #wm-cam img { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+    #wm-title { position: absolute; left: 150px; top: 120px; font: 700 104px/1 Geist; letter-spacing: -0.045em; }
+    #wm-chip { position: absolute; right: 150px; top: 138px; font: 500 34px GeistMono; color: #ffb21a; padding: 14px 24px;
+      border-radius: 16px; background: rgba(255,178,26,.12); border: 1px solid rgba(255,178,26,.45); }
+    #wm-cap { position: absolute; left: 150px; top: 772px; font: 700 96px/1.05 Geist; letter-spacing: -0.045em; }
+    #wm-cap .sp { background: linear-gradient(90deg, #ff7a1a, #ff4fa3 30%, #b65cff 55%, #5b8cff 80%, #2fd6ff);
+      -webkit-background-clip: text; background-clip: text; color: transparent; padding-bottom: 6px; }
+    #wm-tools { position: absolute; left: 150px; top: 912px; display: flex; gap: 14px; }
+    #wm-tools i { font: 400 28px GeistMono; font-style: normal; color: #d4d4d8; padding: 10px 18px; border-radius: 12px;
+      background: #17171a; border: 1px solid rgba(255,255,255,.1); }
+    #wm-tools i:first-child { color: #ffb21a; border-color: rgba(255,178,26,.45); }
+  </style>
+  <div id="root" data-composition-id="webmcp" data-width="1920" data-height="1080" data-motion-blur="on">
+    <div id="wm-ask" class="clip" data-start="0" data-duration="1.4"><span>Show</span> <span>me</span> <span>NW-0003.</span></div>
+    <div id="wm-shot" class="clip" data-start="1.1" data-duration="3.7" data-layout-allow-overflow>
+      <div id="wm-cam"><img id="wm-before" src="assets/ui/webmcp-before.png" alt="" /><img id="wm-hl" src="assets/ui/webmcp-highlight.png" alt="" /></div>
+    </div>
+    <div id="wm-title" class="clip" data-start="1.1" data-duration="1.5"><span>It</span> <span>sees</span> <span>your</span> <span>screen.</span></div>
+    <div id="wm-chip" class="clip" data-start="1.1" data-duration="1.4">WebMCP · highlight("NW-0003")</div>
+    <div id="wm-cap" class="clip" data-start="2.4" data-duration="2.4"><span>Every</span> <span>page</span> <span>is</span> <span>a</span> <span class="sp">toolbox.</span></div>
+    <div id="wm-tools" class="clip" data-start="2.4" data-duration="2.4">
+      <i>highlight</i><i>read_screen</i><i>report_incident</i><i>fire_demo_failure</i><i>show_station</i><i>read_metrics</i>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const cam = (s, cx, cy) => ({ scale: s, x: 960 - s * cx, y: 540 - s * cy });
+    const CARD = cam(1.5, 758, 540);              // the real NW-0003 card in the Control Room (CSS px from capture-webmcp.js)
+    gsap.set("#wm-cam", CARD);
+    gsap.set("#wm-hl", { opacity: 0 });
+    // the engineer asks
+    tl.fromTo("#wm-ask span", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.15, stagger: 0.07, ease: "power4.out" }, 0.1);
+    tl.to("#wm-ask", { opacity: 0, filter: "blur(8px)", duration: 0.25, ease: "power3.in" }, 1.0);
+    // the real Control Room; Autopilot calls the page's WebMCP highlight tool and the card lights up
+    tl.fromTo("#wm-shot", { opacity: 0 }, { opacity: 1, duration: 0.2, ease: "power2.out" }, 1.15);
+    tl.fromTo("#wm-cam", CARD, { ...cam(1.42, 758, 540), duration: 1.2, ease: "power2.out" }, 1.15);
+    tl.fromTo("#wm-title span", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.15, stagger: 0.07, ease: "power4.out" }, 1.2);
+    tl.to("#wm-hl", { opacity: 1, duration: 0.08, ease: "none" }, 1.45);
+    tl.fromTo("#wm-chip", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.18, ease: "power4.out" }, 1.5);
+    tl.to(["#wm-title", "#wm-chip"], { opacity: 0, filter: "blur(8px)", duration: 0.22, ease: "power3.in" }, 2.2);
+    // the card settles into a window; every page brings its own tools
+    tl.to("#wm-cam", { scale: 1.3, x: 960 - 1.3 * 758, y: 415 - 1.3 * 540, duration: 0.8, ease: "power2.inOut" }, 2.3);
+    tl.to("#wm-shot", { clipPath: "inset(110px 280px 360px 280px round 18px)", duration: 0.8, ease: "power2.inOut" }, 2.3);
+    tl.fromTo("#wm-cap span", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.15, stagger: 0.07, ease: "power4.out" }, 2.75);
+    tl.fromTo("#wm-tools i", { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.14, stagger: 0.09, ease: "power4.out" }, 3.2);
+    tl.to(["#wm-shot", "#wm-cap", "#wm-tools"], { opacity: 0, filter: "blur(8px)", duration: 0.22, ease: "power3.in" }, 4.56);
+    window.__timelines["webmcp"] = tl;
+  </script>
+</template>
