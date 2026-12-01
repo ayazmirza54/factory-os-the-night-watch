@@ -25,6 +25,10 @@ def prompt_for(incident_id: str, pack: dict) -> str:
     return f"incident_id: {incident_id}\n\nContext pack (JSON):\n{json.dumps(visible, indent=1)}"
 
 
+BUDGET_S = 40  # both attempts share this; with prefilter's 15 s it fits Vercel's 60 s maxDuration
+MIN_ATTEMPT_S = 8  # don't start a retry that can't finish
+
+
 def run(incident_id: str, pack: dict):
     """Returns (Decision | None, meta). None means two invalid outputs: caller escalates."""
     meta = {"model": config.TRIAGE_MODEL, "attempts": 0, "prompt_tokens": 0, "output_tokens": 0, "errors": []}
@@ -36,9 +40,13 @@ def run(incident_id: str, pack: dict):
     p = prompt_for(incident_id, pack)
     decision = None
     for _ in range(2):
+        left = BUDGET_S - (time.perf_counter() - t0)
+        if left < MIN_ATTEMPT_S:
+            meta["errors"].append(f"no time for another attempt ({left:.0f} s of the {BUDGET_S} s budget left)")
+            break
         meta["attempts"] += 1
         try:
-            out, usage = llm.json_call(config.TRIAGE_MODEL, p, Decision, system=SYSTEM)
+            out, usage = llm.json_call(config.TRIAGE_MODEL, p, Decision, system=SYSTEM, timeout_ms=int(left * 1000))
             meta["prompt_tokens"] += usage["prompt_tokens"]
             meta["output_tokens"] += usage["output_tokens"]
             decision = Decision.model_validate(out)
