@@ -158,3 +158,14 @@
 [data-theme="frost"] .nw-incident {
   --spotlight-card-surface: var(--card) !important;
 }
+
+/* Office Line conveyor belts: moving rungs between stations. */
+.conveyor {
+  background-image: repeating-linear-gradient(90deg, color-mix(in oklch, var(--foreground) 22%, transparent) 0 6px, transparent 6px 14px);
+  background-size: 14px 100%;
+  animation: conveyor-x 0.9s linear infinite;
+}
+@keyframes conveyor-x { to { background-position: 14px 0; } }
+@media (prefers-reduced-motion: reduce) {
+  .conveyor { animation: none; }
+}
