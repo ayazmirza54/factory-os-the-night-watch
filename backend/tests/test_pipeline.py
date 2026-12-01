@@ -126,24 +126,33 @@ def test_prefilter_api_error_falls_back_to_regex(monkeypatch):
 
 
 def test_triage_attempts_share_one_time_budget(monkeypatch):
-    """A slow first call gets the whole budget; a retry only gets what is left, and is skipped if too little."""
-    import time as _t
+    """Each attempt is capped so a stuck call gets retried; a retry only runs if enough of the budget is left."""
     from nightwatch import llm, triage
     clock = {"now": 0.0}
     monkeypatch.setattr(triage.time, "perf_counter", lambda: clock["now"])
     monkeypatch.setattr(llm, "available", lambda: True)
-    timeouts = []
 
-    def slow_invalid(model, prompt, schema, system=None, timeout_ms=None, thinking=None):
-        timeouts.append(timeout_ms)
-        assert thinking == "low"  # default: schema classification doesn't need deep reasoning
-        clock["now"] += 35  # a slow model that returns junk
-        return "not json", {"prompt_tokens": 0, "output_tokens": 0}
+    def run_with(call_s):
+        timeouts = []
 
-    monkeypatch.setattr(llm, "json_call", slow_invalid)
-    decision, meta = triage.run("NW-0001", {"job": "J", "log_tail": [], "log_relevant": []})
-    assert decision is None and timeouts == [triage.BUDGET_S * 1000]  # 5 s left < MIN_ATTEMPT_S: no doomed retry
-    assert meta["attempts"] == 1 and "no time for another attempt" in meta["errors"][-1]
+        def stuck(model, prompt, schema, system=None, timeout_ms=None, thinking=None):
+            assert thinking == "low"  # schema classification doesn't need deep reasoning
+            timeouts.append(timeout_ms)
+            clock["now"] += min(call_s, timeout_ms / 1000)  # the client gives up at timeout_ms
+            raise TimeoutError("deadline")
+
+        clock["now"] = 0.0
+        monkeypatch.setattr(llm, "json_call", stuck)
+        decision, meta = triage.run("NW-0001", {"job": "J", "log_tail": [], "log_relevant": []})
+        assert decision is None
+        return timeouts, meta
+
+    timeouts, meta = run_with(call_s=999)  # stuck: cut at 20 s, retried with the remaining 20 s
+    assert timeouts == [triage.ATTEMPT_S * 1000, triage.ATTEMPT_S * 1000] and meta["attempts"] == 2
+    monkeypatch.setattr(triage, "ATTEMPT_S", 35)  # a first attempt that eats 35 s leaves 5 s: no doomed retry
+    timeouts, meta = run_with(call_s=999)
+    assert timeouts == [35_000] and meta["attempts"] == 1 and "no time for another attempt" in meta["errors"][-1]
+
 
 
 def test_eval_endpoint_stores_nothing(monkeypatch):
