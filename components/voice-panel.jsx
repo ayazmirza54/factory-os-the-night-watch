@@ -11,12 +11,14 @@ import { ScrollArea } from "@/components/ui/scroll-area";
 import { Switch } from "@/components/ui/switch";
 import { Ripple } from "@/components/ui/ripple";
 import { LiveVoice } from "@/lib/live";
+import { useLang } from "@/components/lang-toggle";
 import { cn } from "@/lib/utils";
 
 const fmt = (s) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}`;
 
 export function VoicePanel({ mode, incidentId, disabled, idleTitle, idleHint, onDecided }) {
   const voice = useRef(null);
+  const lang = useLang();
   const [status, setStatus] = useState("idle"); // idle | connecting | live | ended
   const [speaking, setSpeaking] = useState(false); // model audio playing
   const [userTalking, setUserTalking] = useState(false);
@@ -41,7 +43,7 @@ export function VoicePanel({ mode, incidentId, disabled, idleTitle, idleHint, on
     setError(null);
     setFeed([]);
     const v = new LiveVoice({
-      mode, incidentId,
+      mode, incidentId, lang,
       onEvent: (e) => {
         if (e.type === "status") setStatus(e.status);
         if (e.type === "started") setLeft(e.capS);
@@ -137,7 +139,7 @@ export function VoicePanel({ mode, incidentId, disabled, idleTitle, idleHint, on
       <ScrollArea className="h-64">
         <div className="space-y-2 p-4">
           {items.length === 0 && (
-            <p className="py-8 text-center text-xs text-muted-foreground">Transcript appears here. Hindi, English or both.</p>
+            <p className="py-8 text-center text-xs text-muted-foreground">Transcript appears here. {lang === "hi" ? "Speaking Hindi (Hinglish is fine)" : "Speaking English"}: change it in the header.</p>
           )}
           {items.map((m, i) => m.role === "tool" ? (
             <div key={i} className="flex items-start gap-2 font-mono text-[11px] text-muted-foreground">

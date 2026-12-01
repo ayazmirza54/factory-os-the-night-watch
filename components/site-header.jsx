@@ -10,6 +10,7 @@ import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip
 import { AnimatedShinyText } from "@/components/ui/animated-shiny-text";
 import { NumberTicker } from "@/components/ui/number-ticker";
 import { ThemeToggle } from "@/components/theme-toggle";
+import { LangToggle } from "@/components/lang-toggle";
 import { cn } from "@/lib/utils";
 
 const NAV = [
@@ -74,6 +75,7 @@ export function SiteHeader({ children }) {
         </span>
         <div className="ml-auto flex items-center gap-2">
           <LiveBadge />
+          <LangToggle />
           <ThemeToggle />
           {children}
         </div>

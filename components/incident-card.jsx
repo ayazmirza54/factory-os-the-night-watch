@@ -9,6 +9,7 @@ import { Progress } from "@/components/ui/progress";
 import { BorderBeam } from "@/components/ui/border-beam";
 import SpotlightCard from "@/components/SpotlightCard";
 import { cn } from "@/lib/utils";
+import { useLang } from "@/components/lang-toggle";
 
 // Gate tier -> colour name and Tailwind token. HELD overrides the tier to teal.
 export const TIER = {
@@ -32,6 +33,7 @@ export function describeResult(action, r) {
 
 
 export function IncidentCard({ inc, onDecide, busy, showGateLink = true }) {
+  const lang = useLang(); // before the early return: hooks must run on every render
   if (!inc.gate) {
     return (
       <Card className="flex-row items-center gap-3 px-4 py-3">
@@ -83,8 +85,9 @@ export function IncidentCard({ inc, onDecide, busy, showGateLink = true }) {
 
         {d && (
           <div className="mt-4 space-y-1">
-            <p className="text-sm leading-relaxed">{d.summary_en}</p>
-            <p className="text-sm leading-relaxed text-muted-foreground" lang="hi">{d.summary_hi}</p>
+            {lang === "hi" && d.summary_hi
+              ? <p className="text-sm leading-relaxed" lang="hi">{d.summary_hi}</p>
+              : <p className="text-sm leading-relaxed">{d.summary_en}</p>}
           </div>
         )}
 
