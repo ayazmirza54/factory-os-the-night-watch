@@ -12,11 +12,12 @@ import { Switch } from "@/components/ui/switch";
 import { Ripple } from "@/components/ui/ripple";
 import { LiveVoice } from "@/lib/live";
 import { useLang } from "@/components/lang-toggle";
+import { VoiceWave } from "@/components/voice-wave";
 import { cn } from "@/lib/utils";
 
 const fmt = (s) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, "0")}`;
 
-export function VoicePanel({ mode, incidentId, disabled, idleTitle, idleHint, onDecided }) {
+export function VoicePanel({ mode, incidentId, disabled, idleTitle, idleHint, onDecided, wave = false }) {
   const voice = useRef(null);
   const lang = useLang();
   const [status, setStatus] = useState("idle"); // idle | connecting | live | ended
@@ -30,6 +31,7 @@ export function VoicePanel({ mode, incidentId, disabled, idleTitle, idleHint, on
   const [left, setLeft] = useState(null);
   const [error, setError] = useState(null);
   const bottom = useRef(null);
+  const audio = useRef({}); // read by the voice wave every animation frame
 
   useEffect(() => () => { voice.current?.stop("left page"); }, []);
   useEffect(() => { bottom.current?.scrollIntoView({ block: "end" }); }, [feed, partial]);
@@ -74,14 +76,16 @@ export function VoicePanel({ mode, incidentId, disabled, idleTitle, idleHint, on
   const talk = (on) => { setHeld(on); voice.current?.setTalking(on); };
 
   const live = status === "live";
+  audio.current = { live, speaking, userTalking, voice: voice.current };
   const items = [...feed, ...(partial.user ? [{ role: "user", text: partial.user, partial: true }] : []),
     ...(partial.model ? [{ role: "model", text: partial.model, partial: true }] : [])];
 
   return (
     <Card className="gap-0 overflow-hidden py-0">
-      <div className="relative grid h-64 place-items-center overflow-hidden border-b">
-        {(live && (speaking || userTalking)) && <Ripple mainCircleSize={110} numCircles={6} className="[mask-image:none]" />}
-        <div className="relative z-10 flex flex-col items-center gap-3">
+      <div className={cn("relative grid place-items-center overflow-hidden border-b", wave ? "h-72 touch-none bg-gradient-to-b from-card to-background" : "h-64")}>
+        {wave ? <VoiceWave audio={audio} />
+          : (live && (speaking || userTalking)) && <Ripple mainCircleSize={110} numCircles={6} className="[mask-image:none]" />}
+        <div className={cn("relative z-10 flex flex-col items-center gap-3", wave && "-mt-16")}>
           {live ? (
             ptt ? (
               <button onPointerDown={() => talk(true)} onPointerUp={() => talk(false)} onPointerLeave={() => held && talk(false)}

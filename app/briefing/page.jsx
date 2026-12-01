@@ -114,11 +114,11 @@ export default function Briefing() {
                 <TabsTrigger value="resolution">Resolution{pack?.still_open?.length ? ` · ${pack.still_open.length} open` : ""}</TabsTrigger>
               </TabsList>
               <TabsContent value="updates">
-                <VoicePanel mode="briefing" idleTitle="Play the 09:00 briefing"
+                <VoicePanel mode="briefing" wave idleTitle="Play the 09:00 briefing"
                   idleHint="Everything that happened overnight, then your questions. Read-only: it cannot approve actions." />
               </TabsContent>
               <TabsContent value="resolution">
-                <VoicePanel mode="resolution" idleTitle="Work through open issues"
+                <VoicePanel mode="resolution" wave idleTitle="Work through open issues"
                   disabled={pack && pack.still_open.length === 0}
                   idleHint={pack && pack.still_open.length === 0 ? "Nothing open. No issues to resolve."
                     : "Researches fixes for open incidents in AWS CLI manuals, your Ab Initio / Redshift notes and the web, then gives you the commands. You run them: it cannot execute anything."} />
