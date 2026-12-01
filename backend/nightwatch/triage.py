@@ -27,6 +27,7 @@ def prompt_for(incident_id: str, pack: dict) -> str:
 
 BUDGET_S = 40  # both attempts share this; with prefilter's 15 s it fits Vercel's 60 s maxDuration
 MIN_ATTEMPT_S = 8  # don't start a retry that can't finish
+ATTEMPT_S = 20  # with low thinking a normal answer takes ~5-10 s; a call still running at 20 s is stuck, so retry it
 
 
 def run(incident_id: str, pack: dict):
@@ -46,7 +47,7 @@ def run(incident_id: str, pack: dict):
             break
         meta["attempts"] += 1
         try:
-            out, usage = llm.json_call(config.TRIAGE_MODEL, p, Decision, system=SYSTEM, timeout_ms=int(left * 1000),
+            out, usage = llm.json_call(config.TRIAGE_MODEL, p, Decision, system=SYSTEM, timeout_ms=int(min(left, ATTEMPT_S) * 1000),
                                        thinking=config.TRIAGE_THINKING)
             meta["prompt_tokens"] += usage["prompt_tokens"]
             meta["output_tokens"] += usage["output_tokens"]
