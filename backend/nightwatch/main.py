@@ -77,6 +77,19 @@ def demo_trigger(seed_ref: str):
     return nw.handle_alert({"job": meta["job"], "step": meta["step"], "host": meta["host"], "failed_at": meta["failed_at"], "log_ref": seed_ref})
 
 
+@api.post("/eval/{seed_ref}")
+def eval_one(seed_ref: str):
+    """Triage one seeded incident in a throwaway in-memory store: same pipeline as an alert, but no DB writes, no push.
+    Lets `scripts/eval.py --remote` measure Gemini where the key lives. Demo deployments only, like /demo/reset."""
+    if not (isinstance(nw.store, MemoryStore) or os.getenv("DEMO_MODE") == "1"):
+        raise HTTPException(409, "eval is only allowed in demo mode")
+    try:
+        meta, _ = load_seed(seed_ref)
+    except (ValueError, FileNotFoundError):
+        raise HTTPException(404, seed_ref)
+    return NightWatch(store=MemoryStore()).handle_alert({"job": meta["job"], "step": meta["step"], "log_ref": seed_ref})
+
+
 @api.post("/demo/reset")
 def demo_reset():
     if not (isinstance(nw.store, MemoryStore) or os.getenv("DEMO_MODE") == "1"):

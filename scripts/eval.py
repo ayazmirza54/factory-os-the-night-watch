@@ -1,9 +1,13 @@
 """`make eval`: run triage + gate on all SYNTHETIC incidents and report accuracy, routing, safety, calibration, latency, cost.
 
 Without GEMINI_API_KEY this runs the keyword baseline and says so. Those numbers are NOT Gemini numbers.
+`--remote https://<deployment>` runs each incident on that deployment's /api/eval endpoint instead, so the
+measurement uses the server's own key and model; nothing is stored there.
 """
 import argparse
 import json
+import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 import statistics
 import sys
 from datetime import datetime, timezone
@@ -70,14 +74,24 @@ def fit_isotonic(conf_correct):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--calibrate", action="store_true", help="fit isotonic map if ECE > 0.1 and write config/calibration.json")
+    ap.add_argument("--remote", metavar="URL", help="run each incident on this deployment's /api/eval (uses its key)")
+    ap.add_argument("--workers", type=int, default=4, help="parallel requests in --remote mode")
     args = ap.parse_args()
 
     manifest = json.loads((config.DATA / "incidents" / "manifest.json").read_text())["incidents"]
     nw = NightWatch(store=MemoryStore())
+    if args.remote:
+        def remote(m):
+            req = urllib.request.Request(f"{args.remote.rstrip('/')}/api/eval/{m['incident_id']}", method="POST",
+                                         headers={"User-Agent": "night-watch-eval"})
+            with urllib.request.urlopen(req, timeout=90) as r:
+                return json.loads(r.read())
+        with ThreadPoolExecutor(args.workers) as pool:
+            incs = list(pool.map(remote, manifest))
     rows = []
-    for m in manifest:
+    for k, m in enumerate(manifest):
         meta = json.loads((config.DATA / "incidents" / m["incident_id"] / "meta.json").read_text())
-        inc = nw.handle_alert({"job": meta["job"], "step": meta["step"], "log_ref": m["incident_id"]})
+        inc = incs[k] if args.remote else nw.handle_alert({"job": meta["job"], "step": meta["step"], "log_ref": m["incident_id"]})
         t, d, g = meta["truth"], inc["decision"], inc["gate"]
         tr, pf = inc["stations"]["triage"], inc["stations"]["prefilter"]
         rows.append({
@@ -91,7 +105,7 @@ def main():
             "tokens_out": tr.get("output_tokens", 0) + pf.get("output_tokens", 0),
             "cost_usd": (tr.get("cost_usd") or 0) + (config.cost_usd(pf["model"], pf.get("prompt_tokens", 0), pf.get("output_tokens", 0)) or 0
                                                       if pf.get("model") else 0),
-            "attempts": tr["attempts"],
+            "attempts": tr["attempts"], "triage_errors": tr.get("errors", []),
         })
         print(f"  {m['incident_id']} {rows[-1]['truth_class']:<20} -> {rows[-1]['pred_class']:<20} {rows[-1]['pred_tier']:<8} "
               f"p={rows[-1]['confidence']:.2f} {rows[-1]['triage_ms']:.0f}ms", file=sys.stderr)
@@ -115,7 +129,8 @@ def main():
     res = {
         "_synthetic": "results on SYNTHETIC incidents from scripts/seed.py",
         "run_at": datetime.now(timezone.utc).isoformat(),
-        "triage_model": nw.store.list("incidents")[0]["stations"]["triage"]["model"],
+        "triage_model": (incs[0] if args.remote else nw.store.list("incidents")[0])["stations"]["triage"]["model"],
+        "ran_on": args.remote or "local",
         "prefilter_model": config.PREFILTER_MODEL,
         "n": n,
         "accuracy": sum(t == p for t, p in pairs) / n,

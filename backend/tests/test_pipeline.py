@@ -143,3 +143,16 @@ def test_triage_attempts_share_one_time_budget(monkeypatch):
     decision, meta = triage.run("NW-0001", {"job": "J", "log_tail": [], "log_relevant": []})
     assert decision is None and timeouts == [triage.BUDGET_S * 1000]  # 5 s left < MIN_ATTEMPT_S: no doomed retry
     assert meta["attempts"] == 1 and "no time for another attempt" in meta["errors"][-1]
+
+
+def test_eval_endpoint_stores_nothing(monkeypatch):
+    from fastapi.testclient import TestClient
+    from nightwatch import main
+    monkeypatch.delenv("GEMINI_API_KEY", raising=False)
+    monkeypatch.setattr(main, "nw", NightWatch(store=MemoryStore()))
+    c = TestClient(main.app)
+    r = c.post("/api/eval/INC-011")
+    assert r.status_code == 200 and r.json()["gate"]["tier"] == "GATE"
+    assert main.nw.store.list("incidents") == [] and main.nw.store.list("audit") == []  # live store untouched
+    assert c.post("/api/eval/../../etc").status_code == 404
+    assert c.post("/api/eval/INC-999").status_code == 404
