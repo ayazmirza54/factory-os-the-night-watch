@@ -62,7 +62,7 @@ export function Autopilot() {
   const openPage = async ({ page, station, incident_id: id }) => {
     const st = STATIONS.includes(station) ? station : null;
     const inc = /^NW-\d{4}$/.test(id || "") ? id : null;
-    const path = { office_line: st ? `/line?station=${st}` : "/line", control_room: "/", gate: inc ? `/gate/${inc}` : "/gate",
+    const path = { office_line: st ? `/line?station=${st}` : "/line", factory_chat: "/chat", control_room: "/", gate: inc ? `/gate/${inc}` : "/gate",
       briefing: "/briefing", metrics: "/metrics" }[page];
     if (!path) return { error: `unknown page ${page}` };
     router.push(path);

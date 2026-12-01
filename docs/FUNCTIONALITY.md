@@ -5,6 +5,24 @@
 Night Watch is station 7 of **The Office Line**: seven stations where AI does the routine and a person stands at every gate. It triages data-pipeline failures overnight. It fixes the safe ones itself, and for the rest it phones the
 on-call engineer, who decides by voice (Hindi, English or a mix). Every job, host and log is **synthetic**.
 
+## FactoryChat: real incidents, 24x7 (`/chat`, `backend/nightwatch/chat.py`)
+
+The engineer describes a real problem in their own words and pastes the error. FactoryChat:
+1. **Redacts secrets** before anything is stored, shown or sent to a model: passwords, AWS keys, bearer tokens, DB URLs with passwords, GitHub, Google and API keys, private keys.
+2. **Opens an incident** (`source: chat`) on the same line. It appears at Office Line station 7, in the Control Room and in the briefing, and it's audited.
+3. **Categorises and triages** it with the same Gemini triage and deterministic gate. Evidence must be quoted word for word from the user's own text. It also detects which systems are involved (EC2, Redshift, Ab Initio, IAM/S3, DB, scheduler, Spark).
+4. **Suggests a fix:** numbered steps, Google Search-grounded, with sources. Without a key it falls back to the runbook answer.
+5. **Talks it through:** text follow-ups with grounded answers, or voice (the gate voice session sees the report and the suggested fix).
+6. **Never executes anything.** Nothing here can act on the user's systems. A person applies the fix and **marks it fixed** (by button, or by voice with a confirm phrase), or escalates it. Even a GREEN gate only means "routine, fix suggested".
+
+Production basics:
+- per-client rate limits (5 reports and 20 messages a minute)
+- input limits (10–20,000 characters) and control-character stripping
+- model output rendered as plain text (bold and code only, never HTML)
+- every step in the audit chain
+
+API: `GET /api/chat` · `POST /api/chat/report` · `POST /api/chat/{id}/suggest` · `POST /api/chat/{id}/message`.
+
 ## 0. The Office Line: stations 1–6 (`backend/nightwatch/line.py`, page `/line`)
 
 These follow the explainer video. Every station uses the same contract as Night Watch: AI proposes (with a labelled rules fallback when there's no key), **code** sets the tier, and a person decides anything that isn't GREEN. Every step goes into the same audit chain.

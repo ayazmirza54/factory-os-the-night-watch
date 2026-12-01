@@ -12,6 +12,11 @@ from .simulator import Simulator
 from .store import Audit, make_store
 
 STUCK_AFTER_S = 90  # longer than Vercel's 60 s maxDuration: a TRIAGING incident this old was killed mid-triage
+def owner_of(inc, sim):
+    """Simulated jobs have owners; real incidents reported in FactoryChat go to the on-call engineer."""
+    return sim.jobs.get(inc["job"], {}).get("owner") or "on-call engineer"
+
+
 STATE = {"AUTO": "AUTO", "GATE": "GATE", "ESCALATE": "HUMAN", "HELD": "HELD"}
 
 
@@ -67,7 +72,7 @@ class NightWatch:
             if inc["gate"]["tier"] == "AUTO":
                 self._execute(inc, sim, "gate:AUTO")
             elif inc["gate"]["tier"] == "ESCALATE":
-                inc["routed_to"] = sim.jobs[inc["job"]]["owner"]
+                inc["routed_to"] = owner_of(inc, sim)
                 self.audit.append("escalated", inc["id"], {"to": inc["routed_to"], "reasons": inc["gate"]["reasons"]})
             self.save(inc)
 
@@ -102,7 +107,16 @@ class NightWatch:
                     self.audit.append("approval_refused", incident_id, {"action": pending, "transcript": transcript,
                                                                         "reason": "no confirm phrase"}, actor=actor)
                     raise executor.NotReleased("no allowlisted confirm phrase in latest transcript")
-                self._execute(inc, sim, actor, transcript)  # audited only if it actually runs
+                if inc.get("source") == "chat":
+                    # a real incident: nothing here can act on the user's systems, so approving means
+                    # "a person applied the fix"; the simulator's executor is never called
+                    if inc["state"] == "DONE":
+                        raise executor.NotReleased("already marked fixed")
+                    inc["state"], inc["executed"] = "DONE", {"by": actor, "result": {"marked_fixed": True, "note": note}}
+                    inc["timeline"]["action_executed"] = time.time()
+                    self.audit.append("marked_fixed", incident_id, {"note": note, "transcript": transcript}, actor=actor)
+                else:
+                    self._execute(inc, sim, actor, transcript)  # audited only if it actually runs
             elif choice == "hold":
                 if inc["state"] not in ("GATE", "HELD"):
                     raise executor.NotReleased(f"incident state {inc['state']} cannot be held")
@@ -111,7 +125,7 @@ class NightWatch:
             elif choice == "escalate":
                 if inc["state"] == "DONE":
                     raise executor.NotReleased("already executed")
-                inc["state"], inc["routed_to"] = "HUMAN", sim.jobs[inc["job"]]["owner"]
+                inc["state"], inc["routed_to"] = "HUMAN", owner_of(inc, sim)
                 self.audit.append("escalated", incident_id, {"note": note, "transcript": transcript}, actor=actor)
             else:
                 raise ValueError(choice)
@@ -129,7 +143,7 @@ class NightWatch:
                 if inc["state"] != "TRIAGING":  # another instance got there first
                     continue
                 reason = "triage did not finish (function timed out or crashed)"
-                inc.update(decision=None, state="HUMAN", routed_to=self.sim.jobs[inc["job"]]["owner"],
+                inc.update(decision=None, state="HUMAN", routed_to=owner_of(inc, self.sim),
                            gate={"tier": "ESCALATE", "confidence": 0.0, "raw_score": 0.0, "reasons": [reason]})
                 self.audit.append("escalated", inc["id"], {"to": inc["routed_to"], "reasons": [reason]})
                 self.save(inc)

@@ -17,6 +17,17 @@ It works in English or Hindi. One session stays open as it moves you between pag
 confirm phrase, checked on the server, and every action is in the hash-chained audit log.
 See [`docs/FUNCTIONALITY.md`](docs/FUNCTIONALITY.md).
 
+## FactoryChat: 24x7 support for real incidents
+
+Describe a real problem and paste the error at **`/chat`**. FactoryChat:
+1. strips secrets
+2. opens an incident on the Office Line
+3. categorises and triages it with the same gate (evidence must quote your own words)
+4. researches a grounded fix with sources
+5. talks it through by text or voice
+
+It never runs anything on your systems: you apply the fix and mark it fixed.
+
 Built on standard Gemini models through the Google Gen AI SDK, every model ID read from env vars
 (see [`docs/VERIFIED.md`](docs/VERIFIED.md) for what was checked against Google's docs on 2026-11-26).
 
