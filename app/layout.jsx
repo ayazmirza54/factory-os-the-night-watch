@@ -12,6 +12,7 @@ export const metadata = {
   title: "Night Watch",
   description: "Overnight data-pipeline failure triage with a human voice gate. Synthetic data.",
   manifest: "/manifest.json",
+  icons: { icon: "/icon.svg" },
 };
 export const viewport = { themeColor: "#0a0a0a", width: "device-width", initialScale: 1 };
 

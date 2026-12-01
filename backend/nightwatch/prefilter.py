@@ -24,8 +24,11 @@ def run(pack: dict) -> dict:
         numbered = "\n".join(f"{i + 1}: {l}" for i, l in enumerate(log))
         prompt = (f"Below is a numbered job log. Return the line numbers (max {MAX_LINES}) that explain why the job failed, "
                   "including earlier root-cause errors. Ignore routine INFO/DEBUG noise.\n\n" + numbered)
-        nums, usage = llm.json_call(config.PREFILTER_MODEL, prompt, {"type": "array", "items": {"type": "integer"}})
-        meta.update(model=config.PREFILTER_MODEL, **usage)
+        try:
+            nums, usage = llm.json_call(config.PREFILTER_MODEL, prompt, {"type": "array", "items": {"type": "integer"}})
+            meta.update(model=config.PREFILTER_MODEL, **usage)
+        except Exception as e:  # timeout or API error: the regex picker keeps triage going
+            nums, meta["model"], meta["error"] = None, "regex-fallback (prefilter failed)", f"{type(e).__name__}: {str(e)[:200]}"
         nums = nums if isinstance(nums, list) else regex_pick(log)
     else:
         nums, meta["model"] = regex_pick(log), "regex-fallback"

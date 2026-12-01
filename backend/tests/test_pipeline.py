@@ -94,3 +94,32 @@ def test_audit_chain_detects_tampering(nw):
 def test_job_must_match_log_ref(nw):
     with pytest.raises(ValueError):
         nw.handle_alert(alert("INC-021", "AML_SCREEN"))
+
+
+def test_incident_killed_mid_triage_is_escalated_not_lost(nw):
+    """A Vercel timeout leaves an incident TRIAGING with no gate; it must end up with its owner, once."""
+    import time
+    from nightwatch import pipeline
+    stuck = {"id": "NW-0001", "job": "CDR_DAILY_LOAD", "state": "TRIAGING", "alert": {}, "stations": {}, "executed": None,
+             "timeline": {"alert_received": time.time() - pipeline.STUCK_AFTER_S - 1}}
+    fresh = {**stuck, "id": "NW-0002", "timeline": {"alert_received": time.time()}}
+    nw.save(stuck)
+    nw.save(fresh)
+    nw.recover_stuck()
+    nw.recover_stuck()  # idempotent
+    s, f = nw.store.get("incidents", "NW-0001"), nw.store.get("incidents", "NW-0002")
+    assert s["state"] == "HUMAN" and s["gate"]["tier"] == "ESCALATE" and s["routed_to"] == "cdr_daily_load-owner@example.invalid"
+    assert f["state"] == "TRIAGING"  # still within the function's time limit
+    assert sum(e["kind"] == "escalated" for e in nw.store.list("audit")) == 1
+
+
+def test_prefilter_api_error_falls_back_to_regex(monkeypatch):
+    from nightwatch import llm, prefilter
+    monkeypatch.setattr(llm, "available", lambda: True)
+    monkeypatch.setattr(llm, "json_call", lambda *a, **k: (_ for _ in ()).throw(TimeoutError("deadline")))
+    log = [f"INFO line {i}" for i in range(300)]
+    log[10] = "ERROR [load] OperationalError: connection timed out"
+    pack = {"_full_log": log}
+    meta = prefilter.run(pack)
+    assert meta["model"] == "regex-fallback (prefilter failed)" and "TimeoutError" in meta["error"]
+    assert pack["log_relevant"][0]["line_no"] == 11

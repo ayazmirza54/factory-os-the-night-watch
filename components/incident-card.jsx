@@ -4,6 +4,7 @@ import { ArrowUpRight, Check, CheckCircle2, CircleDot, Gauge, Mic, Pause, Shield
 
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
+import { Card } from "@/components/ui/card";
 import { Progress } from "@/components/ui/progress";
 import { BorderBeam } from "@/components/ui/border-beam";
 import SpotlightCard from "@/components/SpotlightCard";
@@ -31,6 +32,17 @@ export function describeResult(action, r) {
 
 
 export function IncidentCard({ inc, onDecide, busy, showGateLink = true }) {
+  if (!inc.gate) {
+    return (
+      <Card className="flex-row items-center gap-3 px-4 py-3">
+        <CircleDot className="size-4 shrink-0 animate-pulse text-muted-foreground" />
+        <div className="min-w-0 flex-1">
+          <div className="truncate font-mono text-sm font-medium">{inc.job}</div>
+          <div className="font-mono text-[11px] text-muted-foreground">{inc.id} · triaging…</div>
+        </div>
+      </Card>
+    );
+  }
   const tierKey = tierOf(inc);
   const t = TIER[tierKey];
   const d = inc.decision;

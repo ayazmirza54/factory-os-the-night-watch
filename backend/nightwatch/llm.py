@@ -4,6 +4,7 @@ import os
 import time
 
 _client = None
+TIMEOUT_MS = 15_000  # prefilter + 2 triage attempts = 45 s max, inside Vercel's 60 s maxDuration
 
 
 def available() -> bool:
@@ -14,7 +15,7 @@ def client():
     global _client
     if _client is None:
         from google import genai
-        _client = genai.Client()
+        _client = genai.Client(http_options={"timeout": TIMEOUT_MS})
     return _client
 
 

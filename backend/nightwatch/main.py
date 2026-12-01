@@ -94,6 +94,7 @@ def seed_list():
 
 @api.get("/incidents")
 def incidents():
+    nw.recover_stuck()
     return sorted(nw.store.list("incidents"), key=lambda i: i["timeline"]["alert_received"], reverse=True)
 
 
