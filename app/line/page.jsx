@@ -13,6 +13,7 @@ import { SiteHeader } from "@/components/site-header";
 import { AutopilotHero } from "@/components/autopilot-hero";
 import { api } from "@/lib/live";
 import { cn } from "@/lib/utils";
+import { obj, usePageTools } from "@/lib/webmcp";
 
 const POLL_MS = 1500;
 const money = (n) => Number(n).toFixed(2);
@@ -250,6 +251,19 @@ export default function OfficeLine() {
     ? run(() => api(`/demo/trigger/${id}`, {}), (inc) => `${inc.id} → ${where(nwTrack(inc))}`)
     : run(() => api(`/line/${key}/trigger/${id}`, {}), (it) => `${it.id} → ${where(lineTrack(it))}`);
   const decide = (id, choice) => run(() => api(`/line/items/${id}/decision`, { choice }), (it) => `${it.id} → ${where(lineTrack(it))}`);
+
+  // WebMCP: what this page can do, for Autopilot and browser agents. Approving stays a click or a confirmed voice approval.
+  usePageTools([
+    { name: "show_station", description: "Show one station's bay on the Office Line.",
+      inputSchema: obj({ station: { type: "string", enum: [...(line?.stations ?? []).map((s) => s.key), "nightwatch"] } }, ["station"]),
+      execute: ({ station }) => { setPicked(station); return { ok: true, showing: station }; } },
+    { name: "where_is_everything", description: "Every work order on the line and the phase its pointer is at right now.",
+      annotations: { readOnlyHint: true },
+      execute: () => ({
+        work_orders: (line?.items ?? []).map((it) => ({ id: it.id, station: it.station, title: it.title, at: where(lineTrack(it)) })),
+        incidents: incidents.map((inc) => ({ id: inc.id, station: "nightwatch", job: inc.job, at: where(nwTrack(inc)) })),
+      }) },
+  ]);
 
   if (!line) {
     return <><SiteHeader /><main className="mx-auto max-w-7xl px-4 py-8 text-sm text-muted-foreground">Starting the line…</main></>;

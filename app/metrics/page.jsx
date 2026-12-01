@@ -11,6 +11,7 @@ import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { NumberTicker } from "@/components/ui/number-ticker";
 import { SiteHeader } from "@/components/site-header";
 import { cn } from "@/lib/utils";
+import { usePageTools } from "@/lib/webmcp";
 
 const CLASSES = ["LATE_UPSTREAM_FILE", "DISK_FULL", "DB_TIMEOUT", "DATA_QUALITY_REJECT", "CODE_OR_CONFIG_BUG", "UNKNOWN"];
 const pctf = (x) => (x == null ? "—" : `${(x * 100).toFixed(1)}%`);
@@ -123,6 +124,11 @@ export default function Metrics() {
   }, []);
   const ev = m?.eval;
   const live = m?.live;
+  usePageTools([
+    { name: "read_metrics", description: "The numbers on this page: the triage eval (accuracy, calibration, cost) and live latencies.",
+      annotations: { readOnlyHint: true },
+      execute: () => (m ? { eval: m.eval && { ...m.eval, rows: undefined }, live: m.live, targets: m.targets } : { error: "metrics are still loading" }) },
+  ]);
   const tg = m?.targets;
   const baseline = ev?.triage_model?.includes("baseline");
   const misses = useMemo(() => (ev?.rows ?? []).filter((r) => r.truth_class !== r.pred_class), [ev]);

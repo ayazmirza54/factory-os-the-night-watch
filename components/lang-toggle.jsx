@@ -10,10 +10,15 @@ const read = () => {
   try { return localStorage.getItem(KEY) === "hi" ? "hi" : "en"; } catch { return "en"; }
 };
 
+export const setLang = (next) => {
+  try { localStorage.setItem(KEY, next); } catch {}
+  window.dispatchEvent(new Event(EVENT));
+};
+
 export function useLang() {
-  const [lang, setLang] = useState("en"); // server render and first paint: English
+  const [lang, setValue] = useState("en"); // server render and first paint: English
   useEffect(() => {
-    const sync = () => setLang(read());
+    const sync = () => setValue(read());
     sync();
     window.addEventListener(EVENT, sync);
     return () => window.removeEventListener(EVENT, sync);
@@ -23,12 +28,8 @@ export function useLang() {
 
 export function LangToggle() {
   const lang = useLang();
-  const choose = (next) => {
-    try { localStorage.setItem(KEY, next); } catch {}
-    window.dispatchEvent(new Event(EVENT));
-  };
   return (
-    <Select value={lang} onValueChange={choose}>
+    <Select value={lang} onValueChange={setLang}>
       <SelectTrigger className="w-[104px] text-xs" aria-label="Voice and summary language">
         <SelectValue />
       </SelectTrigger>

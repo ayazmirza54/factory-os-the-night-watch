@@ -15,6 +15,7 @@ import { IncidentCard, TIER, tierOf, clock } from "@/components/incident-card";
 import { SiteHeader } from "@/components/site-header";
 import { AutopilotHero } from "@/components/autopilot-hero";
 import { cn } from "@/lib/utils";
+import { obj, usePageTools } from "@/lib/webmcp";
 
 const POLL_MS = 1500;
 
@@ -203,6 +204,27 @@ export default function ControlRoom() {
     method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body),
   }), (inc) => `${inc.id} ${body.choice === "approve" ? "approved and executed" : body.choice === "hold" ? "held" : "escalated"}`);
   const reset = () => run(() => api("/demo/reset", { method: "POST" }), () => "Demo reset");
+
+  // WebMCP: what this page can do, for Autopilot and browser agents. Deciding stays a human click or a confirmed voice approval.
+  usePageTools([
+    { name: "list_incidents", description: "The Night Watch queue on this page: each incident's id, job, class, risk tier and state.",
+      annotations: { readOnlyHint: true },
+      execute: () => ({ incidents: ordered.map((i) => ({ id: i.id, job: i.job, state: i.state, tier: TIER[tierOf(i)].name,
+        class: i.decision?.failure_class, confidence: i.gate?.confidence, summary: i.decision?.summary_en })) }) },
+    { name: "list_demo_failures", description: "Simulated pipeline failures that can be fired into Night Watch (seed ids and labels).",
+      annotations: { readOnlyHint: true },
+      execute: () => ({ failures: seed.map((x) => ({ id: x.incident_id, job: x.job, class: x.class })) }) },
+    { name: "fire_demo_failure", description: "Fire one simulated pipeline failure (id from list_demo_failures). Night Watch triages it "
+        + "and the gate decides; nothing is approved by this tool.",
+      inputSchema: obj({ seed_id: { type: "string", description: "e.g. INC-011" } }, ["seed_id"]),
+      annotations: { consequentialHint: true },
+      execute: async ({ seed_id }) => {
+        if (!seed.some((x) => x.incident_id === seed_id)) return { error: `unknown failure ${seed_id}; call list_demo_failures` };
+        const inc = await api(`/demo/trigger/${seed_id}`, { method: "POST" });
+        refresh();
+        return { ok: true, incident: { id: inc.id, job: inc.job, state: inc.state, tier: TIER[tierOf(inc)].name, class: inc.decision?.failure_class } };
+      } },
+  ]);
 
   const counts = incidents.reduce((c, i) => ({ ...c, [tierOf(i)]: (c[tierOf(i)] ?? 0) + 1 }), {});
   const ordered = [...incidents].sort((a, b) => {

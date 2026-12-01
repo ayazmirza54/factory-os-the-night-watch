@@ -6,10 +6,11 @@ import { Loader2, Mic, PhoneOff, Radio, Wrench } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
 import { BorderBeam } from "@/components/ui/border-beam";
-import { useLang } from "@/components/lang-toggle";
+import { setLang, useLang } from "@/components/lang-toggle";
 import { VoiceWave } from "@/components/voice-wave";
 import { LiveVoice } from "@/lib/live";
 import { cn } from "@/lib/utils";
+import { listPageTools, obj, runPageTool, toolsSettled, usePageTools } from "@/lib/webmcp";
 
 // Autopilot: one voice session that operates the whole Factory OS. Lives in the root layout, so it keeps
 // running while it moves you between pages. Approvals still need your own confirm phrase (checked on the server).
@@ -36,8 +37,22 @@ const TOOL_LABEL = {
   list_open_work: "checking open work", get_line_item: "reading a work order", get_incident_details: "reading an incident",
   list_inputs: "listing inputs", feed_station: "feeding the line", decide_line_item: "deciding a work order",
   decide_incident: "deciding an incident", open_page: "opening a page", search_web: "searching the web",
-  read_manual: "reading a manual",
+  read_manual: "reading a manual", list_page_tools: "looking at this page", use_page_tool: "using the page",
 };
+const PAGE_PATHS = { office_line: "/line", factory_chat: "/chat", control_room: "/", gate: "/gate", briefing: "/briefing", metrics: "/metrics" };
+
+// Outlines the on-screen element that best matches `text` and scrolls to it.
+function highlight(text) {
+  const needle = text.trim().toLowerCase();
+  const hits = [...document.querySelectorAll("main *")].filter((el) => el.offsetParent && el.textContent.toLowerCase().includes(needle));
+  const el = hits.find((h) => !hits.some((o) => o !== h && h.contains(o))); // the innermost match
+  if (!needle || !el) return { ok: false, error: `'${text}' is not on this page` };
+  const box = el.closest(".nw-incident, [data-slot=card]") ?? el.closest("article, li") ?? el;
+  box.scrollIntoView({ behavior: "smooth", block: "center" });
+  box.animate([{ outline: "3px solid #ffb21a", outlineOffset: "4px" }, { outline: "3px solid transparent", outlineOffset: "4px" }],
+    { duration: 2600, easing: "ease-out" });
+  return { ok: true, showing: box.textContent.trim().slice(0, 160) };
+}
 
 export function Autopilot() {
   const router = useRouter();
@@ -65,16 +80,47 @@ export function Autopilot() {
     const path = { office_line: st ? `/line?station=${st}` : "/line", factory_chat: "/chat", control_room: "/", gate: inc ? `/gate/${inc}` : "/gate",
       briefing: "/briefing", metrics: "/metrics" }[page];
     if (!path) return { error: `unknown page ${page}` };
+    const moving = path.split("?")[0] !== window.location.pathname;
     router.push(path);
     if (st) window.dispatchEvent(new CustomEvent("nw-station", { detail: st })); // already on /line: switch the bay
-    return { ok: true, showing: path };
+    if (moving) await toolsSettled(); // let the new page register its WebMCP tools
+    return { ok: true, showing: path, page_tools: (await listPageTools()).map((t) => t.name) };
   };
+
+  // Screen-wide WebMCP tools; each page adds its own. Browser agents that speak WebMCP get the same set.
+  usePageTools([
+    { name: "read_screen", description: "Read what is on the engineer's screen right now: the page, its headings and text.",
+      annotations: { readOnlyHint: true, untrustedContentHint: true },
+      execute: () => ({ page: window.location.pathname, title: document.title,
+        text: (document.querySelector("main")?.innerText ?? "").replace(/\n{2,}/g, "\n").slice(0, 6000) }) },
+    { name: "highlight", description: "Point at something on the screen: scroll to the element showing this text (an id like "
+        + "NW-0003 or OL-0002, a station or a heading) and flash an outline around it.",
+      inputSchema: obj({ text: { type: "string", description: "Text that appears on screen, e.g. NW-0003" } }, ["text"]),
+      execute: ({ text }) => highlight(String(text ?? "")) },
+    { name: "open_page", description: "Open a Factory OS page: office_line, factory_chat, control_room, gate, briefing or metrics.",
+      inputSchema: obj({ page: { type: "string", enum: Object.keys(PAGE_PATHS) },
+        station: { type: "string", enum: STATIONS, description: "Office Line station to show" },
+        incident_id: { type: "string", description: "NW-xxxx, to open that incident at the gate" } }, ["page"]),
+      execute: (a) => openPage(a) },
+    { name: "set_language", description: "Switch the voice and summary language: en (English) or hi (Hindi). Applies to the next voice session.",
+      inputSchema: obj({ lang: { type: "string", enum: ["en", "hi"] } }, ["lang"]),
+      execute: ({ lang: l }) => (["en", "hi"].includes(l) ? (setLang(l), { ok: true, lang: l }) : { error: "lang must be en or hi" }) },
+  ]);
 
   const start = async () => {
     setError(null);
     setSaid({ user: "", model: "" });
     const v = new LiveVoice({
-      mode: "autopilot", lang, clientTools: { open_page: openPage },
+      mode: "autopilot", lang,
+      clientTools: {
+        open_page: openPage,
+        list_page_tools: async () => ({ page: window.location.pathname, tools: await listPageTools() }),
+        use_page_tool: ({ name, args_json }) => {
+          let input = {};
+          try { input = args_json ? JSON.parse(args_json) : {}; } catch { return { error: "args_json is not valid JSON" }; }
+          return runPageTool(name, input);
+        },
+      },
       onEvent: (e) => {
         if (e.type === "status") setStatus(e.status);
         if (e.type === "started") setLeft(e.capS);
@@ -158,7 +204,7 @@ export function Autopilot() {
         {said.user && <p className="line-clamp-2 text-right text-muted-foreground">“{said.user}”</p>}
         {said.model && <p className="line-clamp-3">{said.model}</p>}
         {!said.user && !said.model && !doing && (
-          <p className="text-muted-foreground">Try: “What needs me?” · “Open the Test Gate” · “Feed invoice IV-02” · “Approve it, confirm approve”</p>
+          <p className="text-muted-foreground">Try: “What needs me?” · “Show me NW-0003” · “Report this error in FactoryChat…” · “Approve it, confirm approve”</p>
         )}
         {error && <p role="alert" className="text-destructive">{error}</p>}
       </div>
