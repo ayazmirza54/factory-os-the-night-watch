@@ -123,3 +123,23 @@ def test_prefilter_api_error_falls_back_to_regex(monkeypatch):
     meta = prefilter.run(pack)
     assert meta["model"] == "regex-fallback (prefilter failed)" and "TimeoutError" in meta["error"]
     assert pack["log_relevant"][0]["line_no"] == 11
+
+
+def test_triage_attempts_share_one_time_budget(monkeypatch):
+    """A slow first call gets the whole budget; a retry only gets what is left, and is skipped if too little."""
+    import time as _t
+    from nightwatch import llm, triage
+    clock = {"now": 0.0}
+    monkeypatch.setattr(triage.time, "perf_counter", lambda: clock["now"])
+    monkeypatch.setattr(llm, "available", lambda: True)
+    timeouts = []
+
+    def slow_invalid(model, prompt, schema, system=None, timeout_ms=None):
+        timeouts.append(timeout_ms)
+        clock["now"] += 35  # a slow model that returns junk
+        return "not json", {"prompt_tokens": 0, "output_tokens": 0}
+
+    monkeypatch.setattr(llm, "json_call", slow_invalid)
+    decision, meta = triage.run("NW-0001", {"job": "J", "log_tail": [], "log_relevant": []})
+    assert decision is None and timeouts == [triage.BUDGET_S * 1000]  # 5 s left < MIN_ATTEMPT_S: no doomed retry
+    assert meta["attempts"] == 1 and "no time for another attempt" in meta["errors"][-1]
