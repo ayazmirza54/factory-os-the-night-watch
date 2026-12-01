@@ -5,6 +5,7 @@ import { toast } from "sonner";
 import { Loader2, Mic, PhoneOff, Radio, Wrench } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
+import { BorderBeam } from "@/components/ui/border-beam";
 import { useLang } from "@/components/lang-toggle";
 import { VoiceWave } from "@/components/voice-wave";
 import { LiveVoice } from "@/lib/live";
@@ -12,6 +13,22 @@ import { cn } from "@/lib/utils";
 
 // Autopilot: one voice session that operates the whole Factory OS. Lives in the root layout, so it keeps
 // running while it moves you between pages. Approvals still need your own confirm phrase (checked on the server).
+
+// Any button on any page can start the one Autopilot session, and show whether it is on.
+const START = "nw-autopilot-start";
+const STATUS = "nw-autopilot-status";
+let lastStatus = "idle";
+export const startAutopilot = () => window.dispatchEvent(new Event(START));
+export function useAutopilotStatus() {
+  const [status, setStatus] = useState("idle");
+  useEffect(() => {
+    setStatus(lastStatus);
+    const on = (e) => setStatus(e.detail);
+    window.addEventListener(STATUS, on);
+    return () => window.removeEventListener(STATUS, on);
+  }, []);
+  return status;
+}
 
 const STATIONS = ["inbox", "drafting", "minutes", "numbers", "forge", "testgate", "nightwatch"];
 const fmt = (s) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, "0")}`;
@@ -80,6 +97,17 @@ export function Autopilot() {
     }
   };
   const stop = () => voice.current?.stop("ended by engineer");
+  const startRef = useRef(start);
+  startRef.current = start;
+  useEffect(() => {
+    const go = () => { if (lastStatus !== "live" && lastStatus !== "connecting") startRef.current(); };
+    window.addEventListener(START, go);
+    return () => window.removeEventListener(START, go);
+  }, []);
+  useEffect(() => {
+    lastStatus = status;
+    window.dispatchEvent(new CustomEvent(STATUS, { detail: status }));
+  }, [status]);
 
   const live = status === "live";
   const open = live || status === "connecting";
@@ -89,9 +117,18 @@ export function Autopilot() {
     return (
       <div className="fixed bottom-4 left-4 z-50 flex flex-col items-start gap-2">
         {error && <p role="alert" className="max-w-72 rounded-md border bg-card px-3 py-2 text-xs text-destructive">{error}</p>}
-        <Button onClick={start} className="h-11 gap-2 rounded-full px-4 shadow-lg" aria-label="Start Autopilot: run Factory OS by voice">
-          <Radio /> Autopilot
-        </Button>
+        <button onClick={start} aria-label="Start Autopilot: run Factory OS by voice"
+          className="group relative flex items-center gap-3 rounded-full border bg-card p-2 text-left shadow-2xl transition hover:scale-[1.03] sm:pr-5">
+          <span className="relative grid size-10 place-items-center rounded-full bg-foreground text-background">
+            <span className="absolute inset-0 animate-ping rounded-full bg-foreground/30 motion-reduce:hidden" />
+            <Radio className="relative size-5" />
+          </span>
+          <span className="hidden sm:block">
+            <span className="block text-sm font-semibold">Autopilot</span>
+            <span className="block text-[11px] text-muted-foreground">Run Factory OS by voice</span>
+          </span>
+          <BorderBeam size={70} duration={5} colorFrom="#ff7a1a" colorTo="#5b8cff" />
+        </button>
       </div>
     );
   }

@@ -4,6 +4,19 @@ A voice decision agent for overnight data-pipeline failure triage. It works like
 the gate: routine, low-risk fixes flow through; anything uncertain stops at an on-call engineer, who approves by voice
 in Hindi, English or a mix of both. All jobs, hosts, logs and owners are **synthetic**.
 
+## ✦ Autopilot: run the whole factory by voice
+
+Press **Autopilot** (header, home hero or the floating launcher on any page) and talk:
+- **"What needs me?"** lists waiting and stopped work across all 7 stations.
+- **"Show me the Test Gate"** moves your screen there.
+- **"Feed invoice IV-02"** puts work on the line.
+- **"How do I fix this EC2 error?"** researches AWS manuals, your notes and the web.
+- **"Rerun it, confirm rerun"** approves.
+
+It works in English or Hindi. One session stays open as it moves you between pages. Approvals still need your own
+confirm phrase, checked on the server, and every action is in the hash-chained audit log.
+See [`docs/FUNCTIONALITY.md`](docs/FUNCTIONALITY.md).
+
 Built on standard Gemini models through the Google Gen AI SDK, every model ID read from env vars
 (see [`docs/VERIFIED.md`](docs/VERIFIED.md) for what was checked against Google's docs on 2026-11-26).
 

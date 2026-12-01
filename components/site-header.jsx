@@ -11,6 +11,7 @@ import { AnimatedShinyText } from "@/components/ui/animated-shiny-text";
 import { NumberTicker } from "@/components/ui/number-ticker";
 import { ThemeToggle } from "@/components/theme-toggle";
 import { LangToggle } from "@/components/lang-toggle";
+import { startAutopilot, useAutopilotStatus } from "@/components/autopilot";
 import { cn } from "@/lib/utils";
 
 const NAV = [
@@ -57,6 +58,18 @@ function LiveBadge() {
   );
 }
 
+function AutopilotButton() {
+  const status = useAutopilotStatus();
+  const on = status === "live" || status === "connecting";
+  return (
+    <button onClick={startAutopilot} disabled={on} aria-label={on ? "Autopilot is on" : "Start Autopilot"}
+      className="flex h-8 items-center gap-1.5 rounded-full bg-foreground px-3 text-xs font-semibold text-background transition hover:opacity-90 disabled:opacity-80">
+      <span className={cn("size-1.5 rounded-full", on ? "animate-pulse bg-tier-green" : "bg-background/60")} />
+      {on ? "Autopilot on" : "Autopilot"}
+    </button>
+  );
+}
+
 export function SiteHeader({ children }) {
   const path = usePathname();
   return (
@@ -74,7 +87,8 @@ export function SiteHeader({ children }) {
           <span className="hidden frost:inline">The Watch · Nightfall</span>
         </span>
         <div className="ml-auto flex items-center gap-2">
-          <LiveBadge />
+          <AutopilotButton />
+          <span className="hidden md:contents"><LiveBadge /></span>
           <LangToggle />
           <ThemeToggle />
           {children}

@@ -1,5 +1,7 @@
 # Night Watch: what it does
 
+> **Hero feature: Autopilot.** Run the whole Factory OS by voice from any page. See *Autopilot* under section 3.
+
 Night Watch is station 7 of **The Office Line**: seven stations where AI does the routine and a person stands at every gate. It triages data-pipeline failures overnight. It fixes the safe ones itself, and for the rest it phones the
 on-call engineer, who decides by voice (Hindi, English or a mix). Every job, host and log is **synthetic**.
 
