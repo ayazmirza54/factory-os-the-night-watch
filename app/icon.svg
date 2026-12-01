@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="nw-s" gradientUnits="userSpaceOnUse" x1="12" y1="0" x2="52" y2="0">
+      <stop offset="0" stop-color="#ff7a1a"/><stop offset="0.25" stop-color="#ff4fa3"/><stop offset="0.5" stop-color="#b65cff"/><stop offset="0.75" stop-color="#5b8cff"/><stop offset="1" stop-color="#2fd6ff"/>
+    </linearGradient>
+    <linearGradient id="nw-m" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff6dc"/><stop offset="1" stop-color="#ffc24a"/>
+    </linearGradient>
+    <radialGradient id="nw-g" cx="0.5" cy="0.38" r="0.6">
+      <stop offset="0" stop-color="#ffb21a" stop-opacity="0.22"/><stop offset="1" stop-color="#ffb21a" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="nw-c"><rect width="64" height="64" fill="#fff"/><circle cx="39.5" cy="17.5" r="11.5" fill="#000"/></mask>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="#0c0c0e"/>
+  <rect width="64" height="64" rx="15" fill="url(#nw-g)"/>
+  <rect x=".75" y=".75" width="62.5" height="62.5" rx="14.25" fill="none" stroke="#fff" stroke-opacity=".09" stroke-width="1.5"/>
+  <circle cx="32" cy="24" r="13" fill="url(#nw-m)" mask="url(#nw-c)"/>
+  <g fill="url(#nw-s)"><rect x="12" y="49" width="4" height="4" rx="0.8"/><rect x="17" y="49" width="4" height="4" rx="0.8"/><rect x="17" y="44" width="4" height="4" rx="0.8"/><rect x="22" y="49" width="4" height="4" rx="0.8"/><rect x="22" y="44" width="4" height="4" rx="0.8"/><rect x="27" y="49" width="4" height="4" rx="0.8"/><rect x="27" y="44" width="4" height="4" rx="0.8"/><rect x="27" y="39" width="4" height="4" rx="0.8"/><rect x="32" y="49" width="4" height="4" rx="0.8"/><rect x="32" y="44" width="4" height="4" rx="0.8"/><rect x="32" y="39" width="4" height="4" rx="0.8"/><rect x="37" y="49" width="4" height="4" rx="0.8"/><rect x="37" y="44" width="4" height="4" rx="0.8"/><rect x="42" y="49" width="4" height="4" rx="0.8"/><rect x="42" y="44" width="4" height="4" rx="0.8"/><rect x="47" y="49" width="4" height="4" rx="0.8"/></g>
+</svg>

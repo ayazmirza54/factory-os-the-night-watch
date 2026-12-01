@@ -10,6 +10,7 @@ import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@
 import { TIER, tierOf, clock } from "@/components/incident-card";
 import { useLang } from "@/components/lang-toggle";
 import { SiteHeader } from "@/components/site-header";
+import { AutopilotHero } from "@/components/autopilot-hero";
 import { api } from "@/lib/live";
 import { cn } from "@/lib/utils";
 
@@ -223,6 +224,15 @@ export default function OfficeLine() {
     api("/incidents").then(setIncidents).catch(() => {});
   }, []);
   useEffect(() => {
+    const show = (e) => {
+      const st = e?.detail ?? new URLSearchParams(window.location.search).get("station");
+      if (st) setPicked(st);
+    };
+    show();
+    window.addEventListener("nw-station", show);
+    return () => window.removeEventListener("nw-station", show);
+  }, []);
+  useEffect(() => {
     refresh();
     api("/seed").then(setNwSeed).catch(() => {});
     const t = setInterval(refresh, POLL_MS);
@@ -277,6 +287,8 @@ export default function OfficeLine() {
             <span className="text-tier-green">✓ {total("done")} done</span>
           </div>
         </div>
+
+        <AutopilotHero />
 
         <section aria-label="Factory floor" className="rounded-2xl border bg-card/40 p-3">
           <p className="px-1 text-[11px] text-muted-foreground sm:hidden">Swipe along the line →</p>

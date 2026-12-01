@@ -189,3 +189,55 @@ def test_token_rejects_unknown_language():
     from fastapi.testclient import TestClient
     from nightwatch import main
     assert TestClient(main.app).post("/api/voice/token", json={"mode": "briefing", "lang": "fr"}).status_code == 422
+
+
+# ---------- Autopilot ----------
+
+def test_autopilot_tools_only_in_autopilot(nw):
+    names = lambda mode: {f.name for f in voice.live_config(mode, {}).tools[0].function_declarations}
+    assert voice.AUTOPILOT_ONLY <= names("autopilot") and {"search_web", "read_manual"} <= names("autopilot")
+    for mode in ("gate", "briefing", "resolution"):
+        assert not voice.AUTOPILOT_ONLY & names(mode)
+    s = open_session(nw, None, mode="briefing")
+    assert "only available in Autopilot" in voice.run_tool(nw, s, "list_open_work", {}, "")["error"]
+
+
+def test_autopilot_feed_then_approve_needs_the_phrase(nw):
+    s = open_session(nw, None, mode="autopilot")
+    fed = voice.run_tool(nw, s, "feed_station", {"station": "inbox", "input_id": "IN-02"}, "")  # routine reply -> Drafting
+    assert fed["ok"] and fed["work_order"]["outcome"]["routed_to"] == "Drafting Press"
+    draft = fed["work_order"]["outcome"]["next_item"]
+    work = voice.run_tool(nw, s, "list_open_work", {}, "")
+    assert draft in [w["item_id"] for w in work["office_line_waiting"]] and work["counts"]["waiting_for_you"] == 1
+
+    r = voice.run_tool(nw, s, "decide_line_item", {"item_id": draft, "choice": "approve"}, "haan theek hai, bhej do")
+    assert r["ok"] is False and "confirm phrase" in r["refused"]
+    assert nw.store.get("line", draft)["state"] == "GATE"  # nothing sent
+    r = voice.run_tool(nw, s, "decide_line_item", {"item_id": draft, "choice": "approve"}, "yes, confirm approve")
+    assert r["ok"] and r["work_order"]["state"] == "DONE" and r["work_order"]["outcome"]["by"] == "human:voice"
+    kinds = [e["kind"] for e in sorted(nw.store.list("audit"), key=lambda e: e["seq"])]
+    assert "approval_refused" in kinds and kinds[-1] == "line_action"
+    assert verify_chain(nw.store.list("audit"))
+
+
+def test_autopilot_incident_decisions(nw):
+    s = open_session(nw, None, mode="autopilot")
+    inc = voice.run_tool(nw, s, "feed_station", {"station": "nightwatch", "input_id": "INC-011"}, "")["incident"]
+    assert inc["state"] == "GATE" and inc["proposed_action"] == "RERUN_FROM_CHECKPOINT"
+    assert voice.run_tool(nw, s, "decide_incident", {"incident_id": inc["incident_id"], "choice": "approve"}, "go ahead")["ok"] is False
+    assert voice.run_tool(nw, s, "decide_incident", {"incident_id": inc["incident_id"], "choice": "approve"},
+                          "confirm wait")["ok"] is False  # phrase for a different action
+    r = voice.run_tool(nw, s, "decide_incident", {"incident_id": inc["incident_id"], "choice": "approve"}, "confirm rerun")
+    assert r["ok"] and r["incident"]["executed"]["by"] == "human:voice"
+    held = voice.run_tool(nw, s, "feed_station", {"station": "nightwatch", "input_id": "INC-006"}, "")["incident"]
+    assert voice.run_tool(nw, s, "decide_incident", {"incident_id": held["incident_id"], "choice": "hold", "until": "09:00"},
+                          "hold it till nine")["incident"]["state"] == "HELD"
+
+
+def test_autopilot_bad_inputs_are_errors_not_crashes(nw):
+    s = open_session(nw, None, mode="autopilot")
+    assert "error" in voice.run_tool(nw, s, "feed_station", {"station": "nightwatch", "input_id": "../../etc"}, "")
+    assert "error" in voice.run_tool(nw, s, "feed_station", {"station": "inbox", "input_id": "IN-99"}, "")
+    assert "error" in voice.run_tool(nw, s, "decide_incident", {"incident_id": "NW-9999", "choice": "approve"}, "confirm rerun")
+    assert "error" in voice.run_tool(nw, s, "get_line_item", {"item_id": "OL-9999"}, "")
+    assert len(voice.run_tool(nw, s, "list_inputs", {"station": "nightwatch"}, "")["inputs"]) == 36

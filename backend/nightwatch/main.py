@@ -27,7 +27,7 @@ class HumanDecision(BaseModel):
 
 
 class TokenReq(BaseModel):
-    mode: str = "gate"  # gate | briefing | resolution
+    mode: str = "gate"  # gate | briefing | resolution | autopilot
     incident_id: str | None = None
     lang: str = "en"  # en | hi
 
@@ -188,7 +188,7 @@ def push_subscribe(sub: dict):
 @api.post("/voice/token")
 def voice_token(req: TokenReq):
     if req.mode not in voice.SESSION_CAP_S:
-        raise HTTPException(422, "mode must be gate, briefing or resolution")
+        raise HTTPException(422, "mode must be gate, briefing, resolution or autopilot")
     if req.lang not in voice.LANGS:
         raise HTTPException(422, "lang must be en or hi")
     try:

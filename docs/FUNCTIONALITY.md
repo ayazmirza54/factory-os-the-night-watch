@@ -1,5 +1,7 @@
 # Night Watch: what it does
 
+> **Hero feature: Autopilot.** Run the whole Factory OS by voice from any page. See *Autopilot* under section 3.
+
 Night Watch is station 7 of **The Office Line**: seven stations where AI does the routine and a person stands at every gate. It triages data-pipeline failures overnight. It fixes the safe ones itself, and for the rest it phones the
 on-call engineer, who decides by voice (Hindi, English or a mix). Every job, host and log is **synthetic**.
 
@@ -76,6 +78,22 @@ Buttons and voice follow the same rules.
   - every query and its sources are written to the audit log
   - the prompt tells the model to use generic queries (error code + product), not host names or people
 - Every tool call goes back through the server (`/api/voice/tool`).
+
+### Autopilot (every page, bottom-left)
+
+One voice session that operates the whole Factory OS. It's mounted in the root layout, so it keeps running while it moves you between pages, for up to 15 minutes. It can:
+- **See:** "what needs me?" lists waiting and stopped work across all 7 stations.
+- **Show:** open the Office Line at any station, the Control Room, an incident at the gate, the briefing or metrics. This runs in the browser.
+- **Feed:** put demo inputs into any station, or fire a Night Watch incident.
+- **Decide:** approve, hold or escalate Office Line work orders and Night Watch incidents.
+- **Research:** AWS CLI manuals, your notes and the web. It reads commands out; it never runs them.
+
+**Approvals still need your own words, checked on the server:**
+- `confirm approve` for Office Line items
+- `confirm rerun` / `confirm wait` / `confirm clear` (matching the action) for incidents
+- `haan confirm` / `confirm kar do` for either
+
+Without the phrase the approval is refused and logged as `approval_refused`. Every action is in the audit chain as `human:voice`.
 
 ## 4. Notifications and schedule
 

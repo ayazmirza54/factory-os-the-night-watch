@@ -13,6 +13,7 @@ import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip
 import { NumberTicker } from "@/components/ui/number-ticker";
 import { IncidentCard, TIER, tierOf, clock } from "@/components/incident-card";
 import { SiteHeader } from "@/components/site-header";
+import { AutopilotHero } from "@/components/autopilot-hero";
 import { cn } from "@/lib/utils";
 
 const POLL_MS = 1500;
@@ -234,6 +235,8 @@ export default function ControlRoom() {
             <Badge variant="destructive" className="gap-1"><ShieldAlert className="size-3" /> backend unreachable</Badge>
           )}
         </div>
+
+        <AutopilotHero />
 
         <div className="grid grid-cols-2 gap-3 md:grid-cols-4">
           <Stat tier="ESCALATE" value={counts.ESCALATE ?? 0} icon={Siren} />

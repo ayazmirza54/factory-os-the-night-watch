@@ -38,6 +38,9 @@
     ],
     "CLEAR_TEMP_SPACE": [
       "confirm clear"
+    ],
+    "LINE": [
+      "confirm approve"
     ]
   }
 }
