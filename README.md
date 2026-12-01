@@ -69,7 +69,7 @@ check is a guard against the *model* acting alone, not against a malicious opera
 | `/line` Office Line | Stations 1-6 from the explainer video (inbox, drafting, minutes, invoices, code, test gate), each with its own deterministic gate; station 7 links to the Control Room |
 | `/` Control Room | "THE OFFICE LINE · 09:00", live p50 triage badge, RED/YELLOW/TEAL/GREEN queue, audit timeline, demo triggers |
 | `/gate`, `/gate/NW-xxxx` | Mobile Gate: push opt-in, voice session (barge-in, push-to-talk, 3-min cap), Approve/Hold/Escalate fallback |
-| `/briefing` | 09:00 briefing pack + spoken briefing with follow-up questions (read-only tools) |
+| `/briefing` | 09:00 briefing pack + spoken briefing with follow-up questions (read-only tools + `search_web`: Google Search-grounded fix research, 5 per session, audited) |
 | `/metrics` | Eval table, confusion matrix, reliability, latency targets vs measured, manual baseline vs Night Watch, ROI calculator |
 
 ## Run locally

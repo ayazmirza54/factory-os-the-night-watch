@@ -35,3 +35,14 @@ def json_call(model: str, prompt: str, schema, system: str | None = None):
         return json.loads(r.text), usage
     except (json.JSONDecodeError, TypeError):
         return r.text, usage
+
+
+def web_search(model: str, query: str):
+    """Answer from Google Search grounding. Returns (answer_text, sources[{title, uri}])."""
+    from google.genai import types
+    r = client().models.generate_content(
+        model=model, contents=query,
+        config=types.GenerateContentConfig(tools=[types.Tool(google_search=types.GoogleSearch())], temperature=0))
+    gm = r.candidates[0].grounding_metadata if r.candidates else None
+    sources = [{"title": c.web.title, "uri": c.web.uri} for c in (gm.grounding_chunks or []) if c.web] if gm else []
+    return r.text or "", sources[:5]

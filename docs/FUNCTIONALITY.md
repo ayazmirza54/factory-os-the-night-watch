@@ -64,6 +64,11 @@ Buttons and voice follow the same rules.
   - read: `get_incident_details`, `get_disk_usage`, `get_recent_runs`, `get_db_connections`
   - decide: `approve_action`, `hold_incident`, `escalate_incident`
 - **Briefing session** (09:00): a spoken summary of 2 min or less covering failed / auto-fixed / human-decided / open incidents and SLA status, then follow-up questions. It can only read, never approve.
+- **Web research in the briefing**: ask "how do I fix this?" and the model calls `search_web`. The server runs a Google Search-grounded Gemini call and returns a short answer with up to 5 source links. Limits:
+  - briefing only, never in the gate session
+  - 5 searches per session
+  - every query and its sources are written to the audit log
+  - the prompt tells the model to use generic queries (error code + product), not host names or people
 - Every tool call goes back through the server (`/api/voice/tool`).
 
 ## 4. Notifications and schedule

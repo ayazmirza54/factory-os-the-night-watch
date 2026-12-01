@@ -92,3 +92,37 @@ def test_state_shared_across_instances():
     other = NightWatch(store=store)  # a second serverless instance
     assert other.sim.jobs["CDR_DAILY_LOAD"]["file_wait_extra_min"] == 30
     assert other.handle_alert({"job": "CDR_DAILY_LOAD", "log_ref": "INC-011"})["id"] == "NW-0002"
+
+
+def test_web_search_briefing_only_capped_and_audited(nw, monkeypatch):
+    calls = []
+    monkeypatch.setattr(voice.llm, "web_search", lambda model, q: calls.append(q) or
+                        ("Retry in another AZ.", [{"title": "aws.amazon.com", "uri": "https://example.invalid/r"}]))
+    inc = gated(nw)
+    assert "error" in voice.run_tool(nw, open_session(nw, inc["id"]), "search_web", {"query": "x"}, "")  # gate session
+    s = open_session(nw, None, mode="briefing")
+    r = voice.run_tool(nw, s, "search_web", {"query": "  EC2   InsufficientInstanceCapacity fix "}, "")
+    assert r["answer"] == "Retry in another AZ." and r["sources"][0]["title"] == "aws.amazon.com"
+    assert calls[0].endswith("EC2 InsufficientInstanceCapacity fix")  # whitespace collapsed
+    assert "error" in voice.run_tool(nw, s, "search_web", {"query": "  "}, "")
+    for _ in range(voice.MAX_SEARCHES - 1):
+        voice.run_tool(nw, s, "search_web", {"query": "q"}, "")
+    assert "limit" in voice.run_tool(nw, s, "search_web", {"query": "q"}, "")["error"]
+    assert len(calls) == voice.MAX_SEARCHES
+    logged = [e for e in nw.store.list("audit") if e["kind"] == "web_search"]
+    assert len(logged) == voice.MAX_SEARCHES and logged[0]["payload"]["query"] == "EC2 InsufficientInstanceCapacity fix"
+    assert verify_chain(nw.store.list("audit"))
+
+
+def test_web_search_failure_does_not_break_session(nw, monkeypatch):
+    def boom(model, q):
+        raise ConnectionError("offline")
+    monkeypatch.setattr(voice.llm, "web_search", boom)
+    s = open_session(nw, None, mode="briefing")
+    assert voice.run_tool(nw, s, "search_web", {"query": "redshift connection limit"}, "") == {"error": "web search failed: ConnectionError"}
+
+
+def test_search_tool_declared_only_in_briefing():
+    names = lambda mode: [f.name for f in voice.live_config(mode, {}).tools[0].function_declarations]
+    assert "search_web" in names("briefing") and "search_web" not in names("gate")
+    assert "approve_action" not in names("briefing")
