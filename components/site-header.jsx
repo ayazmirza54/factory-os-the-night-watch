@@ -2,7 +2,6 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
-import { MoonStar } from "lucide-react";
 
 import { Badge } from "@/components/ui/badge";
 import { Separator } from "@/components/ui/separator";
@@ -11,6 +10,7 @@ import { AnimatedShinyText } from "@/components/ui/animated-shiny-text";
 import { NumberTicker } from "@/components/ui/number-ticker";
 import { ThemeToggle } from "@/components/theme-toggle";
 import { LangToggle } from "@/components/lang-toggle";
+import { LogoMark } from "@/components/logo";
 import { startAutopilot, useAutopilotStatus } from "@/components/autopilot";
 import { cn } from "@/lib/utils";
 
@@ -76,9 +76,7 @@ export function SiteHeader({ children }) {
     <header className="sticky top-0 z-40 border-b bg-background/70 backdrop-blur-xl">
       <div className="mx-auto flex h-14 max-w-7xl items-center gap-3 px-4">
         <Link href="/" className="flex items-center gap-2">
-          <div className="grid size-7 place-items-center rounded-md bg-foreground text-background">
-            <MoonStar className="size-4" />
-          </div>
+          <LogoMark className="size-8 shrink-0" />
           <span className="hidden whitespace-nowrap text-sm font-semibold tracking-tight sm:inline frost:[font-family:var(--font-heading)] frost:tracking-widest frost:uppercase">Night Watch</span>
         </Link>
         <span className="hidden text-muted-foreground/50 lg:inline">/</span>
