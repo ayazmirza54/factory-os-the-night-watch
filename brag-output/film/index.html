@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="assets/vendor/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: Geist; src: url("assets/fonts/Geist-Regular.woff2"); font-weight: 400; }
+      @font-face { font-family: Geist; src: url("assets/fonts/Geist-Medium.woff2"); font-weight: 500; }
+      @font-face { font-family: Geist; src: url("assets/fonts/Geist-SemiBold.woff2"); font-weight: 600; }
+      @font-face { font-family: Geist; src: url("assets/fonts/Geist-Bold.woff2"); font-weight: 700; }
+      @font-face { font-family: GeistMono; src: url("assets/fonts/GeistMono-Regular.woff2"); font-weight: 400; }
+      @font-face { font-family: GeistMono; src: url("assets/fonts/GeistMono-Medium.woff2"); font-weight: 500; }
+      :root { --night: #0c0c0e; --ink: #f4f4f5; --amber: #ffb21a; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: var(--night); }
+      #root { width: 100%; height: 100%; font-family: Geist, sans-serif; }
+    </style>
+  </head>
+  <body>
+    <!-- 100 BPM: a bar is 2.4 s. Every scene starts on a bar line (SPEC.md). -->
+    <div id="root" data-composition-id="main" data-start="0" data-duration="45.6" data-width="1920" data-height="1080">
+      <div id="hook" data-composition-id="hook" data-composition-src="compositions/hook.html" data-start="0" data-duration="4.8" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="logs" data-composition-id="logs" data-composition-src="compositions/logs.html" data-start="4.8" data-duration="4.8" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="reveal" data-composition-id="reveal" data-composition-src="compositions/reveal.html" data-start="9.6" data-duration="9.6" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="line" data-composition-id="line" data-composition-src="compositions/line.html" data-start="19.2" data-duration="7.2" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="voice" data-composition-id="voice" data-composition-src="compositions/voice.html" data-start="26.4" data-duration="7.2" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="chat" data-composition-id="chat" data-composition-src="compositions/chat.html" data-start="33.6" data-duration="4.8" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="claim" data-composition-id="claim" data-composition-src="compositions/claim.html" data-start="38.4" data-duration="2.4" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="endcard" data-composition-id="endcard" data-composition-src="compositions/endcard.html" data-start="40.8" data-duration="4.8" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <audio id="score" class="clip" src="assets/audio/score.wav" data-start="0" data-duration="45.6" data-track-index="5" data-volume="1"></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

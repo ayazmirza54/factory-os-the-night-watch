@@ -9,3 +9,11 @@ node_modules/
 
 # scripts/brand.mjs scratch renders
 .brand-tmp/
+
+# demo-video scratch (brag-output/work holds intermediate renders and raw audio)
+brag-output/work/
+brag-output/film/.hyperframes/
+# agent skills installed locally with `npx skills add` (brag-slim, hyperframes)
+.agents/
+.claude/skills/
+skills-lock.json

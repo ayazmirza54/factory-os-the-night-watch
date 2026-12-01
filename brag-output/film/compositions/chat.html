@@ -1,0 +1,43 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; background: #0a0a0a; overflow: hidden; font-family: Geist; color: #f4f4f5; }
+    #ch-shot { position: absolute; inset: 0; clip-path: inset(272px 0px 0px 0px round 0px); }
+    #ch-cam { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; transform-origin: 0 0; }
+    #ch-cam img { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+    #ch-title { position: absolute; left: 150px; top: 120px; font: 700 104px/1 Geist; letter-spacing: -0.045em; }
+    #ch-cap { position: absolute; left: 380px; top: 828px; font: 700 80px/1 Geist; letter-spacing: -0.04em; }
+    #ch-title span, #ch-cap span { display: inline-block; }
+    #ch-cap b { color: #34d399; font-weight: 700; }
+    #ch-cursor { position: absolute; left: 0; top: 0; width: 46px; height: 66px; transform-origin: 0 0; filter: drop-shadow(0 6px 14px rgba(0,0,0,.45)); }
+  </style>
+  <div id="root" data-composition-id="chat" data-width="1920" data-height="1080" data-motion-blur="on">
+    <div id="ch-shot" class="clip" data-start="0" data-duration="4.8" data-layout-allow-overflow>
+      <div id="ch-cam"><img id="ch-compose" src="assets/ui/chat-compose.png" alt="" /><img id="ch-thread" src="assets/ui/chat-thread.png" alt="" /></div>
+    </div>
+    <div id="ch-title" class="clip" data-start="0" data-duration="2.4"><span>Real</span> <span>incidents</span> <span>too.</span></div>
+    <div id="ch-cap" class="clip" data-start="0" data-duration="4.8"><span>Paste</span> <span>the</span> <span>error.</span> <span><b>Get</b></span> <span><b>the</b></span> <span><b>fix.</b></span></div>
+    <img id="ch-cursor" class="clip" src="assets/ui/cursor.svg" alt="" data-start="0" data-duration="1.7" data-layout-ignore />
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const cam = (s, cx, cy) => ({ scale: s, x: 960 - s * cx, y: 540 - s * cy });
+    gsap.set("#ch-cam", cam(1.4, 1122, 450));
+    gsap.set("#ch-thread", { opacity: 0 });
+    tl.fromTo("#ch-title span", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.15, stagger: 0.07, ease: "power4.out" }, 0.08);
+    // the cursor opens the incident in the real FactoryChat
+    tl.fromTo("#ch-cursor", { x: 1990, y: 1120 }, { x: 1478, y: 681, duration: 0.75, ease: "expo.out" }, 0.3);
+    tl.to("#ch-cursor", { scale: 0.86, duration: 0.07, ease: "power2.in" }, 1.13);
+    tl.to("#ch-cursor", { scale: 1, duration: 0.12, ease: "power2.out" }, 1.2);
+    // staggered swap, never a double exposure: the compose screen leaves, then the thread arrives
+    tl.to("#ch-compose", { opacity: 0, duration: 0.09, ease: "power2.in" }, 1.22);
+    tl.to("#ch-thread", { opacity: 1, duration: 0.14, ease: "power2.out" }, 1.31);
+    tl.to("#ch-cursor", { opacity: 0, duration: 0.2, ease: "power3.in" }, 1.4);
+    // move to the result: triaged, quoted from your own words, a fix to apply
+    tl.to("#ch-cam", { ...cam(1.3, 1142, 537), duration: 0.75, ease: "power2.inOut" }, 1.35);
+    tl.to("#ch-shot", { clipPath: "inset(290px 320px 296px 380px round 18px)", duration: 0.75, ease: "power2.inOut" }, 1.35);
+    tl.to("#ch-title", { opacity: 0, filter: "blur(8px)", duration: 0.22, ease: "power3.in" }, 2.15);
+    tl.fromTo("#ch-cap span", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.15, stagger: 0.07, ease: "power4.out" }, 2.3);
+    tl.to(["#ch-shot", "#ch-cap"], { opacity: 0, filter: "blur(8px)", duration: 0.22, ease: "power3.in" }, 4.56);
+    window.__timelines["chat"] = tl;
+  </script>
+</template>

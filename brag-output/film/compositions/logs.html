@@ -1,0 +1,703 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; background: #0c0c0e; overflow: hidden; font-family: Geist; color: #f4f4f5; }
+    #lg-view { position: absolute; left: 820px; top: 0; right: 0; bottom: 0; overflow: hidden; background: #08080a;
+      border-left: 1px solid rgba(255,255,255,.07); }
+    #lg-scroll { position: absolute; left: 0; top: 40px; width: 1400px; }
+    .lg-row { height: 34px; line-height: 34px; font: 400 21px/34px GeistMono; color: #6e6e76; white-space: pre; padding-left: 18px; }
+    .lg-n { display: inline-block; width: 64px; color: #3a3a40; }
+    #lg-hl { position: absolute; left: 820px; right: 0; top: 517px; height: 46px; background: rgba(255,178,26,.16);
+      border-left: 4px solid #ffb21a; }
+    #lg-count { position: absolute; left: 120px; top: 360px; font: 700 168px/0.95 Geist; letter-spacing: -0.045em; font-variant-numeric: tabular-nums; }
+    #lg-count small { display: block; font: 600 64px/1.2 Geist; letter-spacing: -0.03em; color: #a1a1aa; margin-top: 18px; }
+    #lg-cause { position: absolute; left: 120px; top: 380px; width: 640px; font: 700 96px/1.02 Geist; letter-spacing: -0.04em; }
+    #lg-cause span { display: inline-block; }
+    #lg-cause .lg-amber { color: #ffb21a; }
+  </style>
+  <div id="root" data-composition-id="logs" data-width="1920" data-height="1080" data-motion-blur="on">
+    <div id="lg-view" class="clip" data-start="0" data-duration="4.8" data-layout-allow-overflow>
+      <div id="lg-scroll">
+<div class="lg-row" id="lg-r1"><span class="lg-n">1</span>WARN [load] slow partition 47 took 3936ms</div>
+<div class="lg-row" id="lg-r2"><span class="lg-n">2</span>INFO [load] partition 976 written rows=20619</div>
+<div class="lg-row" id="lg-r3"><span class="lg-n">3</span>DEBUG [load] heartbeat ok lag_ms=149</div>
+<div class="lg-row" id="lg-r4"><span class="lg-n">4</span>WARN [load] slow partition 182 took 1573ms</div>
+<div class="lg-row" id="lg-r5"><span class="lg-n">5</span>DEBUG [load] heartbeat ok lag_ms=2150</div>
+<div class="lg-row" id="lg-r6"><span class="lg-n">6</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r7"><span class="lg-n">7</span>INFO [load] committed offset 776</div>
+<div class="lg-row" id="lg-r8"><span class="lg-n">8</span>INFO [load] partition 370 written rows=18009</div>
+<div class="lg-row" id="lg-r9"><span class="lg-n">9</span>WARN [load] slow partition 412 took 3651ms</div>
+<div class="lg-row" id="lg-r10"><span class="lg-n">10</span>INFO [load] committed offset 958</div>
+<div class="lg-row" id="lg-r11"><span class="lg-n">11</span>DEBUG [load] schema check ok for partition 427</div>
+<div class="lg-row" id="lg-r12"><span class="lg-n">12</span>WARN [load] slow partition 885 took 2079ms</div>
+<div class="lg-row" id="lg-r13"><span class="lg-n">13</span>DEBUG [load] schema check ok for partition 812</div>
+<div class="lg-row" id="lg-r14"><span class="lg-n">14</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r15"><span class="lg-n">15</span>INFO [load] committed offset 142</div>
+<div class="lg-row" id="lg-r16"><span class="lg-n">16</span>WARN [load] slow partition 523 took 3039ms</div>
+<div class="lg-row" id="lg-r17"><span class="lg-n">17</span>INFO [load] partition 555 written rows=83860</div>
+<div class="lg-row" id="lg-r18"><span class="lg-n">18</span>DEBUG [load] schema check ok for partition 988</div>
+<div class="lg-row" id="lg-r19"><span class="lg-n">19</span>WARN [load] slow partition 807 took 1184ms</div>
+<div class="lg-row" id="lg-r20"><span class="lg-n">20</span>INFO [load] committed offset 515</div>
+<div class="lg-row" id="lg-r21"><span class="lg-n">21</span>DEBUG [load] heartbeat ok lag_ms=3332</div>
+<div class="lg-row" id="lg-r22"><span class="lg-n">22</span>DEBUG [load] schema check ok for partition 341</div>
+<div class="lg-row" id="lg-r23"><span class="lg-n">23</span>INFO [load] processed batch 904 rows=6164</div>
+<div class="lg-row" id="lg-r24"><span class="lg-n">24</span>INFO [load] committed offset 821</div>
+<div class="lg-row" id="lg-r25"><span class="lg-n">25</span>DEBUG [metrics] gc pause 3602ms</div>
+<div class="lg-row" id="lg-r26"><span class="lg-n">26</span>DEBUG [metrics] gc pause 542ms</div>
+<div class="lg-row" id="lg-r27"><span class="lg-n">27</span>DEBUG [load] heartbeat ok lag_ms=3562</div>
+<div class="lg-row" id="lg-r28"><span class="lg-n">28</span>WARN [load] slow partition 71 took 27ms</div>
+<div class="lg-row" id="lg-r29"><span class="lg-n">29</span>WARN [load] slow partition 349 took 143ms</div>
+<div class="lg-row" id="lg-r30"><span class="lg-n">30</span>DEBUG [metrics] gc pause 1748ms</div>
+<div class="lg-row" id="lg-r31"><span class="lg-n">31</span>INFO [load] committed offset 699</div>
+<div class="lg-row" id="lg-r32"><span class="lg-n">32</span>INFO [load] partition 292 written rows=69132</div>
+<div class="lg-row" id="lg-r33"><span class="lg-n">33</span>DEBUG [load] schema check ok for partition 396</div>
+<div class="lg-row" id="lg-r34"><span class="lg-n">34</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r35"><span class="lg-n">35</span>DEBUG [metrics] gc pause 3686ms</div>
+<div class="lg-row" id="lg-r36"><span class="lg-n">36</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r37"><span class="lg-n">37</span>DEBUG [load] schema check ok for partition 154</div>
+<div class="lg-row" id="lg-r38"><span class="lg-n">38</span>WARN [load] slow partition 867 took 3030ms</div>
+<div class="lg-row" id="lg-r39"><span class="lg-n">39</span>INFO [load] committed offset 942</div>
+<div class="lg-row" id="lg-r40"><span class="lg-n">40</span>DEBUG [metrics] gc pause 2158ms</div>
+<div class="lg-row" id="lg-r41"><span class="lg-n">41</span>DEBUG [metrics] gc pause 2903ms</div>
+<div class="lg-row" id="lg-r42"><span class="lg-n">42</span>DEBUG [load] heartbeat ok lag_ms=784</div>
+<div class="lg-row" id="lg-r43"><span class="lg-n">43</span>DEBUG [load] heartbeat ok lag_ms=2489</div>
+<div class="lg-row" id="lg-r44"><span class="lg-n">44</span>INFO [load] committed offset 900</div>
+<div class="lg-row" id="lg-r45"><span class="lg-n">45</span>INFO [load] partition 640 written rows=13137</div>
+<div class="lg-row" id="lg-r46"><span class="lg-n">46</span>DEBUG [load] schema check ok for partition 757</div>
+<div class="lg-row" id="lg-r47"><span class="lg-n">47</span>DEBUG [load] heartbeat ok lag_ms=1706</div>
+<div class="lg-row" id="lg-r48"><span class="lg-n">48</span>INFO [load] partition 502 written rows=21991</div>
+<div class="lg-row" id="lg-r49"><span class="lg-n">49</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r50"><span class="lg-n">50</span>INFO [load] committed offset 786</div>
+<div class="lg-row" id="lg-r51"><span class="lg-n">51</span>DEBUG [load] heartbeat ok lag_ms=729</div>
+<div class="lg-row" id="lg-r52"><span class="lg-n">52</span>INFO [load] committed offset 922</div>
+<div class="lg-row" id="lg-r53"><span class="lg-n">53</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r54"><span class="lg-n">54</span>WARN [load] slow partition 576 took 1093ms</div>
+<div class="lg-row" id="lg-r55"><span class="lg-n">55</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r56"><span class="lg-n">56</span>INFO [load] processed batch 334 rows=19670</div>
+<div class="lg-row" id="lg-r57"><span class="lg-n">57</span>DEBUG [load] heartbeat ok lag_ms=3043</div>
+<div class="lg-row" id="lg-r58"><span class="lg-n">58</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r59"><span class="lg-n">59</span>DEBUG [metrics] gc pause 1612ms</div>
+<div class="lg-row" id="lg-r60"><span class="lg-n">60</span>INFO [load] processed batch 563 rows=24809</div>
+<div class="lg-row" id="lg-r61"><span class="lg-n">61</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r62"><span class="lg-n">62</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r63"><span class="lg-n">63</span>DEBUG [metrics] gc pause 3229ms</div>
+<div class="lg-row" id="lg-r64"><span class="lg-n">64</span>DEBUG [metrics] gc pause 2689ms</div>
+<div class="lg-row" id="lg-r65"><span class="lg-n">65</span>INFO [load] committed offset 980</div>
+<div class="lg-row" id="lg-r66"><span class="lg-n">66</span>INFO [load] committed offset 177</div>
+<div class="lg-row" id="lg-r67"><span class="lg-n">67</span>DEBUG [metrics] gc pause 3615ms</div>
+<div class="lg-row" id="lg-r68"><span class="lg-n">68</span>INFO [load] committed offset 979</div>
+<div class="lg-row" id="lg-r69"><span class="lg-n">69</span>DEBUG [load] schema check ok for partition 819</div>
+<div class="lg-row" id="lg-r70"><span class="lg-n">70</span>DEBUG [load] heartbeat ok lag_ms=972</div>
+<div class="lg-row" id="lg-r71"><span class="lg-n">71</span>INFO [load] committed offset 243</div>
+<div class="lg-row" id="lg-r72"><span class="lg-n">72</span>WARN [load] slow partition 720 took 3238ms</div>
+<div class="lg-row" id="lg-r73"><span class="lg-n">73</span>DEBUG [metrics] gc pause 3853ms</div>
+<div class="lg-row" id="lg-r74"><span class="lg-n">74</span>INFO [load] partition 274 written rows=55771</div>
+<div class="lg-row" id="lg-r75"><span class="lg-n">75</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r76"><span class="lg-n">76</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r77"><span class="lg-n">77</span>DEBUG [load] schema check ok for partition 297</div>
+<div class="lg-row" id="lg-r78"><span class="lg-n">78</span>INFO [load] processed batch 585 rows=44597</div>
+<div class="lg-row" id="lg-r79"><span class="lg-n">79</span>INFO [load] partition 592 written rows=66289</div>
+<div class="lg-row" id="lg-r80"><span class="lg-n">80</span>DEBUG [load] heartbeat ok lag_ms=2477</div>
+<div class="lg-row" id="lg-r81"><span class="lg-n">81</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r82"><span class="lg-n">82</span>INFO [load] committed offset 451</div>
+<div class="lg-row" id="lg-r83"><span class="lg-n">83</span>INFO [load] processed batch 340 rows=33307</div>
+<div class="lg-row" id="lg-r84"><span class="lg-n">84</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r85"><span class="lg-n">85</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r86"><span class="lg-n">86</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r87"><span class="lg-n">87</span>DEBUG [metrics] gc pause 120ms</div>
+<div class="lg-row" id="lg-r88"><span class="lg-n">88</span>DEBUG [load] heartbeat ok lag_ms=1631</div>
+<div class="lg-row" id="lg-r89"><span class="lg-n">89</span>INFO [load] processed batch 562 rows=25699</div>
+<div class="lg-row" id="lg-r90"><span class="lg-n">90</span>INFO [load] processed batch 905 rows=6828</div>
+<div class="lg-row" id="lg-r91"><span class="lg-n">91</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r92"><span class="lg-n">92</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r93"><span class="lg-n">93</span>WARN [load] slow partition 684 took 1468ms</div>
+<div class="lg-row" id="lg-r94"><span class="lg-n">94</span>INFO [load] committed offset 243</div>
+<div class="lg-row" id="lg-r95"><span class="lg-n">95</span>DEBUG [load] schema check ok for partition 947</div>
+<div class="lg-row" id="lg-r96"><span class="lg-n">96</span>INFO [load] processed batch 207 rows=3272</div>
+<div class="lg-row" id="lg-r97"><span class="lg-n">97</span>INFO [load] partition 242 written rows=51836</div>
+<div class="lg-row" id="lg-r98"><span class="lg-n">98</span>DEBUG [load] heartbeat ok lag_ms=3507</div>
+<div class="lg-row" id="lg-r99"><span class="lg-n">99</span>WARN [load] slow partition 113 took 277ms</div>
+<div class="lg-row" id="lg-r100"><span class="lg-n">100</span>WARN [load] slow partition 856 took 3912ms</div>
+<div class="lg-row" id="lg-r101"><span class="lg-n">101</span>DEBUG [metrics] gc pause 3685ms</div>
+<div class="lg-row" id="lg-r102"><span class="lg-n">102</span>DEBUG [load] heartbeat ok lag_ms=2638</div>
+<div class="lg-row" id="lg-r103"><span class="lg-n">103</span>INFO [load] committed offset 798</div>
+<div class="lg-row" id="lg-r104"><span class="lg-n">104</span>WARN [load] slow partition 680 took 383ms</div>
+<div class="lg-row" id="lg-r105"><span class="lg-n">105</span>INFO [load] partition 204 written rows=63648</div>
+<div class="lg-row" id="lg-r106"><span class="lg-n">106</span>DEBUG [metrics] gc pause 3377ms</div>
+<div class="lg-row" id="lg-r107"><span class="lg-n">107</span>DEBUG [metrics] gc pause 2366ms</div>
+<div class="lg-row" id="lg-r108"><span class="lg-n">108</span>DEBUG [load] schema check ok for partition 482</div>
+<div class="lg-row" id="lg-r109"><span class="lg-n">109</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r110"><span class="lg-n">110</span>DEBUG [load] heartbeat ok lag_ms=203</div>
+<div class="lg-row" id="lg-r111"><span class="lg-n">111</span>INFO [load] committed offset 750</div>
+<div class="lg-row" id="lg-r112"><span class="lg-n">112</span>DEBUG [metrics] gc pause 3555ms</div>
+<div class="lg-row" id="lg-r113"><span class="lg-n">113</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r114"><span class="lg-n">114</span>INFO [load] committed offset 55</div>
+<div class="lg-row" id="lg-r115"><span class="lg-n">115</span>DEBUG [load] heartbeat ok lag_ms=1572</div>
+<div class="lg-row" id="lg-r116"><span class="lg-n">116</span>DEBUG [load] schema check ok for partition 108</div>
+<div class="lg-row" id="lg-r117"><span class="lg-n">117</span>INFO [load] committed offset 43</div>
+<div class="lg-row" id="lg-r118"><span class="lg-n">118</span>INFO [load] processed batch 458 rows=18824</div>
+<div class="lg-row" id="lg-r119"><span class="lg-n">119</span>WARN [load] slow partition 678 took 3117ms</div>
+<div class="lg-row" id="lg-r120"><span class="lg-n">120</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r121"><span class="lg-n">121</span>DEBUG [metrics] gc pause 2347ms</div>
+<div class="lg-row" id="lg-r122"><span class="lg-n">122</span>DEBUG [metrics] gc pause 1386ms</div>
+<div class="lg-row" id="lg-r123"><span class="lg-n">123</span>DEBUG [metrics] gc pause 2709ms</div>
+<div class="lg-row" id="lg-r124"><span class="lg-n">124</span>INFO [load] committed offset 467</div>
+<div class="lg-row" id="lg-r125"><span class="lg-n">125</span>INFO [load] partition 796 written rows=69287</div>
+<div class="lg-row" id="lg-r126"><span class="lg-n">126</span>INFO [load] committed offset 783</div>
+<div class="lg-row" id="lg-r127"><span class="lg-n">127</span>DEBUG [load] heartbeat ok lag_ms=98</div>
+<div class="lg-row" id="lg-r128"><span class="lg-n">128</span>DEBUG [load] schema check ok for partition 641</div>
+<div class="lg-row" id="lg-r129"><span class="lg-n">129</span>WARN [load] slow partition 881 took 2366ms</div>
+<div class="lg-row" id="lg-r130"><span class="lg-n">130</span>WARN [load] slow partition 138 took 2447ms</div>
+<div class="lg-row" id="lg-r131"><span class="lg-n">131</span>INFO [load] partition 385 written rows=17883</div>
+<div class="lg-row" id="lg-r132"><span class="lg-n">132</span>DEBUG [metrics] gc pause 3968ms</div>
+<div class="lg-row" id="lg-r133"><span class="lg-n">133</span>WARN [load] slow partition 739 took 3444ms</div>
+<div class="lg-row" id="lg-r134"><span class="lg-n">134</span>DEBUG [load] heartbeat ok lag_ms=10</div>
+<div class="lg-row" id="lg-r135"><span class="lg-n">135</span>DEBUG [metrics] gc pause 2335ms</div>
+<div class="lg-row" id="lg-r136"><span class="lg-n">136</span>WARN [load] slow partition 132 took 2038ms</div>
+<div class="lg-row" id="lg-r137"><span class="lg-n">137</span>INFO [load] processed batch 795 rows=13736</div>
+<div class="lg-row" id="lg-r138"><span class="lg-n">138</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r139"><span class="lg-n">139</span>DEBUG [metrics] gc pause 2256ms</div>
+<div class="lg-row" id="lg-r140"><span class="lg-n">140</span>WARN [load] slow partition 553 took 1591ms</div>
+<div class="lg-row" id="lg-r141"><span class="lg-n">141</span>INFO [load] partition 781 written rows=18083</div>
+<div class="lg-row" id="lg-r142"><span class="lg-n">142</span>INFO [load] processed batch 266 rows=10823</div>
+<div class="lg-row" id="lg-r143"><span class="lg-n">143</span>INFO [load] committed offset 27</div>
+<div class="lg-row" id="lg-r144"><span class="lg-n">144</span>INFO [load] processed batch 433 rows=17136</div>
+<div class="lg-row" id="lg-r145"><span class="lg-n">145</span>INFO [load] committed offset 491</div>
+<div class="lg-row" id="lg-r146"><span class="lg-n">146</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r147"><span class="lg-n">147</span>INFO [load] processed batch 454 rows=12190</div>
+<div class="lg-row" id="lg-r148"><span class="lg-n">148</span>DEBUG [load] schema check ok for partition 883</div>
+<div class="lg-row" id="lg-r149"><span class="lg-n">149</span>DEBUG [load] schema check ok for partition 234</div>
+<div class="lg-row" id="lg-r150"><span class="lg-n">150</span>INFO [load] partition 544 written rows=86209</div>
+<div class="lg-row" id="lg-r151"><span class="lg-n">151</span>DEBUG [load] heartbeat ok lag_ms=1074</div>
+<div class="lg-row" id="lg-r152"><span class="lg-n">152</span>INFO [load] committed offset 848</div>
+<div class="lg-row" id="lg-r153"><span class="lg-n">153</span>INFO [load] processed batch 228 rows=38415</div>
+<div class="lg-row" id="lg-r154"><span class="lg-n">154</span>DEBUG [metrics] gc pause 74ms</div>
+<div class="lg-row" id="lg-r155"><span class="lg-n">155</span>WARN [load] slow partition 930 took 3923ms</div>
+<div class="lg-row" id="lg-r156"><span class="lg-n">156</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r157"><span class="lg-n">157</span>WARN [load] slow partition 434 took 2556ms</div>
+<div class="lg-row" id="lg-r158"><span class="lg-n">158</span>DEBUG [load] heartbeat ok lag_ms=2422</div>
+<div class="lg-row" id="lg-r159"><span class="lg-n">159</span>WARN [load] slow partition 381 took 1746ms</div>
+<div class="lg-row" id="lg-r160"><span class="lg-n">160</span>INFO [load] committed offset 969</div>
+<div class="lg-row" id="lg-r161"><span class="lg-n">161</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r162"><span class="lg-n">162</span>INFO [load] partition 473 written rows=57909</div>
+<div class="lg-row" id="lg-r163"><span class="lg-n">163</span>DEBUG [load] heartbeat ok lag_ms=248</div>
+<div class="lg-row" id="lg-r164"><span class="lg-n">164</span>DEBUG [load] heartbeat ok lag_ms=507</div>
+<div class="lg-row" id="lg-r165"><span class="lg-n">165</span>INFO [load] processed batch 213 rows=4492</div>
+<div class="lg-row" id="lg-r166"><span class="lg-n">166</span>DEBUG [load] schema check ok for partition 568</div>
+<div class="lg-row" id="lg-r167"><span class="lg-n">167</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r168"><span class="lg-n">168</span>DEBUG [load] heartbeat ok lag_ms=1740</div>
+<div class="lg-row" id="lg-r169"><span class="lg-n">169</span>INFO [load] processed batch 558 rows=2720</div>
+<div class="lg-row" id="lg-r170"><span class="lg-n">170</span>DEBUG [load] heartbeat ok lag_ms=1505</div>
+<div class="lg-row" id="lg-r171"><span class="lg-n">171</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r172"><span class="lg-n">172</span>INFO [load] processed batch 890 rows=15179</div>
+<div class="lg-row" id="lg-r173"><span class="lg-n">173</span>WARN [load] slow partition 722 took 1903ms</div>
+<div class="lg-row" id="lg-r174"><span class="lg-n">174</span>DEBUG [load] heartbeat ok lag_ms=178</div>
+<div class="lg-row" id="lg-r175"><span class="lg-n">175</span>DEBUG [load] schema check ok for partition 464</div>
+<div class="lg-row" id="lg-r176"><span class="lg-n">176</span>INFO [load] processed batch 474 rows=31040</div>
+<div class="lg-row" id="lg-r177"><span class="lg-n">177</span>DEBUG [load] heartbeat ok lag_ms=3335</div>
+<div class="lg-row" id="lg-r178"><span class="lg-n">178</span>INFO [load] partition 370 written rows=70559</div>
+<div class="lg-row" id="lg-r179"><span class="lg-n">179</span>INFO [load] partition 504 written rows=40352</div>
+<div class="lg-row" id="lg-r180"><span class="lg-n">180</span>DEBUG [load] schema check ok for partition 180</div>
+<div class="lg-row" id="lg-r181"><span class="lg-n">181</span>DEBUG [metrics] gc pause 2319ms</div>
+<div class="lg-row" id="lg-r182"><span class="lg-n">182</span>DEBUG [load] schema check ok for partition 187</div>
+<div class="lg-row" id="lg-r183"><span class="lg-n">183</span>WARN [load] slow partition 458 took 2886ms</div>
+<div class="lg-row" id="lg-r184"><span class="lg-n">184</span>DEBUG [load] schema check ok for partition 611</div>
+<div class="lg-row" id="lg-r185"><span class="lg-n">185</span>INFO [load] processed batch 210 rows=16793</div>
+<div class="lg-row" id="lg-r186"><span class="lg-n">186</span>INFO [load] processed batch 342 rows=27078</div>
+<div class="lg-row" id="lg-r187"><span class="lg-n">187</span>DEBUG [metrics] gc pause 646ms</div>
+<div class="lg-row" id="lg-r188"><span class="lg-n">188</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r189"><span class="lg-n">189</span>DEBUG [load] schema check ok for partition 911</div>
+<div class="lg-row" id="lg-r190"><span class="lg-n">190</span>INFO [load] committed offset 81</div>
+<div class="lg-row" id="lg-r191"><span class="lg-n">191</span>DEBUG [load] heartbeat ok lag_ms=3407</div>
+<div class="lg-row" id="lg-r192"><span class="lg-n">192</span>INFO [load] committed offset 717</div>
+<div class="lg-row" id="lg-r193"><span class="lg-n">193</span>INFO [load] processed batch 59 rows=35865</div>
+<div class="lg-row" id="lg-r194"><span class="lg-n">194</span>DEBUG [load] schema check ok for partition 436</div>
+<div class="lg-row" id="lg-r195"><span class="lg-n">195</span>WARN [load] slow partition 642 took 107ms</div>
+<div class="lg-row" id="lg-r196"><span class="lg-n">196</span>DEBUG [load] heartbeat ok lag_ms=212</div>
+<div class="lg-row" id="lg-r197"><span class="lg-n">197</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r198"><span class="lg-n">198</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r199"><span class="lg-n">199</span>INFO [load] processed batch 767 rows=86865</div>
+<div class="lg-row" id="lg-r200"><span class="lg-n">200</span>DEBUG [metrics] gc pause 283ms</div>
+<div class="lg-row" id="lg-r201"><span class="lg-n">201</span>INFO [load] partition 588 written rows=1396</div>
+<div class="lg-row" id="lg-r202"><span class="lg-n">202</span>DEBUG [metrics] gc pause 1302ms</div>
+<div class="lg-row" id="lg-r203"><span class="lg-n">203</span>INFO [load] committed offset 44</div>
+<div class="lg-row" id="lg-r204"><span class="lg-n">204</span>INFO [load] processed batch 828 rows=78286</div>
+<div class="lg-row" id="lg-r205"><span class="lg-n">205</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r206"><span class="lg-n">206</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r207"><span class="lg-n">207</span>DEBUG [load] heartbeat ok lag_ms=2422</div>
+<div class="lg-row" id="lg-r208"><span class="lg-n">208</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r209"><span class="lg-n">209</span>DEBUG [load] schema check ok for partition 392</div>
+<div class="lg-row" id="lg-r210"><span class="lg-n">210</span>INFO [load] partition 105 written rows=54855</div>
+<div class="lg-row" id="lg-r211"><span class="lg-n">211</span>DEBUG [load] schema check ok for partition 979</div>
+<div class="lg-row" id="lg-r212"><span class="lg-n">212</span>DEBUG [metrics] gc pause 3906ms</div>
+<div class="lg-row" id="lg-r213"><span class="lg-n">213</span>INFO [load] processed batch 497 rows=63900</div>
+<div class="lg-row" id="lg-r214"><span class="lg-n">214</span>INFO [load] partition 255 written rows=31578</div>
+<div class="lg-row" id="lg-r215"><span class="lg-n">215</span>INFO [load] committed offset 781</div>
+<div class="lg-row" id="lg-r216"><span class="lg-n">216</span>INFO [load] committed offset 216</div>
+<div class="lg-row" id="lg-r217"><span class="lg-n">217</span>INFO [load] partition 597 written rows=75509</div>
+<div class="lg-row" id="lg-r218"><span class="lg-n">218</span>DEBUG [load] heartbeat ok lag_ms=3310</div>
+<div class="lg-row" id="lg-r219"><span class="lg-n">219</span>INFO [load] processed batch 69 rows=35617</div>
+<div class="lg-row" id="lg-r220"><span class="lg-n">220</span>DEBUG [load] schema check ok for partition 869</div>
+<div class="lg-row" id="lg-r221"><span class="lg-n">221</span>INFO [load] processed batch 220 rows=62245</div>
+<div class="lg-row" id="lg-r222"><span class="lg-n">222</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r223"><span class="lg-n">223</span>INFO [load] committed offset 109</div>
+<div class="lg-row" id="lg-r224"><span class="lg-n">224</span>INFO [load] processed batch 862 rows=21756</div>
+<div class="lg-row" id="lg-r225"><span class="lg-n">225</span>INFO [load] processed batch 646 rows=87565</div>
+<div class="lg-row" id="lg-r226"><span class="lg-n">226</span>INFO [load] partition 98 written rows=72532</div>
+<div class="lg-row" id="lg-r227"><span class="lg-n">227</span>DEBUG [load] heartbeat ok lag_ms=2808</div>
+<div class="lg-row" id="lg-r228"><span class="lg-n">228</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r229"><span class="lg-n">229</span>DEBUG [load] heartbeat ok lag_ms=3947</div>
+<div class="lg-row" id="lg-r230"><span class="lg-n">230</span>INFO [load] processed batch 749 rows=71451</div>
+<div class="lg-row" id="lg-r231"><span class="lg-n">231</span>INFO [load] partition 951 written rows=87702</div>
+<div class="lg-row" id="lg-r232"><span class="lg-n">232</span>INFO [load] processed batch 835 rows=10254</div>
+<div class="lg-row" id="lg-r233"><span class="lg-n">233</span>DEBUG [load] schema check ok for partition 916</div>
+<div class="lg-row" id="lg-r234"><span class="lg-n">234</span>INFO [load] committed offset 165</div>
+<div class="lg-row" id="lg-r235"><span class="lg-n">235</span>WARN [load] slow partition 535 took 3025ms</div>
+<div class="lg-row" id="lg-r236"><span class="lg-n">236</span>DEBUG [metrics] gc pause 3988ms</div>
+<div class="lg-row" id="lg-r237"><span class="lg-n">237</span>WARN [load] slow partition 449 took 2213ms</div>
+<div class="lg-row" id="lg-r238"><span class="lg-n">238</span>INFO [load] committed offset 64</div>
+<div class="lg-row" id="lg-r239"><span class="lg-n">239</span>INFO [load] processed batch 429 rows=63168</div>
+<div class="lg-row" id="lg-r240"><span class="lg-n">240</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r241"><span class="lg-n">241</span>INFO [load] committed offset 863</div>
+<div class="lg-row" id="lg-r242"><span class="lg-n">242</span>DEBUG [load] heartbeat ok lag_ms=1656</div>
+<div class="lg-row" id="lg-r243"><span class="lg-n">243</span>DEBUG [load] heartbeat ok lag_ms=2741</div>
+<div class="lg-row" id="lg-r244"><span class="lg-n">244</span>DEBUG [load] heartbeat ok lag_ms=2097</div>
+<div class="lg-row" id="lg-r245"><span class="lg-n">245</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r246"><span class="lg-n">246</span>INFO [load] committed offset 615</div>
+<div class="lg-row" id="lg-r247"><span class="lg-n">247</span>INFO [load] committed offset 475</div>
+<div class="lg-row" id="lg-r248"><span class="lg-n">248</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r249"><span class="lg-n">249</span>INFO [load] partition 45 written rows=78180</div>
+<div class="lg-row" id="lg-r250"><span class="lg-n">250</span>DEBUG [metrics] gc pause 1064ms</div>
+<div class="lg-row" id="lg-r251"><span class="lg-n">251</span>DEBUG [load] heartbeat ok lag_ms=1739</div>
+<div class="lg-row" id="lg-r252"><span class="lg-n">252</span>DEBUG [load] heartbeat ok lag_ms=185</div>
+<div class="lg-row" id="lg-r253"><span class="lg-n">253</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r254"><span class="lg-n">254</span>DEBUG [metrics] gc pause 1168ms</div>
+<div class="lg-row" id="lg-r255"><span class="lg-n">255</span>DEBUG [metrics] gc pause 1455ms</div>
+<div class="lg-row" id="lg-r256"><span class="lg-n">256</span>DEBUG [load] heartbeat ok lag_ms=2384</div>
+<div class="lg-row" id="lg-r257"><span class="lg-n">257</span>DEBUG [load] schema check ok for partition 187</div>
+<div class="lg-row" id="lg-r258"><span class="lg-n">258</span>INFO [load] processed batch 907 rows=80265</div>
+<div class="lg-row" id="lg-r259"><span class="lg-n">259</span>DEBUG [load] schema check ok for partition 719</div>
+<div class="lg-row" id="lg-r260"><span class="lg-n">260</span>DEBUG [load] schema check ok for partition 393</div>
+<div class="lg-row" id="lg-r261"><span class="lg-n">261</span>INFO [load] partition 959 written rows=81190</div>
+<div class="lg-row" id="lg-r262"><span class="lg-n">262</span>INFO [load] processed batch 273 rows=60383</div>
+<div class="lg-row" id="lg-r263"><span class="lg-n">263</span>INFO [load] partition 156 written rows=9488</div>
+<div class="lg-row" id="lg-r264"><span class="lg-n">264</span>INFO [load] processed batch 157 rows=74509</div>
+<div class="lg-row" id="lg-r265"><span class="lg-n">265</span>DEBUG [load] heartbeat ok lag_ms=659</div>
+<div class="lg-row" id="lg-r266"><span class="lg-n">266</span>WARN [load] slow partition 594 took 3386ms</div>
+<div class="lg-row" id="lg-r267"><span class="lg-n">267</span>DEBUG [load] schema check ok for partition 282</div>
+<div class="lg-row" id="lg-r268"><span class="lg-n">268</span>INFO [load] committed offset 1</div>
+<div class="lg-row" id="lg-r269"><span class="lg-n">269</span>DEBUG [metrics] gc pause 1643ms</div>
+<div class="lg-row" id="lg-r270"><span class="lg-n">270</span>DEBUG [metrics] gc pause 3610ms</div>
+<div class="lg-row" id="lg-r271"><span class="lg-n">271</span>DEBUG [load] schema check ok for partition 141</div>
+<div class="lg-row" id="lg-r272"><span class="lg-n">272</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r273"><span class="lg-n">273</span>DEBUG [load] heartbeat ok lag_ms=2557</div>
+<div class="lg-row" id="lg-r274"><span class="lg-n">274</span>DEBUG [load] heartbeat ok lag_ms=307</div>
+<div class="lg-row" id="lg-r275"><span class="lg-n">275</span>DEBUG [metrics] gc pause 2407ms</div>
+<div class="lg-row" id="lg-r276"><span class="lg-n">276</span>DEBUG [metrics] gc pause 3099ms</div>
+<div class="lg-row" id="lg-r277"><span class="lg-n">277</span>INFO [load] committed offset 841</div>
+<div class="lg-row" id="lg-r278"><span class="lg-n">278</span>DEBUG [load] schema check ok for partition 111</div>
+<div class="lg-row" id="lg-r279"><span class="lg-n">279</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r280"><span class="lg-n">280</span>INFO [load] processed batch 350 rows=25455</div>
+<div class="lg-row" id="lg-r281"><span class="lg-n">281</span>INFO [load] processed batch 941 rows=34359</div>
+<div class="lg-row" id="lg-r282"><span class="lg-n">282</span>DEBUG [load] heartbeat ok lag_ms=3198</div>
+<div class="lg-row" id="lg-r283"><span class="lg-n">283</span>INFO [load] processed batch 932 rows=22702</div>
+<div class="lg-row" id="lg-r284"><span class="lg-n">284</span>INFO [load] partition 769 written rows=40595</div>
+<div class="lg-row" id="lg-r285"><span class="lg-n">285</span>INFO [load] committed offset 269</div>
+<div class="lg-row" id="lg-r286"><span class="lg-n">286</span>DEBUG [load] heartbeat ok lag_ms=2668</div>
+<div class="lg-row" id="lg-r287"><span class="lg-n">287</span>INFO [load] processed batch 894 rows=26329</div>
+<div class="lg-row" id="lg-r288"><span class="lg-n">288</span>INFO [load] partition 281 written rows=4703</div>
+<div class="lg-row" id="lg-r289"><span class="lg-n">289</span>DEBUG [load] schema check ok for partition 412</div>
+<div class="lg-row" id="lg-r290"><span class="lg-n">290</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r291"><span class="lg-n">291</span>INFO [load] committed offset 717</div>
+<div class="lg-row" id="lg-r292"><span class="lg-n">292</span>INFO [load] processed batch 560 rows=71915</div>
+<div class="lg-row" id="lg-r293"><span class="lg-n">293</span>INFO [load] processed batch 888 rows=53521</div>
+<div class="lg-row" id="lg-r294"><span class="lg-n">294</span>INFO [load] committed offset 100</div>
+<div class="lg-row" id="lg-r295"><span class="lg-n">295</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r296"><span class="lg-n">296</span>DEBUG [load] heartbeat ok lag_ms=3444</div>
+<div class="lg-row" id="lg-r297"><span class="lg-n">297</span>WARN [load] slow partition 638 took 3769ms</div>
+<div class="lg-row" id="lg-r298"><span class="lg-n">298</span>DEBUG [load] schema check ok for partition 642</div>
+<div class="lg-row" id="lg-r299"><span class="lg-n">299</span>INFO [load] partition 560 written rows=56336</div>
+<div class="lg-row" id="lg-r300"><span class="lg-n">300</span>DEBUG [metrics] gc pause 1626ms</div>
+<div class="lg-row" id="lg-r301"><span class="lg-n">301</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r302"><span class="lg-n">302</span>INFO [load] partition 706 written rows=12835</div>
+<div class="lg-row" id="lg-r303"><span class="lg-n">303</span>WARN [load] slow partition 603 took 1289ms</div>
+<div class="lg-row" id="lg-r304"><span class="lg-n">304</span>INFO [load] processed batch 114 rows=17268</div>
+<div class="lg-row" id="lg-r305"><span class="lg-n">305</span>INFO [load] committed offset 740</div>
+<div class="lg-row" id="lg-r306"><span class="lg-n">306</span>INFO [load] committed offset 60</div>
+<div class="lg-row" id="lg-r307"><span class="lg-n">307</span>DEBUG [metrics] gc pause 3646ms</div>
+<div class="lg-row" id="lg-r308"><span class="lg-n">308</span>INFO [load] processed batch 360 rows=15862</div>
+<div class="lg-row" id="lg-r309"><span class="lg-n">309</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r310"><span class="lg-n">310</span>INFO [load] processed batch 233 rows=79119</div>
+<div class="lg-row" id="lg-r311"><span class="lg-n">311</span>DEBUG [load] schema check ok for partition 213</div>
+<div class="lg-row" id="lg-r312"><span class="lg-n">312</span>DEBUG [metrics] gc pause 520ms</div>
+<div class="lg-row" id="lg-r313"><span class="lg-n">313</span>DEBUG [load] heartbeat ok lag_ms=1069</div>
+<div class="lg-row" id="lg-r314"><span class="lg-n">314</span>WARN [load] slow partition 382 took 233ms</div>
+<div class="lg-row" id="lg-r315"><span class="lg-n">315</span>DEBUG [load] schema check ok for partition 498</div>
+<div class="lg-row" id="lg-r316"><span class="lg-n">316</span>INFO [load] processed batch 609 rows=86991</div>
+<div class="lg-row" id="lg-r317"><span class="lg-n">317</span>INFO [load] partition 827 written rows=18810</div>
+<div class="lg-row" id="lg-r318"><span class="lg-n">318</span>INFO [load] partition 184 written rows=7154</div>
+<div class="lg-row" id="lg-r319"><span class="lg-n">319</span>DEBUG [load] schema check ok for partition 385</div>
+<div class="lg-row" id="lg-r320"><span class="lg-n">320</span>DEBUG [load] schema check ok for partition 442</div>
+<div class="lg-row" id="lg-r321"><span class="lg-n">321</span>INFO [load] processed batch 335 rows=58121</div>
+<div class="lg-row" id="lg-r322"><span class="lg-n">322</span>INFO [load] committed offset 15</div>
+<div class="lg-row" id="lg-r323"><span class="lg-n">323</span>DEBUG [load] schema check ok for partition 886</div>
+<div class="lg-row" id="lg-r324"><span class="lg-n">324</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r325"><span class="lg-n">325</span>INFO [load] processed batch 585 rows=60063</div>
+<div class="lg-row" id="lg-r326"><span class="lg-n">326</span>INFO [load] partition 787 written rows=42803</div>
+<div class="lg-row" id="lg-r327"><span class="lg-n">327</span>DEBUG [metrics] gc pause 3303ms</div>
+<div class="lg-row" id="lg-r328"><span class="lg-n">328</span>INFO [load] processed batch 436 rows=18151</div>
+<div class="lg-row" id="lg-r329"><span class="lg-n">329</span>WARN [load] slow partition 265 took 3592ms</div>
+<div class="lg-row" id="lg-r330"><span class="lg-n">330</span>DEBUG [load] schema check ok for partition 803</div>
+<div class="lg-row" id="lg-r331"><span class="lg-n">331</span>INFO [load] committed offset 789</div>
+<div class="lg-row" id="lg-r332"><span class="lg-n">332</span>INFO [load] partition 56 written rows=15208</div>
+<div class="lg-row" id="lg-r333"><span class="lg-n">333</span>WARN [load] slow partition 619 took 1426ms</div>
+<div class="lg-row" id="lg-r334"><span class="lg-n">334</span>DEBUG [metrics] gc pause 42ms</div>
+<div class="lg-row" id="lg-r335"><span class="lg-n">335</span>DEBUG [load] schema check ok for partition 165</div>
+<div class="lg-row" id="lg-r336"><span class="lg-n">336</span>INFO [load] committed offset 156</div>
+<div class="lg-row" id="lg-r337"><span class="lg-n">337</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r338"><span class="lg-n">338</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r339"><span class="lg-n">339</span>WARN [load] slow partition 628 took 1603ms</div>
+<div class="lg-row" id="lg-r340"><span class="lg-n">340</span>INFO [load] processed batch 107 rows=11363</div>
+<div class="lg-row" id="lg-r341"><span class="lg-n">341</span>INFO [load] partition 727 written rows=14096</div>
+<div class="lg-row" id="lg-r342"><span class="lg-n">342</span>WARN [load] slow partition 933 took 3344ms</div>
+<div class="lg-row" id="lg-r343"><span class="lg-n">343</span>INFO [load] partition 547 written rows=68773</div>
+<div class="lg-row" id="lg-r344"><span class="lg-n">344</span>DEBUG [load] schema check ok for partition 62</div>
+<div class="lg-row" id="lg-r345"><span class="lg-n">345</span>INFO [load] processed batch 111 rows=63204</div>
+<div class="lg-row" id="lg-r346"><span class="lg-n">346</span>DEBUG [load] schema check ok for partition 493</div>
+<div class="lg-row" id="lg-r347"><span class="lg-n">347</span>INFO [load] committed offset 201</div>
+<div class="lg-row" id="lg-r348"><span class="lg-n">348</span>WARN [load] slow partition 455 took 3818ms</div>
+<div class="lg-row" id="lg-r349"><span class="lg-n">349</span>INFO [load] partition 457 written rows=18682</div>
+<div class="lg-row" id="lg-r350"><span class="lg-n">350</span>DEBUG [load] schema check ok for partition 812</div>
+<div class="lg-row" id="lg-r351"><span class="lg-n">351</span>INFO [load] committed offset 654</div>
+<div class="lg-row" id="lg-r352"><span class="lg-n">352</span>INFO [load] committed offset 748</div>
+<div class="lg-row" id="lg-r353"><span class="lg-n">353</span>INFO [load] committed offset 55</div>
+<div class="lg-row" id="lg-r354"><span class="lg-n">354</span>INFO [load] partition 235 written rows=63747</div>
+<div class="lg-row" id="lg-r355"><span class="lg-n">355</span>DEBUG [metrics] gc pause 2857ms</div>
+<div class="lg-row" id="lg-r356"><span class="lg-n">356</span>DEBUG [load] schema check ok for partition 888</div>
+<div class="lg-row" id="lg-r357"><span class="lg-n">357</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r358"><span class="lg-n">358</span>INFO [load] committed offset 378</div>
+<div class="lg-row" id="lg-r359"><span class="lg-n">359</span>INFO [load] committed offset 318</div>
+<div class="lg-row" id="lg-r360"><span class="lg-n">360</span>DEBUG [metrics] gc pause 3603ms</div>
+<div class="lg-row" id="lg-r361"><span class="lg-n">361</span>INFO [load] partition 371 written rows=36173</div>
+<div class="lg-row" id="lg-r362"><span class="lg-n">362</span>INFO [load] processed batch 693 rows=57260</div>
+<div class="lg-row" id="lg-r363"><span class="lg-n">363</span>INFO [load] partition 669 written rows=49159</div>
+<div class="lg-row" id="lg-r364"><span class="lg-n">364</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r365"><span class="lg-n">365</span>DEBUG [metrics] gc pause 461ms</div>
+<div class="lg-row" id="lg-r366"><span class="lg-n">366</span>INFO [load] committed offset 968</div>
+<div class="lg-row" id="lg-r367"><span class="lg-n">367</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r368"><span class="lg-n">368</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r369"><span class="lg-n">369</span>DEBUG [load] heartbeat ok lag_ms=3696</div>
+<div class="lg-row" id="lg-r370"><span class="lg-n">370</span>DEBUG [load] schema check ok for partition 783</div>
+<div class="lg-row" id="lg-r371"><span class="lg-n">371</span>INFO [load] partition 661 written rows=85084</div>
+<div class="lg-row" id="lg-r372"><span class="lg-n">372</span>INFO [load] committed offset 502</div>
+<div class="lg-row" id="lg-r373"><span class="lg-n">373</span>DEBUG [metrics] gc pause 2212ms</div>
+<div class="lg-row" id="lg-r374"><span class="lg-n">374</span>DEBUG [load] schema check ok for partition 702</div>
+<div class="lg-row" id="lg-r375"><span class="lg-n">375</span>DEBUG [load] heartbeat ok lag_ms=1453</div>
+<div class="lg-row" id="lg-r376"><span class="lg-n">376</span>INFO [load] processed batch 671 rows=72159</div>
+<div class="lg-row" id="lg-r377"><span class="lg-n">377</span>DEBUG [load] heartbeat ok lag_ms=3946</div>
+<div class="lg-row" id="lg-r378"><span class="lg-n">378</span>DEBUG [metrics] gc pause 1049ms</div>
+<div class="lg-row" id="lg-r379"><span class="lg-n">379</span>WARN [load] slow partition 732 took 801ms</div>
+<div class="lg-row" id="lg-r380"><span class="lg-n">380</span>INFO [load] processed batch 396 rows=80807</div>
+<div class="lg-row" id="lg-r381"><span class="lg-n">381</span>DEBUG [metrics] gc pause 2065ms</div>
+<div class="lg-row" id="lg-r382"><span class="lg-n">382</span>INFO [load] committed offset 274</div>
+<div class="lg-row" id="lg-r383"><span class="lg-n">383</span>DEBUG [metrics] gc pause 3613ms</div>
+<div class="lg-row" id="lg-r384"><span class="lg-n">384</span>INFO [load] partition 13 written rows=5687</div>
+<div class="lg-row" id="lg-r385"><span class="lg-n">385</span>DEBUG [load] heartbeat ok lag_ms=2934</div>
+<div class="lg-row" id="lg-r386"><span class="lg-n">386</span>DEBUG [load] schema check ok for partition 452</div>
+<div class="lg-row" id="lg-r387"><span class="lg-n">387</span>INFO [load] partition 527 written rows=9776</div>
+<div class="lg-row" id="lg-r388"><span class="lg-n">388</span>DEBUG [load] schema check ok for partition 354</div>
+<div class="lg-row" id="lg-r389"><span class="lg-n">389</span>INFO [load] partition 261 written rows=88821</div>
+<div class="lg-row" id="lg-r390"><span class="lg-n">390</span>WARN [load] slow partition 268 took 1756ms</div>
+<div class="lg-row" id="lg-r391"><span class="lg-n">391</span>INFO [load] processed batch 846 rows=70695</div>
+<div class="lg-row" id="lg-r392"><span class="lg-n">392</span>WARN [load] slow partition 705 took 1951ms</div>
+<div class="lg-row" id="lg-r393"><span class="lg-n">393</span>DEBUG [metrics] gc pause 443ms</div>
+<div class="lg-row" id="lg-r394"><span class="lg-n">394</span>INFO [load] processed batch 658 rows=86316</div>
+<div class="lg-row" id="lg-r395"><span class="lg-n">395</span>WARN [load] slow partition 247 took 2445ms</div>
+<div class="lg-row" id="lg-r396"><span class="lg-n">396</span>DEBUG [load] heartbeat ok lag_ms=1874</div>
+<div class="lg-row" id="lg-r397"><span class="lg-n">397</span>INFO [load] partition 896 written rows=71630</div>
+<div class="lg-row" id="lg-r398"><span class="lg-n">398</span>DEBUG [load] schema check ok for partition 824</div>
+<div class="lg-row" id="lg-r399"><span class="lg-n">399</span>DEBUG [load] schema check ok for partition 601</div>
+<div class="lg-row" id="lg-r400"><span class="lg-n">400</span>INFO [load] committed offset 907</div>
+<div class="lg-row" id="lg-r401"><span class="lg-n">401</span>INFO [load] partition 323 written rows=64077</div>
+<div class="lg-row" id="lg-r402"><span class="lg-n">402</span>INFO [load] committed offset 858</div>
+<div class="lg-row" id="lg-r403"><span class="lg-n">403</span>INFO [load] partition 860 written rows=59905</div>
+<div class="lg-row" id="lg-r404"><span class="lg-n">404</span>INFO [load] committed offset 260</div>
+<div class="lg-row" id="lg-r405"><span class="lg-n">405</span>INFO [load] processed batch 830 rows=12736</div>
+<div class="lg-row" id="lg-r406"><span class="lg-n">406</span>DEBUG [load] schema check ok for partition 728</div>
+<div class="lg-row" id="lg-r407"><span class="lg-n">407</span>INFO [load] partition 136 written rows=27703</div>
+<div class="lg-row" id="lg-r408"><span class="lg-n">408</span>DEBUG [metrics] gc pause 671ms</div>
+<div class="lg-row" id="lg-r409"><span class="lg-n">409</span>DEBUG [metrics] gc pause 3250ms</div>
+<div class="lg-row" id="lg-r410"><span class="lg-n">410</span>DEBUG [load] heartbeat ok lag_ms=2651</div>
+<div class="lg-row" id="lg-r411"><span class="lg-n">411</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r412"><span class="lg-n">412</span>INFO [load] committed offset 967</div>
+<div class="lg-row" id="lg-r413"><span class="lg-n">413</span>INFO [load] committed offset 530</div>
+<div class="lg-row" id="lg-r414"><span class="lg-n">414</span>INFO [load] processed batch 729 rows=76769</div>
+<div class="lg-row" id="lg-r415"><span class="lg-n">415</span>DEBUG [metrics] gc pause 501ms</div>
+<div class="lg-row" id="lg-r416"><span class="lg-n">416</span>INFO [load] processed batch 836 rows=16331</div>
+<div class="lg-row" id="lg-r417"><span class="lg-n">417</span>INFO [load] committed offset 236</div>
+<div class="lg-row" id="lg-r418"><span class="lg-n">418</span>INFO [load] processed batch 17 rows=9261</div>
+<div class="lg-row" id="lg-r419"><span class="lg-n">419</span>DEBUG [load] schema check ok for partition 473</div>
+<div class="lg-row" id="lg-r420"><span class="lg-n">420</span>DEBUG [load] heartbeat ok lag_ms=2085</div>
+<div class="lg-row" id="lg-r421"><span class="lg-n">421</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r422"><span class="lg-n">422</span>INFO [load] processed batch 561 rows=11959</div>
+<div class="lg-row" id="lg-r423"><span class="lg-n">423</span>INFO [load] partition 194 written rows=49846</div>
+<div class="lg-row" id="lg-r424"><span class="lg-n">424</span>DEBUG [load] heartbeat ok lag_ms=3762</div>
+<div class="lg-row" id="lg-r425"><span class="lg-n">425</span>DEBUG [metrics] gc pause 1190ms</div>
+<div class="lg-row" id="lg-r426"><span class="lg-n">426</span>WARN [load] slow partition 666 took 2631ms</div>
+<div class="lg-row" id="lg-r427"><span class="lg-n">427</span>DEBUG [load] heartbeat ok lag_ms=3097</div>
+<div class="lg-row" id="lg-r428"><span class="lg-n">428</span>INFO [load] processed batch 806 rows=64253</div>
+<div class="lg-row" id="lg-r429"><span class="lg-n">429</span>DEBUG [load] schema check ok for partition 802</div>
+<div class="lg-row" id="lg-r430"><span class="lg-n">430</span>INFO [load] committed offset 200</div>
+<div class="lg-row" id="lg-r431"><span class="lg-n">431</span>DEBUG [load] schema check ok for partition 888</div>
+<div class="lg-row" id="lg-r432"><span class="lg-n">432</span>DEBUG [load] heartbeat ok lag_ms=818</div>
+<div class="lg-row" id="lg-r433"><span class="lg-n">433</span>INFO [load] processed batch 469 rows=53989</div>
+<div class="lg-row" id="lg-r434"><span class="lg-n">434</span>INFO [load] committed offset 4</div>
+<div class="lg-row" id="lg-r435"><span class="lg-n">435</span>INFO [load] partition 967 written rows=44178</div>
+<div class="lg-row" id="lg-r436"><span class="lg-n">436</span>DEBUG [load] schema check ok for partition 449</div>
+<div class="lg-row" id="lg-r437"><span class="lg-n">437</span>INFO [load] processed batch 925 rows=7039</div>
+<div class="lg-row" id="lg-r438"><span class="lg-n">438</span>DEBUG [load] schema check ok for partition 996</div>
+<div class="lg-row" id="lg-r439"><span class="lg-n">439</span>DEBUG [load] schema check ok for partition 276</div>
+<div class="lg-row" id="lg-r440"><span class="lg-n">440</span>INFO [load] processed batch 927 rows=85843</div>
+<div class="lg-row" id="lg-r441"><span class="lg-n">441</span>WARN [load] slow partition 307 took 2908ms</div>
+<div class="lg-row" id="lg-r442"><span class="lg-n">442</span>DEBUG [load] heartbeat ok lag_ms=1160</div>
+<div class="lg-row" id="lg-r443"><span class="lg-n">443</span>INFO [load] processed batch 828 rows=59591</div>
+<div class="lg-row" id="lg-r444"><span class="lg-n">444</span>WARN [load] slow partition 103 took 2520ms</div>
+<div class="lg-row" id="lg-r445"><span class="lg-n">445</span>INFO [load] partition 791 written rows=82082</div>
+<div class="lg-row" id="lg-r446"><span class="lg-n">446</span>INFO [load] processed batch 536 rows=81632</div>
+<div class="lg-row" id="lg-r447"><span class="lg-n">447</span>WARN [load] slow partition 792 took 3118ms</div>
+<div class="lg-row" id="lg-r448"><span class="lg-n">448</span>DEBUG [metrics] gc pause 2250ms</div>
+<div class="lg-row" id="lg-r449"><span class="lg-n">449</span>DEBUG [metrics] gc pause 581ms</div>
+<div class="lg-row" id="lg-r450"><span class="lg-n">450</span>DEBUG [load] schema check ok for partition 548</div>
+<div class="lg-row" id="lg-r451"><span class="lg-n">451</span>DEBUG [load] schema check ok for partition 164</div>
+<div class="lg-row" id="lg-r452"><span class="lg-n">452</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r453"><span class="lg-n">453</span>DEBUG [metrics] gc pause 2290ms</div>
+<div class="lg-row" id="lg-r454"><span class="lg-n">454</span>DEBUG [load] heartbeat ok lag_ms=2798</div>
+<div class="lg-row" id="lg-r455"><span class="lg-n">455</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r456"><span class="lg-n">456</span>WARN [load] slow partition 32 took 3293ms</div>
+<div class="lg-row" id="lg-r457"><span class="lg-n">457</span>DEBUG [load] schema check ok for partition 185</div>
+<div class="lg-row" id="lg-r458"><span class="lg-n">458</span>DEBUG [load] heartbeat ok lag_ms=3678</div>
+<div class="lg-row" id="lg-r459"><span class="lg-n">459</span>DEBUG [load] schema check ok for partition 24</div>
+<div class="lg-row" id="lg-r460"><span class="lg-n">460</span>INFO [load] committed offset 23</div>
+<div class="lg-row" id="lg-r461"><span class="lg-n">461</span>DEBUG [load] schema check ok for partition 903</div>
+<div class="lg-row" id="lg-r462"><span class="lg-n">462</span>INFO [load] committed offset 390</div>
+<div class="lg-row" id="lg-r463"><span class="lg-n">463</span>DEBUG [load] heartbeat ok lag_ms=3122</div>
+<div class="lg-row" id="lg-r464"><span class="lg-n">464</span>WARN [load] slow partition 957 took 3858ms</div>
+<div class="lg-row" id="lg-r465"><span class="lg-n">465</span>DEBUG [load] heartbeat ok lag_ms=1484</div>
+<div class="lg-row" id="lg-r466"><span class="lg-n">466</span>WARN [load] slow partition 523 took 3984ms</div>
+<div class="lg-row" id="lg-r467"><span class="lg-n">467</span>DEBUG [load] heartbeat ok lag_ms=1876</div>
+<div class="lg-row" id="lg-r468"><span class="lg-n">468</span>INFO [load] partition 724 written rows=12824</div>
+<div class="lg-row" id="lg-r469"><span class="lg-n">469</span>INFO [load] committed offset 500</div>
+<div class="lg-row" id="lg-r470"><span class="lg-n">470</span>INFO [load] committed offset 803</div>
+<div class="lg-row" id="lg-r471"><span class="lg-n">471</span>INFO [load] committed offset 288</div>
+<div class="lg-row" id="lg-r472"><span class="lg-n">472</span>DEBUG [load] schema check ok for partition 963</div>
+<div class="lg-row" id="lg-r473"><span class="lg-n">473</span>INFO [load] partition 182 written rows=22327</div>
+<div class="lg-row" id="lg-r474"><span class="lg-n">474</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r475"><span class="lg-n">475</span>DEBUG [load] heartbeat ok lag_ms=3327</div>
+<div class="lg-row" id="lg-r476"><span class="lg-n">476</span>INFO [load] partition 739 written rows=49030</div>
+<div class="lg-row" id="lg-r477"><span class="lg-n">477</span>INFO [load] committed offset 108</div>
+<div class="lg-row" id="lg-r478"><span class="lg-n">478</span>INFO [load] partition 382 written rows=64714</div>
+<div class="lg-row" id="lg-r479"><span class="lg-n">479</span>INFO [load] processed batch 327 rows=58031</div>
+<div class="lg-row" id="lg-r480"><span class="lg-n">480</span>INFO [load] committed offset 3</div>
+<div class="lg-row" id="lg-r481"><span class="lg-n">481</span>INFO [load] committed offset 865</div>
+<div class="lg-row" id="lg-r482"><span class="lg-n">482</span>INFO [load] processed batch 728 rows=76303</div>
+<div class="lg-row" id="lg-r483"><span class="lg-n">483</span>INFO [load] processed batch 65 rows=83853</div>
+<div class="lg-row" id="lg-r484"><span class="lg-n">484</span>DEBUG [metrics] gc pause 1684ms</div>
+<div class="lg-row" id="lg-r485"><span class="lg-n">485</span>INFO [load] partition 974 written rows=7925</div>
+<div class="lg-row" id="lg-r486"><span class="lg-n">486</span>INFO [load] committed offset 217</div>
+<div class="lg-row" id="lg-r487"><span class="lg-n">487</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r488"><span class="lg-n">488</span>WARN [load] slow partition 909 took 25ms</div>
+<div class="lg-row" id="lg-r489"><span class="lg-n">489</span>INFO [load] processed batch 92 rows=64632</div>
+<div class="lg-row" id="lg-r490"><span class="lg-n">490</span>INFO [load] committed offset 165</div>
+<div class="lg-row" id="lg-r491"><span class="lg-n">491</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r492"><span class="lg-n">492</span>DEBUG [load] schema check ok for partition 75</div>
+<div class="lg-row" id="lg-r493"><span class="lg-n">493</span>WARN [load] slow partition 7 took 274ms</div>
+<div class="lg-row" id="lg-r494"><span class="lg-n">494</span>INFO [load] processed batch 806 rows=47062</div>
+<div class="lg-row" id="lg-r495"><span class="lg-n">495</span>INFO [load] processed batch 94 rows=16226</div>
+<div class="lg-row" id="lg-r496"><span class="lg-n">496</span>WARN [load] slow partition 999 took 2505ms</div>
+<div class="lg-row" id="lg-r497"><span class="lg-n">497</span>INFO [load] committed offset 865</div>
+<div class="lg-row" id="lg-r498"><span class="lg-n">498</span>DEBUG [load] heartbeat ok lag_ms=357</div>
+<div class="lg-row" id="lg-r499"><span class="lg-n">499</span>WARN [load] slow partition 191 took 336ms</div>
+<div class="lg-row" id="lg-r500"><span class="lg-n">500</span>INFO [load] processed batch 762 rows=48543</div>
+<div class="lg-row" id="lg-r501"><span class="lg-n">501</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r502"><span class="lg-n">502</span>DEBUG [metrics] gc pause 1898ms</div>
+<div class="lg-row" id="lg-r503"><span class="lg-n">503</span>DEBUG [load] heartbeat ok lag_ms=2436</div>
+<div class="lg-row" id="lg-r504"><span class="lg-n">504</span>WARN [load] slow partition 697 took 23ms</div>
+<div class="lg-row" id="lg-r505"><span class="lg-n">505</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r506"><span class="lg-n">506</span>INFO [load] partition 576 written rows=43890</div>
+<div class="lg-row" id="lg-r507"><span class="lg-n">507</span>INFO [load] partition 233 written rows=85654</div>
+<div class="lg-row" id="lg-r508"><span class="lg-n">508</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r509"><span class="lg-n">509</span>DEBUG [metrics] gc pause 1416ms</div>
+<div class="lg-row" id="lg-r510"><span class="lg-n">510</span>INFO [load] committed offset 610</div>
+<div class="lg-row" id="lg-r511"><span class="lg-n">511</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r512"><span class="lg-n">512</span>DEBUG [load] heartbeat ok lag_ms=3253</div>
+<div class="lg-row" id="lg-r513"><span class="lg-n">513</span>INFO [load] committed offset 486</div>
+<div class="lg-row" id="lg-r514"><span class="lg-n">514</span>INFO [load] partition 831 written rows=71571</div>
+<div class="lg-row" id="lg-r515"><span class="lg-n">515</span>DEBUG [metrics] gc pause 150ms</div>
+<div class="lg-row" id="lg-r516"><span class="lg-n">516</span>INFO [load] partition 341 written rows=6951</div>
+<div class="lg-row" id="lg-r517"><span class="lg-n">517</span>WARN [load] slow partition 794 took 2724ms</div>
+<div class="lg-row" id="lg-r518"><span class="lg-n">518</span>DEBUG [load] schema check ok for partition 228</div>
+<div class="lg-row" id="lg-r519"><span class="lg-n">519</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r520"><span class="lg-n">520</span>WARN [load] slow partition 449 took 2151ms</div>
+<div class="lg-row" id="lg-r521"><span class="lg-n">521</span>DEBUG [metrics] gc pause 1728ms</div>
+<div class="lg-row" id="lg-r522"><span class="lg-n">522</span>INFO [load] processed batch 416 rows=36783</div>
+<div class="lg-row" id="lg-r523"><span class="lg-n">523</span>DEBUG [load] schema check ok for partition 40</div>
+<div class="lg-row" id="lg-r524"><span class="lg-n">524</span>DEBUG [metrics] gc pause 902ms</div>
+<div class="lg-row" id="lg-r525"><span class="lg-n">525</span>INFO [load] partition 913 written rows=40265</div>
+<div class="lg-row" id="lg-r526"><span class="lg-n">526</span>DEBUG [metrics] gc pause 3968ms</div>
+<div class="lg-row" id="lg-r527"><span class="lg-n">527</span>INFO [load] committed offset 326</div>
+<div class="lg-row" id="lg-r528"><span class="lg-n">528</span>INFO [load] partition 416 written rows=19074</div>
+<div class="lg-row" id="lg-r529"><span class="lg-n">529</span>INFO [load] processed batch 339 rows=44777</div>
+<div class="lg-row" id="lg-r530"><span class="lg-n">530</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r531"><span class="lg-n">531</span>INFO [load] partition 722 written rows=7569</div>
+<div class="lg-row" id="lg-r532"><span class="lg-n">532</span>WARN [load] slow partition 460 took 1379ms</div>
+<div class="lg-row" id="lg-r533"><span class="lg-n">533</span>WARN [load] slow partition 82 took 3940ms</div>
+<div class="lg-row" id="lg-r534"><span class="lg-n">534</span>DEBUG [load] schema check ok for partition 164</div>
+<div class="lg-row" id="lg-r535"><span class="lg-n">535</span>INFO [load] committed offset 747</div>
+<div class="lg-row" id="lg-r536"><span class="lg-n">536</span>INFO [load] processed batch 554 rows=44687</div>
+<div class="lg-row" id="lg-r537"><span class="lg-n">537</span>WARN [load] slow partition 110 took 2025ms</div>
+<div class="lg-row" id="lg-r538"><span class="lg-n">538</span>INFO [load] partition 749 written rows=4611</div>
+<div class="lg-row" id="lg-r539"><span class="lg-n">539</span>DEBUG [load] heartbeat ok lag_ms=413</div>
+<div class="lg-row" id="lg-r540"><span class="lg-n">540</span>DEBUG [load] heartbeat ok lag_ms=3195</div>
+<div class="lg-row" id="lg-r541"><span class="lg-n">541</span>DEBUG [load] schema check ok for partition 98</div>
+<div class="lg-row" id="lg-r542"><span class="lg-n">542</span>INFO [load] processed batch 146 rows=44061</div>
+<div class="lg-row" id="lg-r543"><span class="lg-n">543</span>INFO [load] partition 722 written rows=59351</div>
+<div class="lg-row" id="lg-r544"><span class="lg-n">544</span>DEBUG [load] schema check ok for partition 56</div>
+<div class="lg-row" id="lg-r545"><span class="lg-n">545</span>INFO [load] processed batch 416 rows=82393</div>
+<div class="lg-row" id="lg-r546"><span class="lg-n">546</span>DEBUG [metrics] gc pause 2866ms</div>
+<div class="lg-row" id="lg-r547"><span class="lg-n">547</span>DEBUG [load] heartbeat ok lag_ms=7</div>
+<div class="lg-row" id="lg-r548"><span class="lg-n">548</span>DEBUG [load] heartbeat ok lag_ms=751</div>
+<div class="lg-row" id="lg-r549"><span class="lg-n">549</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r550"><span class="lg-n">550</span>WARN [load] slow partition 893 took 48ms</div>
+<div class="lg-row" id="lg-r551"><span class="lg-n">551</span>INFO [load] committed offset 881</div>
+<div class="lg-row" id="lg-r552"><span class="lg-n">552</span>INFO [load] processed batch 81 rows=42878</div>
+<div class="lg-row" id="lg-r553"><span class="lg-n">553</span>WARN [load] slow partition 220 took 3718ms</div>
+<div class="lg-row" id="lg-r554"><span class="lg-n">554</span>WARN [load] slow partition 990 took 2816ms</div>
+<div class="lg-row" id="lg-r555"><span class="lg-n">555</span>INFO [load] partition 451 written rows=84062</div>
+<div class="lg-row" id="lg-r556"><span class="lg-n">556</span>WARN [load] slow partition 33 took 1162ms</div>
+<div class="lg-row" id="lg-r557"><span class="lg-n">557</span>INFO [load] processed batch 979 rows=65528</div>
+<div class="lg-row" id="lg-r558"><span class="lg-n">558</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r559"><span class="lg-n">559</span>INFO [load] committed offset 475</div>
+<div class="lg-row" id="lg-r560"><span class="lg-n">560</span>INFO [load] processed batch 954 rows=47381</div>
+<div class="lg-row" id="lg-r561"><span class="lg-n">561</span>WARN [load] slow partition 660 took 3746ms</div>
+<div class="lg-row" id="lg-r562"><span class="lg-n">562</span>DEBUG [metrics] gc pause 202ms</div>
+<div class="lg-row" id="lg-r563"><span class="lg-n">563</span>INFO [load] processed batch 403 rows=38728</div>
+<div class="lg-row" id="lg-r564"><span class="lg-n">564</span>DEBUG [metrics] gc pause 3170ms</div>
+<div class="lg-row" id="lg-r565"><span class="lg-n">565</span>INFO [load] processed batch 209 rows=76887</div>
+<div class="lg-row" id="lg-r566"><span class="lg-n">566</span>INFO [load] processed batch 285 rows=46640</div>
+<div class="lg-row" id="lg-r567"><span class="lg-n">567</span>INFO [load] processed batch 900 rows=29116</div>
+<div class="lg-row" id="lg-r568"><span class="lg-n">568</span>INFO [load] processed batch 519 rows=81160</div>
+<div class="lg-row" id="lg-r569"><span class="lg-n">569</span>INFO [load] partition 66 written rows=10438</div>
+<div class="lg-row" id="lg-r570"><span class="lg-n">570</span>INFO [load] partition 642 written rows=81403</div>
+<div class="lg-row" id="lg-r571"><span class="lg-n">571</span>DEBUG [load] heartbeat ok lag_ms=2683</div>
+<div class="lg-row" id="lg-r572"><span class="lg-n">572</span>WARN [load] slow partition 902 took 2530ms</div>
+<div class="lg-row" id="lg-r573"><span class="lg-n">573</span>INFO [load] committed offset 983</div>
+<div class="lg-row" id="lg-r574"><span class="lg-n">574</span>WARN [load] slow partition 779 took 3729ms</div>
+<div class="lg-row" id="lg-r575"><span class="lg-n">575</span>WARN [load] slow partition 703 took 1399ms</div>
+<div class="lg-row" id="lg-r576"><span class="lg-n">576</span>INFO [load] committed offset 47</div>
+<div class="lg-row" id="lg-r577"><span class="lg-n">577</span>DEBUG [load] heartbeat ok lag_ms=1674</div>
+<div class="lg-row" id="lg-r578"><span class="lg-n">578</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r579"><span class="lg-n">579</span>INFO [load] processed batch 408 rows=75867</div>
+<div class="lg-row" id="lg-r580"><span class="lg-n">580</span>INFO [load] processed batch 76 rows=72661</div>
+<div class="lg-row" id="lg-r581"><span class="lg-n">581</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r582"><span class="lg-n">582</span>DEBUG [metrics] gc pause 1098ms</div>
+<div class="lg-row" id="lg-r583"><span class="lg-n">583</span>INFO [load] committed offset 734</div>
+<div class="lg-row" id="lg-r584"><span class="lg-n">584</span>DEBUG [metrics] gc pause 1261ms</div>
+<div class="lg-row" id="lg-r585"><span class="lg-n">585</span>WARN [load] slow partition 883 took 89ms</div>
+<div class="lg-row" id="lg-r586"><span class="lg-n">586</span>INFO [load] processed batch 403 rows=65327</div>
+<div class="lg-row" id="lg-r587"><span class="lg-n">587</span>DEBUG [load] schema check ok for partition 777</div>
+<div class="lg-row" id="lg-r588"><span class="lg-n">588</span>WARN [load] slow partition 9 took 663ms</div>
+<div class="lg-row" id="lg-r589"><span class="lg-n">589</span>WARN [load] slow partition 849 took 303ms</div>
+<div class="lg-row" id="lg-r590"><span class="lg-n">590</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r591"><span class="lg-n">591</span>INFO [load] partition 134 written rows=52270</div>
+<div class="lg-row" id="lg-r592"><span class="lg-n">592</span>INFO [load] partition 109 written rows=61211</div>
+<div class="lg-row" id="lg-r593"><span class="lg-n">593</span>INFO [load] partition 189 written rows=77298</div>
+<div class="lg-row" id="lg-r594"><span class="lg-n">594</span>INFO [load] committed offset 678</div>
+<div class="lg-row" id="lg-r595"><span class="lg-n">595</span>INFO [load] committed offset 225</div>
+<div class="lg-row" id="lg-r596"><span class="lg-n">596</span>WARN [load] slow partition 877 took 290ms</div>
+<div class="lg-row" id="lg-r597"><span class="lg-n">597</span>INFO [load] processed batch 755 rows=5187</div>
+<div class="lg-row" id="lg-r598"><span class="lg-n">598</span>INFO [load] processed batch 659 rows=56280</div>
+<div class="lg-row" id="lg-r599"><span class="lg-n">599</span>INFO [load] processed batch 365 rows=33018</div>
+<div class="lg-row" id="lg-r600"><span class="lg-n">600</span>DEBUG [load] schema check ok for partition 523</div>
+<div class="lg-row" id="lg-r601"><span class="lg-n">601</span>INFO [load] processed batch 156 rows=16289</div>
+<div class="lg-row" id="lg-r602"><span class="lg-n">602</span>DEBUG [load] schema check ok for partition 403</div>
+<div class="lg-row" id="lg-r603"><span class="lg-n">603</span>INFO [load] committed offset 632</div>
+<div class="lg-row" id="lg-r604"><span class="lg-n">604</span>WARN [load] slow partition 981 took 1373ms</div>
+<div class="lg-row" id="lg-r605"><span class="lg-n">605</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r606"><span class="lg-n">606</span>INFO [load] committed offset 90</div>
+<div class="lg-row" id="lg-r607"><span class="lg-n">607</span>DEBUG [load] schema check ok for partition 320</div>
+<div class="lg-row" id="lg-r608"><span class="lg-n">608</span>INFO [load] processed batch 237 rows=32492</div>
+<div class="lg-row" id="lg-r609"><span class="lg-n">609</span>INFO [load] committed offset 817</div>
+<div class="lg-row" id="lg-r610"><span class="lg-n">610</span>INFO [load] committed offset 469</div>
+<div class="lg-row" id="lg-r611"><span class="lg-n">611</span>INFO [load] committed offset 80</div>
+<div class="lg-row" id="lg-r612"><span class="lg-n">612</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r613"><span class="lg-n">613</span>INFO [load] committed offset 2</div>
+<div class="lg-row" id="lg-r614"><span class="lg-n">614</span>DEBUG [load] heartbeat ok lag_ms=3453</div>
+<div class="lg-row" id="lg-r615"><span class="lg-n">615</span>INFO [load] committed offset 232</div>
+<div class="lg-row" id="lg-r616"><span class="lg-n">616</span>INFO [load] committed offset 194</div>
+<div class="lg-row" id="lg-r617"><span class="lg-n">617</span>INFO [load] committed offset 102</div>
+<div class="lg-row" id="lg-r618"><span class="lg-n">618</span>INFO [load] committed offset 70</div>
+<div class="lg-row" id="lg-r619"><span class="lg-n">619</span>DEBUG [load] heartbeat ok lag_ms=3731</div>
+<div class="lg-row" id="lg-r620"><span class="lg-n">620</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r621"><span class="lg-n">621</span>WARN [load] slow partition 580 took 1781ms</div>
+<div class="lg-row" id="lg-r622"><span class="lg-n">622</span>DEBUG [load] heartbeat ok lag_ms=2065</div>
+<div class="lg-row" id="lg-r623"><span class="lg-n">623</span>DEBUG [load] schema check ok for partition 217</div>
+<div class="lg-row" id="lg-r624"><span class="lg-n">624</span>WARN [load] slow partition 564 took 339ms</div>
+<div class="lg-row" id="lg-r625"><span class="lg-n">625</span>WARN [load] slow partition 583 took 2832ms</div>
+<div class="lg-row" id="lg-r626"><span class="lg-n">626</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r627"><span class="lg-n">627</span>INFO [load] processed batch 726 rows=7598</div>
+<div class="lg-row" id="lg-r628"><span class="lg-n">628</span>WARN [load] slow partition 940 took 1965ms</div>
+<div class="lg-row" id="lg-r629"><span class="lg-n">629</span>DEBUG [metrics] gc pause 1542ms</div>
+<div class="lg-row" id="lg-r630"><span class="lg-n">630</span>INFO [load] committed offset 521</div>
+<div class="lg-row" id="lg-r631"><span class="lg-n">631</span>INFO [load] committed offset 823</div>
+<div class="lg-row" id="lg-r632"><span class="lg-n">632</span>WARN [load] slow partition 985 took 3553ms</div>
+<div class="lg-row" id="lg-r633"><span class="lg-n">633</span>INFO [load] processed batch 674 rows=13579</div>
+<div class="lg-row" id="lg-r634"><span class="lg-n">634</span>INFO [load] committed offset 173</div>
+<div class="lg-row" id="lg-r635"><span class="lg-n">635</span>INFO [load] processed batch 56 rows=24282</div>
+<div class="lg-row" id="lg-r636"><span class="lg-n">636</span>DEBUG [metrics] gc pause 2203ms</div>
+<div class="lg-row" id="lg-r637"><span class="lg-n">637</span>INFO [load] committed offset 641</div>
+<div class="lg-row" id="lg-r638"><span class="lg-n">638</span>INFO [load] committed offset 61</div>
+<div class="lg-row" id="lg-r639"><span class="lg-n">639</span>INFO [load] partition 286 written rows=64868</div>
+<div class="lg-row" id="lg-r640"><span class="lg-n">640</span>DEBUG [metrics] gc pause 3791ms</div>
+<div class="lg-row" id="lg-r641"><span class="lg-n">641</span>DEBUG [load] heartbeat ok lag_ms=3994</div>
+<div class="lg-row" id="lg-r642"><span class="lg-n">642</span>WARN [load] slow partition 592 took 2915ms</div>
+<div class="lg-row" id="lg-r643"><span class="lg-n">643</span>DEBUG [metrics] gc pause 2762ms</div>
+<div class="lg-row" id="lg-r644"><span class="lg-n">644</span>INFO [load] committed offset 754</div>
+<div class="lg-row" id="lg-r645"><span class="lg-n">645</span>INFO [load] processed batch 131 rows=5733</div>
+<div class="lg-row" id="lg-r646"><span class="lg-n">646</span>DEBUG [metrics] gc pause 3843ms</div>
+<div class="lg-row" id="lg-r647"><span class="lg-n">647</span>INFO [load] committed offset 225</div>
+<div class="lg-row" id="lg-r648"><span class="lg-n">648</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+<div class="lg-row" id="lg-r649"><span class="lg-n">649</span>INFO [load] committed offset 713</div>
+<div class="lg-row" id="lg-r650"><span class="lg-n">650</span>WARN [load] slow partition 736 took 174ms</div>
+<div class="lg-row" id="lg-r651"><span class="lg-n">651</span>INFO [load] committed offset 516</div>
+<div class="lg-row" id="lg-r652"><span class="lg-n">652</span>WARN [load] slow partition 908 took 1672ms</div>
+<div class="lg-row lg-hit" id="lg-r653"><span class="lg-n">653</span>ERROR [load] OperationalError: connection to server at &quot;sim-db-02&quot; port 5432 timed out after 30000 ms</div>
+<div class="lg-row lg-bad" id="lg-r654"><span class="lg-n">654</span>ERROR [load] pool exhausted: 200/200 connections in use on sim-db-02</div>
+<div class="lg-row lg-bad" id="lg-r655"><span class="lg-n">655</span>FATAL [load] step failed after 3 retries: OperationalError (checkpoint 3 committed)</div>
+<div class="lg-row" id="lg-r656"><span class="lg-n">656</span>INFO [load] partition 406 written rows=26826</div>
+<div class="lg-row" id="lg-r657"><span class="lg-n">657</span>INFO [load] processed batch 353 rows=78970</div>
+<div class="lg-row" id="lg-r658"><span class="lg-n">658</span>INFO [scheduler] lease renewed for CDR_DAILY_LOAD</div>
+      </div>
+    </div>
+    <div id="lg-hl" class="clip" data-start="0" data-duration="4.8" data-layout-ignore></div>
+    <div id="lg-count" class="clip" data-start="0" data-duration="4.8"><span id="lg-num">0</span><small>lines of logs.</small></div>
+    <div id="lg-cause" class="clip" data-start="0" data-duration="4.8"><span>The</span> <span>cause</span> <span>is</span> <span>on</span> <span>line</span> <span class="lg-amber">653.</span></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#lg-view", { opacity: 0 }, { opacity: 1, duration: 0.25, ease: "power2.out" }, 0);
+    tl.fromTo("#lg-count", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.18, ease: "power4.out" }, 0.1);
+    // the log races past while the counter climbs with it: the old way, 658 lines at 3 a.m.
+    const n = { v: 0 };
+    tl.fromTo("#lg-scroll", { y: 0 }, { y: -21685.0, duration: 2.3, ease: "power3.inOut" }, 0.2);
+    tl.fromTo(n, { v: 0 }, { v: 658, duration: 2.3, ease: "power3.inOut", onUpdate: () => {
+      document.getElementById("lg-num").textContent = Math.round(n.v);
+    } }, 0.2);
+    tl.fromTo("#lg-hl", { opacity: 0, scaleX: 0.2 }, { opacity: 1, scaleX: 1, duration: 0.45, ease: "expo.out", transformOrigin: "0% 50%" }, 2.55);
+    tl.fromTo("#lg-r653", { color: "#6e6e76" }, { color: "#ffffff", duration: 0.3 }, 2.55);
+    tl.fromTo(["#lg-r654", "#lg-r655"], { color: "#6e6e76" }, { color: "#ff8a8a", duration: 0.3 }, 2.7);
+    tl.to("#lg-count", { opacity: 0, filter: "blur(8px)", duration: 0.18, ease: "power3.in" }, 2.45);
+    tl.fromTo("#lg-cause span", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.15, stagger: 0.07, ease: "power4.out" }, 2.62);
+    // hand-off: only line 653 survives into the next world
+    tl.to(["#lg-view", "#lg-cause"], { opacity: 0, filter: "blur(6px)", duration: 0.25, ease: "power3.in" }, 4.5);
+    window.__timelines["logs"] = tl;
+  </script>
+</template>

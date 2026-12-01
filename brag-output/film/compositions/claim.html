@@ -1,0 +1,20 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; background: #ffffff; overflow: hidden; font-family: Geist; color: #0b0b0c; }
+    #cl-a { position: absolute; left: 150px; top: 330px; font: 700 168px/1 Geist; letter-spacing: -0.05em; }
+    #cl-b { position: absolute; left: 150px; top: 510px; font: 700 168px/1.08 Geist; letter-spacing: -0.05em; }
+    #cl-a span, #cl-b span { display: inline-block; }
+    #cl-b span { background: linear-gradient(90deg, #ff7a1a, #ff4fa3 30%, #b65cff 55%, #5b8cff 80%, #2fd6ff);
+      -webkit-background-clip: text; background-clip: text; color: transparent; padding-bottom: 8px; }
+  </style>
+  <div id="root" data-composition-id="claim" data-width="1920" data-height="1080">
+    <div id="cl-a" class="clip" data-start="0" data-duration="2.4"><span>Run</span> <span>the</span> <span>whole</span> <span>factory</span></div>
+    <div id="cl-b" class="clip" data-start="0" data-duration="2.4"><span>by voice.</span></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#cl-a span", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.15, stagger: 0.07, ease: "power4.out" }, 0.04);
+    tl.fromTo("#cl-b span", { opacity: 0, filter: "blur(10px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.2, ease: "power4.out" }, 0.38);
+    window.__timelines["claim"] = tl;
+  </script>
+</template>

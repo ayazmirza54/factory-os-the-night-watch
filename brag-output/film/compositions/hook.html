@@ -1,0 +1,30 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; background: #0c0c0e; overflow: hidden; font-family: Geist; color: #f4f4f5; }
+    #hook-moon { position: absolute; left: -260px; top: -320px; width: 1500px; height: 1500px;
+      background: radial-gradient(closest-side, rgba(255,178,26,.11), rgba(255,178,26,0)); }
+    #hook-time { position: absolute; left: 140px; top: 150px; font: 700 360px/0.9 Geist; letter-spacing: -0.05em;
+      font-variant-numeric: tabular-nums; }
+    #hook-fail { position: absolute; left: 158px; top: 560px; font: 600 76px/1.1 Geist; letter-spacing: -0.03em; }
+    #hook-fail b { font: 500 70px GeistMono; letter-spacing: -0.04em; }
+    #hook-call { position: absolute; left: 158px; top: 664px; font: 600 76px/1.1 Geist; letter-spacing: -0.03em; color: #ffb21a; }
+    #hook-call span, #hook-fatal span { display: inline-block; }
+    #hook-fatal { position: absolute; left: 160px; top: 836px; font: 400 30px GeistMono; color: #ff6b6b; letter-spacing: -0.01em; }
+  </style>
+  <div id="root" data-composition-id="hook" data-width="1920" data-height="1080">
+    <div id="hook-moon" class="clip" data-start="0" data-duration="4.8" data-layout-ignore></div>
+    <div id="hook-time" class="clip" data-start="0" data-duration="4.8">03:07</div>
+    <div id="hook-fail" class="clip" data-start="0" data-duration="4.8"><b>CDR_DAILY_LOAD</b> failed.</div>
+    <div id="hook-call" class="clip" data-start="0" data-duration="4.8"><span>You're</span> <span>on</span> <span>call.</span></div>
+    <div id="hook-fatal" class="clip" data-start="0" data-duration="4.8"><span>●&nbsp;FATAL [load] step failed after 3 retries: OperationalError</span></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    // frame 0 is the thumbnail: the time and the failure are already there
+    tl.fromTo("#hook-call span", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.15, stagger: 0.07, ease: "power4.out" }, 1.2);
+    tl.fromTo("#hook-fatal span", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: 0.5, ease: "expo.out" }, 2.4);
+    // leave: everything blurs out together into the log world on the same night ground
+    tl.to(["#hook-time", "#hook-fail", "#hook-call", "#hook-fatal"], { opacity: 0, filter: "blur(10px)", duration: 0.28, ease: "power3.in" }, 4.48);
+    window.__timelines["hook"] = tl;
+  </script>
+</template>

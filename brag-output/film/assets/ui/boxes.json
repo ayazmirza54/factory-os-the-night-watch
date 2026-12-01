@@ -1,0 +1,86 @@
+{
+  "cq-card-gate": {
+    "x": 336,
+    "y": 122,
+    "width": 844,
+    "height": 305
+  },
+  "cq-audit": {
+    "x": 1204,
+    "y": 90,
+    "width": 380,
+    "height": 701
+  },
+  "gate-card": {
+    "x": 752,
+    "y": 728,
+    "width": 416,
+    "height": 352
+  },
+  "line-floor": {
+    "x": 336,
+    "y": 230,
+    "width": 1248,
+    "height": 126
+  },
+  "line-floor-2": {
+    "x": 336,
+    "y": 396,
+    "width": 1248,
+    "height": 126
+  },
+  "line-bay-inbox": {
+    "x": 352,
+    "y": 678,
+    "width": 604,
+    "height": 169
+  },
+  "line-bay-draft": {
+    "x": 352,
+    "y": 626,
+    "width": 604,
+    "height": 222
+  },
+  "line-approve": {
+    "x": 381,
+    "y": 807,
+    "width": 90,
+    "height": 28
+  },
+  "line-bay-draft-sent": {
+    "x": 352,
+    "y": 662,
+    "width": 604,
+    "height": 186
+  },
+  "chat-compose": {
+    "x": 684,
+    "y": 339,
+    "width": 876,
+    "height": 175
+  },
+  "chat-open": {
+    "x": 1425,
+    "y": 535,
+    "width": 135,
+    "height": 32
+  },
+  "chat-triage": {
+    "x": 724,
+    "y": 366,
+    "width": 836,
+    "height": 177
+  },
+  "chat-fix": {
+    "x": 724,
+    "y": 559,
+    "width": 836,
+    "height": 149
+  },
+  "hero": {
+    "x": 336,
+    "y": 213,
+    "width": 1248,
+    "height": 240
+  }
+}
