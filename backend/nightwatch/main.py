@@ -29,6 +29,7 @@ class HumanDecision(BaseModel):
 class TokenReq(BaseModel):
     mode: str = "gate"  # gate | briefing | resolution
     incident_id: str | None = None
+    lang: str = "en"  # en | hi
 
 
 class ToolReq(BaseModel):
@@ -188,8 +189,10 @@ def push_subscribe(sub: dict):
 def voice_token(req: TokenReq):
     if req.mode not in voice.SESSION_CAP_S:
         raise HTTPException(422, "mode must be gate, briefing or resolution")
+    if req.lang not in voice.LANGS:
+        raise HTTPException(422, "lang must be en or hi")
     try:
-        return voice.mint_token(nw, req.mode, req.incident_id)
+        return voice.mint_token(nw, req.mode, req.incident_id, req.lang)
     except KeyError:
         raise HTTPException(404, "no such incident")
     except ValueError as e:

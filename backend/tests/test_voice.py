@@ -176,3 +176,16 @@ def test_search_web_allowed_in_resolution(nw, monkeypatch):
     monkeypatch.setattr(voice.llm, "web_search", lambda m, q: ("ok", []))
     s = open_session(nw, None, mode="resolution")
     assert voice.run_tool(nw, s, "search_web", {"query": "redshift connection limit exceeded"}, "")["answer"] == "ok"
+
+
+def test_voice_language_follows_the_ui_choice():
+    sys_text = lambda lang: voice.live_config("briefing", {}, lang).system_instruction
+    assert "Speak English only" in sys_text("en") and "Speak Hindi" not in sys_text("en")
+    assert "Speak Hindi" in sys_text("hi") and "Speak English only" not in sys_text("hi")
+    assert sys_text("en") == voice.live_config("briefing", {}).system_instruction  # English is the default
+
+
+def test_token_rejects_unknown_language():
+    from fastapi.testclient import TestClient
+    from nightwatch import main
+    assert TestClient(main.app).post("/api/voice/token", json={"mode": "briefing", "lang": "fr"}).status_code == 422
