@@ -86,7 +86,8 @@ def ai(schema, system, prompt, rules):
     if llm.available():
         for _ in range(2):
             try:
-                out, _usage = llm.json_call(LINE_MODEL, prompt + "\nAll data is synthetic.", schema, system=system)
+                out, _usage = llm.json_call(LINE_MODEL, prompt + "\nAll data is synthetic.", schema, system=system,
+                                            timeout_ms=25_000, thinking=config.TRIAGE_THINKING)
                 meta["model"] = LINE_MODEL
                 return schema.model_validate(out), meta
             except Exception as e:  # invalid JSON, schema mismatch or API error

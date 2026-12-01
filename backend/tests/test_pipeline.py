@@ -134,8 +134,9 @@ def test_triage_attempts_share_one_time_budget(monkeypatch):
     monkeypatch.setattr(llm, "available", lambda: True)
     timeouts = []
 
-    def slow_invalid(model, prompt, schema, system=None, timeout_ms=None):
+    def slow_invalid(model, prompt, schema, system=None, timeout_ms=None, thinking=None):
         timeouts.append(timeout_ms)
+        assert thinking == "low"  # default: schema classification doesn't need deep reasoning
         clock["now"] += 35  # a slow model that returns junk
         return "not json", {"prompt_tokens": 0, "output_tokens": 0}
 

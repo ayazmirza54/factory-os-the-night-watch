@@ -19,7 +19,8 @@ def client():
     return _client
 
 
-def json_call(model: str, prompt: str, schema, system: str | None = None, timeout_ms: int | None = None):
+def json_call(model: str, prompt: str, schema, system: str | None = None, timeout_ms: int | None = None,
+              thinking: str | None = None):
     """Returns (parsed_or_raw_text, usage). `schema` may be a Pydantic class or a JSON-schema dict."""
     from google.genai import types
     t0 = time.perf_counter()
@@ -27,7 +28,8 @@ def json_call(model: str, prompt: str, schema, system: str | None = None, timeou
         model=model, contents=prompt,
         config=types.GenerateContentConfig(system_instruction=system, response_mime_type="application/json",
                                            response_schema=schema, temperature=0,
-                                           http_options=types.HttpOptions(timeout=timeout_ms) if timeout_ms else None))
+                                           http_options=types.HttpOptions(timeout=timeout_ms) if timeout_ms else None,
+                                           thinking_config=types.ThinkingConfig(thinking_level=thinking.upper()) if thinking else None))
     u = r.usage_metadata
     usage = {"latency_ms": (time.perf_counter() - t0) * 1000,
              "prompt_tokens": (u.prompt_token_count or 0) if u else 0,
