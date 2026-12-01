@@ -66,6 +66,7 @@ check is a guard against the *model* acting alone, not against a malicious opera
 
 | Path | What |
 | --- | --- |
+| `/line` Office Line | Stations 1-6 from the explainer video (inbox, drafting, minutes, invoices, code, test gate), each with its own deterministic gate; station 7 links to the Control Room |
 | `/` Control Room | "THE OFFICE LINE · 09:00", live p50 triage badge, RED/YELLOW/TEAL/GREEN queue, audit timeline, demo triggers |
 | `/gate`, `/gate/NW-xxxx` | Mobile Gate: push opt-in, voice session (barge-in, push-to-talk, 3-min cap), Approve/Hold/Escalate fallback |
 | `/briefing` | 09:00 briefing pack + spoken briefing with follow-up questions (read-only tools) |
@@ -77,7 +78,7 @@ check is a guard against the *model* acting alone, not against a malicious opera
 pip install -r requirements-dev.txt && npm install
 cp .env.example .env            # add GEMINI_API_KEY to use Gemini; without it triage falls back to a labelled keyword baseline
 make seed                       # data/: 11 jobs + runbooks, 36 incidents (8 hard, INC-031..036 = AWS/Ab Initio), voice script, baseline template
-make test                       # 56 tests: every gate branch, evidence check, action map, confirm phrases, voice tools, audit chain
+make test                       # 68 tests: every Office Line gate, every gate branch, evidence check, action map, confirm phrases, voice tools, audit chain
 make eval                       # 30-incident triage eval -> data/eval_results.json (Metrics page reads it)
 make calibrate                  # eval + isotonic fit into config/calibration.json if ECE > 0.1
 make voice-eval                 # 30 utterances through real Live sessions -> data/voice_eval_results.json

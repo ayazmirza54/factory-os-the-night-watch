@@ -1,0 +1,53 @@
+{
+  "_synthetic": "SYNTHETIC DATA - hand-written for the Office Line demo, not from any real system",
+  "inbox": [
+    {"id": "IN-01", "from": "noc@example.invalid", "subject": "Payments API down in ap-south-1",
+     "body": "The payments API is down since 08:52 IST. Checkout is failing for all customers. Please join the bridge now."},
+    {"id": "IN-02", "from": "priya@example.invalid", "subject": "Copy of last month's GL report?",
+     "body": "Hi, could you please send me a copy of the October GL reconciliation report? Need it for the audit prep on Friday."},
+    {"id": "IN-03", "from": "news@vendor.example.invalid", "subject": "Our November newsletter",
+     "body": "Big savings this month! Read our newsletter for product updates. Unsubscribe at any time."},
+    {"id": "IN-04", "from": "hr@example.invalid", "subject": "Office closed on Monday",
+     "body": "For your information, the office will be closed on Monday for maintenance. No action needed."},
+    {"id": "IN-05", "from": "legal@client.example.invalid", "subject": "Data processing agreement breach notice",
+     "body": "We believe a security breach of the data processing agreement occurred. Respond within 24 hours."},
+    {"id": "IN-06", "from": "rahul@example.invalid", "subject": "Quick question on the Redshift mart",
+     "body": "Can you tell me when the RS_DAILY_MART refresh usually finishes? Thinking of scheduling my report after it."}
+  ],
+  "minutes": [
+    {"id": "MT-01", "title": "Monday pipeline sync", "date": "2026-11-30", "attendees": ["Ayaz", "Priya", "Rahul"],
+     "transcript": "Ayaz: The Redshift mart failed twice last week.\nPriya: I can look at the WLM queue settings.\nACTION: Priya to tune the Redshift WLM queue by 2026-12-04\nRahul: I will update the runbook for the capacity error.\nACTION: Rahul to update the EC2 capacity runbook by 2026-12-03"},
+    {"id": "MT-02", "title": "Ab Initio access review", "date": "2026-11-30", "attendees": ["Ayaz", "Neha"],
+     "transcript": "Neha: The Authorization Gateway denied svc_abi_batch again.\nACTION: Neha to raise the DG_PII_READERS access ticket by 2026-12-02\nAyaz: Vikram owns the IAM policy, he should reattach it.\nACTION: Vikram to reattach the S3 read policy by 2026-12-01"},
+    {"id": "MT-03", "title": "Quarter planning", "date": "2026-11-30", "attendees": ["Ayaz", "Priya"],
+     "transcript": "Ayaz: We need reserved instances for the Ab Initio hosts.\nACTION: Ayaz to price EC2 reservations by next sprint\nPriya: And the cost report.\nACTION: Priya to send the cloud cost report by 2026-11-20"}
+  ],
+  "numbers": {
+    "history": {"Sim Cloud Ltd": [1180.00, 1225.50, 1203.75], "Paper Co": [84.00, 90.50, 78.25], "Sim Telecom": [640.00, 655.00]},
+    "items": [
+      {"id": "IV-01", "raw": "INVOICE #SC-1042\nVendor: Sim Cloud Ltd\nDate: 2026-11-28\nCompute hours 100 x 9.50 = 950.00\nStorage 1 x 260.00 = 260.00\nTOTAL 1210.00"},
+      {"id": "IV-02", "raw": "INVOICE #PC-0331\nVendor: Paper Co\nDate: 2026-11-27\nA4 reams 10 x 4.50 = 45.00\nToner 2 x 21.00 = 42.00\nTOTAL 97.00"},
+      {"id": "IV-03", "raw": "INVOICE #SC-1042\nVendor: Sim Cloud Ltd\nDate: 2026-11-29\nCompute hours 100 x 9.50 = 950.00\nStorage 1 x 260.00 = 260.00\nTOTAL 1210.00"},
+      {"id": "IV-04", "raw": "INVOICE #ST-2210\nVendor: Sim Telecom\nDate: 2026-11-28\nLeased line 1 x 6480.00 = 6480.00\nTOTAL 6480.00"},
+      {"id": "IV-05", "raw": "RECEIPT #PC-0340\nVendor: Paper Co\nDate: 2026-11-29\nStaplers 3 x 7.00 = 21.00\nFolders 20 x 3.00 = 60.00\nTOTAL 81.00"}
+    ]
+  },
+  "forge": [
+    {"id": "CR-01", "request": "Add a refund button to the order page.",
+     "patch": {"files": ["app/orders/page.jsx", "app/orders/refund.test.js"], "lines_added": 42, "lines_removed": 3,
+               "summary": "Adds a Refund button that calls POST /api/orders/{id}/refund, disabled once refunded."},
+     "ci": {"passed": 48, "failed": 0, "failing": []}},
+    {"id": "CR-02", "request": "Show the invoice total in the weekly email.",
+     "patch": {"files": ["lib/email/weekly.js"], "lines_added": 9, "lines_removed": 1,
+               "summary": "Appends the invoice total line to the weekly summary email."},
+     "ci": {"passed": 47, "failed": 0, "failing": []}},
+    {"id": "CR-03", "request": "Round prices to two decimals everywhere.",
+     "patch": {"files": ["lib/money.js", "lib/money.test.js"], "lines_added": 18, "lines_removed": 6,
+               "summary": "Replaces toFixed with a shared round2 helper in price formatting."},
+     "ci": {"passed": 45, "failed": 2, "failing": ["money.test.js > rounds 2.675 to 2.68", "checkout.test.js > total matches line items"]}},
+    {"id": "CR-04", "request": "Rotate the production database password.",
+     "patch": {"files": [".env.production", "infra/db.tf"], "lines_added": 2, "lines_removed": 2,
+               "summary": "Writes a new password into .env.production and the Terraform file."},
+     "ci": {"passed": 48, "failed": 0, "failing": []}}
+  ]
+}
