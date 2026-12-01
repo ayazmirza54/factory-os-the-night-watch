@@ -24,6 +24,13 @@ JOBS = {
     "AML_SCREEN": dict(host="sim-etl-04", db="sim-db-01", feed="wire_txn", steps=["extract", "screen", "alert"]),
 }
 
+# AWS + Ab Initio jobs for the cloud scenarios (INC-031..036). Kept out of JOBS so the original 30 incidents don't change.
+CLOUD_JOBS = {
+    "ABI_GL_LOAD": dict(host="sim-abi-ec2-01", db="sim-rs-01", feed="gl_extract", steps=["provision", "extract", "transform", "copy_to_redshift"]),
+    "RS_DAILY_MART": dict(host="sim-abi-ec2-02", db="sim-rs-01", feed="rs_stage", steps=["extract", "copy", "merge"]),
+    "ABI_CUSTOMER_360": dict(host="sim-abi-ec2-02", db="sim-rs-02", feed="crm_s3", steps=["extract", "authorize", "transform", "publish"]),
+}
+
 CLASSES = ["LATE_UPSTREAM_FILE", "DISK_FULL", "DB_TIMEOUT", "DATA_QUALITY_REJECT", "CODE_OR_CONFIG_BUG", "UNKNOWN"]
 TRUTH = {  # class -> (action, risk, expected gate tier)
     "LATE_UPSTREAM_FILE": ("EXTEND_FILE_WAIT", "LOW", "AUTO"),
@@ -139,7 +146,15 @@ def context_meta(cls, job, j, hard):
     return {"disk_usage_pct": disk, "db_connections": conns, "upstream_arrivals": arrivals, "recent_runs": runs}
 
 
-def runbook(job, j):
+CLOUD_RUNBOOK_ROWS = """| EC2 InsufficientInstanceCapacity | instance type / AZ in the error | Do not retry blindly. Escalate: owner picks another AZ/type or buys a reservation |
+| Redshift connection limit / timeout | connections on the cluster | Rerun from last committed checkpoint (needs approval) |
+| Redshift COPY rejected rows | `stl_load_errors` | Do not rerun. Escalate to data owner |
+| Ab Initio Control>Center file trigger not met | S3 landing prefix arrival | Extend file wait by 30 min (auto-allowed) |
+| Authorization Gateway or IAM AccessDenied | denied principal + resource | Do not rerun. Escalate to job owner (access change needs a ticket) |
+"""
+
+
+def runbook(job, j, extra_rows=""):
     return f"""<!-- {SYNTHETIC} -->
 # Runbook: {job}
 
@@ -153,7 +168,7 @@ Checkpoints are committed after each step (checkpoint 1 = after `{j['steps'][0]}
 | DB timeout | connections on {j['db']} | Rerun from last committed checkpoint (needs approval) |
 | Data quality reject | DQ report | Do not rerun. Escalate to data owner |
 | Code or config bug | stack trace | Do not rerun. Escalate to job owner |
-| Anything else | | Escalate |
+{extra_rows}| Anything else | | Escalate |
 """
 
 
@@ -164,6 +179,9 @@ def main():
     jobs_out = {"_synthetic": SYNTHETIC}
     for job, j in JOBS.items():
         (ROOT / "runbooks" / f"{job}.md").write_text(runbook(job, j))
+        jobs_out[job] = {**j, "owner": f"{job.lower()}-owner@example.invalid", "runbook": f"runbooks/{job}.md"}
+    for job, j in CLOUD_JOBS.items():
+        (ROOT / "runbooks" / f"{job}.md").write_text(runbook(job, j, CLOUD_RUNBOOK_ROWS))
         jobs_out[job] = {**j, "owner": f"{job.lower()}-owner@example.invalid", "runbook": f"runbooks/{job}.md"}
     (ROOT / "jobs.json").write_text(json.dumps(jobs_out, indent=2))
 
@@ -227,11 +245,81 @@ def main():
             (d / "meta.json").write_text(json.dumps(meta, indent=2))
             manifest.append({"incident_id": iid, "job": job, "class": cls, "hard_case": kind, "log_lines": len(log)})
             n += 1
+    manifest += cloud_incidents(n)
     (ROOT / "incidents" / "manifest.json").write_text(json.dumps({"_synthetic": SYNTHETIC, "incidents": manifest}, indent=2))
 
     write_voice_csv()
     write_baseline_csv(manifest)
-    print(f"wrote {len(JOBS)} jobs, {len(manifest)} incidents ({sum(1 for m in manifest if m['hard_case'])} hard) to {ROOT}")
+    print(f"wrote {len(JOBS) + len(CLOUD_JOBS)} jobs, {len(manifest)} incidents ({sum(1 for m in manifest if m['hard_case'])} hard) to {ROOT}")
+
+
+def cloud_signatures():
+    """(job, class, step, signature lines, context overrides) for the AWS / Ab Initio scenarios. Account, ARNs and hosts are fake."""
+    acct, region = "123456789012", "ap-south-1"
+    rs = f"sim-rs-01.c0ffee.{region}.redshift.amazonaws.com"
+    role = f"arn:aws:sts::{acct}:assumed-role/sim-abi-batch-role/i-0a1b2c3d4e5f60718"
+    return [
+        ("ABI_GL_LOAD", "UNKNOWN", "provision", [  # on-demand, no reservation: AZ ran out of r5.4xlarge
+            "INFO [provision] starting stopped instance i-0a1b2c3d4e5f60718 (r5.4xlarge, on-demand, no capacity reservation)",
+            f"ERROR [provision] botocore.exceptions.ClientError: An error occurred (InsufficientInstanceCapacity) when calling the StartInstances operation (reached max retries: 4): We currently do not have sufficient r5.4xlarge capacity in the Availability Zone you requested ({region}a). Our system will be working on provisioning additional capacity. You can currently get r5.4xlarge capacity by not specifying an Availability Zone in your request or choosing {region}b, {region}c.",
+            "FATAL [provision] step failed: EC2 instance i-0a1b2c3d4e5f60718 did not reach state 'running'; Ab Initio co>operating system host unavailable",
+        ], {}),
+        ("RS_DAILY_MART", "DB_TIMEOUT", "merge", [
+            f'ERROR [merge] psycopg2.OperationalError: connection to server at "{rs}" port 5439 failed: timeout expired',
+            'ERROR [merge] FATAL: connection limit "500" exceeded for non-bootstrap users',
+            "FATAL [merge] step failed after 3 retries: OperationalError (checkpoint 2 committed)",
+        ], {"db": ("sim-rs-01", 500, 500)}),
+        ("RS_DAILY_MART", "DATA_QUALITY_REJECT", "copy", [
+            "ERROR [copy] COPY stg.daily_txn FROM 's3://sim-landing/rs_stage/20261126/' IAM_ROLE 'arn:aws:iam::123456789012:role/sim-rs-copy' MAXERROR 100",
+            "ERROR [copy] ERROR: Load into table 'daily_txn' failed. Check 'stl_load_errors' system table for details.",
+            "ERROR [copy] stl_load_errors: 18234 rows, colname=txn_amount, err_reason='Invalid digit, Value 'N', Pos 0, Type: Decimal'",
+            "FATAL [copy] step failed: DataQualityReject(rule=stl_load_errors>MAXERROR,txn_amount)",
+        ], {}),
+        ("ABI_GL_LOAD", "LATE_UPSTREAM_FILE", "extract", [
+            "WARN [ControlCenter] job ABI_GL_LOAD waiting on file trigger s3://sim-landing/gl_extract/gl_extract_20261126.dat.gz (check 23/24)",
+            "ERROR [ControlCenter] file trigger s3://sim-landing/gl_extract/gl_extract_20261126.dat.gz not satisfied after 120 min; SLA window 02:00 exceeded",
+            "FATAL [extract] step failed: UpstreamFileMissing(gl_extract) - Control>Center dependency unmet",
+        ], {"arrived": None}),
+        ("ABI_CUSTOMER_360", "CODE_OR_CONFIG_BUG", "authorize", [
+            "ERROR [authorize] Ab Initio Authorization Gateway: access denied for principal svc_abi_batch on resource /Projects/customer_360/datasets/pii_customer_master (operation=read)",
+            "ERROR [authorize] Authorization Gateway policy 'pii_read_restricted' requires group DG_PII_READERS; principal groups=[ABI_BATCH, DG_GENERAL]",
+            "FATAL [authorize] step failed: AuthorizationDenied (data governance policy change at 2026-11-25T18:00)",
+        ], {}),
+        ("ABI_CUSTOMER_360", "CODE_OR_CONFIG_BUG", "extract", [
+            f"ERROR [extract] botocore.exceptions.ClientError: An error occurred (AccessDenied) when calling the GetObject operation: User: {role} is not authorized to perform: s3:GetObject on resource: \"arn:aws:s3:::sim-landing/crm_s3/crm_20261126.parquet\" because no identity-based policy allows the s3:GetObject action",
+            "ERROR [extract] IAM policy sim-abi-batch-s3-read was detached from role sim-abi-batch-role (CloudTrail DetachRolePolicy 2026-11-25T19:42)",
+            "FATAL [extract] step failed: AccessDenied",
+        ], {}),
+    ]
+
+
+def cloud_incidents(n):
+    """INC-031..036: realistic AWS / Ab Initio failures, routed through the existing classes and actions."""
+    out = []
+    for job, cls, step, sig, over in cloud_signatures():
+        j, iid = CLOUD_JOBS[job], f"INC-{n + 1:03d}"
+        log = build_log(job, j, step, sig, rng.randint(120, 400))
+        conns = {j["db"]: {"in_use": over["db"][1], "max": over["db"][2]} if "db" in over else {"in_use": rng.randint(40, 200), "max": 500}}
+        runs = [{"run_date": f"2026-11-{25 - k:02d}", "status": "SUCCEEDED", "duration_min": rng.randint(20, 60)} for k in range(7)]
+        action, risk, tier = TRUTH[cls]
+        meta = {
+            "_synthetic": SYNTHETIC, "incident_id": iid, "job": job, "step": step, "host": j["host"],
+            "failed_at": "2026-11-26T03:07:00",
+            "truth": {"failure_class": cls, "action": action, "risk": risk, "gate_tier": tier},
+            "hard_case": None,
+            "context": {
+                "disk_usage_pct": {j["host"]: rng.randint(40, 70)}, "db_connections": conns,
+                "upstream_arrivals": {j["feed"]: {"expected": "2026-11-26T00:30", "arrived": over.get("arrived", "2026-11-26T00:41")}},
+                "recent_runs": runs,
+            },
+        }
+        d = ROOT / "incidents" / iid
+        d.mkdir(exist_ok=True)
+        (d / "log.txt").write_text("\n".join(log) + "\n")
+        (d / "meta.json").write_text(json.dumps(meta, indent=2))
+        out.append({"incident_id": iid, "job": job, "class": cls, "hard_case": None, "log_lines": len(log)})
+        n += 1
+    return out
 
 
 UTTERANCES = [

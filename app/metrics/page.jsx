@@ -143,7 +143,7 @@ export default function Metrics() {
           <div>
             <h1 className="text-2xl font-semibold tracking-tight sm:text-3xl">Metrics</h1>
             <p className="mt-1 text-sm text-muted-foreground">
-              Eval on 30 synthetic incidents ({ev?.triage_model ?? "…"}), live latencies from this deployment, and unit economics.
+              Eval on {ev?.n ?? 36} synthetic incidents ({ev?.triage_model ?? "…"}), live latencies from this deployment, and unit economics.
             </p>
           </div>
           {baseline && (

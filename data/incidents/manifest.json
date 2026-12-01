@@ -210,6 +210,48 @@
       "class": "UNKNOWN",
       "hard_case": "truncated_log",
       "log_lines": 233
+    },
+    {
+      "incident_id": "INC-031",
+      "job": "ABI_GL_LOAD",
+      "class": "UNKNOWN",
+      "hard_case": null,
+      "log_lines": 374
+    },
+    {
+      "incident_id": "INC-032",
+      "job": "RS_DAILY_MART",
+      "class": "DB_TIMEOUT",
+      "hard_case": null,
+      "log_lines": 359
+    },
+    {
+      "incident_id": "INC-033",
+      "job": "RS_DAILY_MART",
+      "class": "DATA_QUALITY_REJECT",
+      "hard_case": null,
+      "log_lines": 306
+    },
+    {
+      "incident_id": "INC-034",
+      "job": "ABI_GL_LOAD",
+      "class": "LATE_UPSTREAM_FILE",
+      "hard_case": null,
+      "log_lines": 351
+    },
+    {
+      "incident_id": "INC-035",
+      "job": "ABI_CUSTOMER_360",
+      "class": "CODE_OR_CONFIG_BUG",
+      "hard_case": null,
+      "log_lines": 358
+    },
+    {
+      "incident_id": "INC-036",
+      "job": "ABI_CUSTOMER_360",
+      "class": "CODE_OR_CONFIG_BUG",
+      "hard_case": null,
+      "log_lines": 366
     }
   ]
 }

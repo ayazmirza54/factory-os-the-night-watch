@@ -1,0 +1,359 @@
+2026-11-26T02:30:00 DEBUG [merge] schema check ok for partition 792
+2026-11-26T02:30:03 INFO [scheduler] lease renewed for RS_DAILY_MART
+2026-11-26T02:30:06 DEBUG [metrics] gc pause 1361ms
+2026-11-26T02:30:09 INFO [merge] committed offset 887
+2026-11-26T02:30:12 DEBUG [merge] heartbeat ok lag_ms=3156
+2026-11-26T02:30:15 DEBUG [metrics] gc pause 3987ms
+2026-11-26T02:30:18 INFO [merge] partition 231 written rows=4231
+2026-11-26T02:30:21 INFO [scheduler] lease renewed for RS_DAILY_MART
+2026-11-26T02:30:24 WARN [merge] slow partition 319 took 3580ms
+2026-11-26T02:30:27 INFO [merge] committed offset 823
+2026-11-26T02:30:30 INFO [merge] committed offset 631
+2026-11-26T02:30:33 INFO [merge] processed batch 309 rows=56615
+2026-11-26T02:30:36 DEBUG [merge] schema check ok for partition 720
+2026-11-26T02:30:39 INFO [merge] processed batch 553 rows=60163
+2026-11-26T02:30:42 DEBUG [metrics] gc pause 3847ms
+2026-11-26T02:30:45 INFO [merge] committed offset 500
+2026-11-26T02:30:48 INFO [scheduler] lease renewed for RS_DAILY_MART
+2026-11-26T02:30:51 DEBUG [merge] heartbeat ok lag_ms=2257
+2026-11-26T02:30:54 INFO [scheduler] lease renewed for RS_DAILY_MART
+2026-11-26T02:30:57 DEBUG [merge] heartbeat ok lag_ms=507
+2026-11-26T02:31:00 DEBUG [merge] schema check ok for partition 161
+2026-11-26T02:31:03 INFO [scheduler] lease renewed for RS_DAILY_MART
+2026-11-26T02:31:06 INFO [scheduler] lease renewed for RS_DAILY_MART
+2026-11-26T02:31:09 INFO [scheduler] lease renewed for RS_DAILY_MART
+2026-11-26T02:31:12 INFO [merge] processed batch 716 rows=84860
+2026-11-26T02:31:15 DEBUG [merge] heartbeat ok lag_ms=1634
+2026-11-26T02:31:18 DEBUG [merge] schema check ok for partition 426
+2026-11-26T02:31:21 INFO [merge] committed offset 319
+2026-11-26T02:31:24 DEBUG [merge] schema check ok for partition 633
+2026-11-26T02:31:27 DEBUG [merge] schema check ok for partition 492
+2026-11-26T02:31:30 DEBUG [merge] heartbeat ok lag_ms=742
+2026-11-26T02:31:33 INFO [merge] partition 476 written rows=75645
+2026-11-26T02:31:36 INFO [merge] committed offset 129
+2026-11-26T02:31:39 DEBUG [merge] schema check ok for partition 668
+2026-11-26T02:31:42 INFO [scheduler] lease renewed for RS_DAILY_MART
+2026-11-26T02:31:45 DEBUG [merge] schema check ok for partition 863
+2026-11-26T02:31:48 INFO [merge] partition 532 written rows=88240
+2026-11-26T02:31:51 WARN [merge] slow partition 472 took 582ms
+2026-11-26T02:31:54 WARN [merge] slow partition 468 took 1522ms
+2026-11-26T02:31:57 INFO [merge] committed offset 197
+2026-11-26T02:32:00 INFO [merge] processed batch 27 rows=82294
+2026-11-26T02:32:03 INFO [merge] partition 777 written rows=10198
+2026-11-26T02:32:06 INFO [scheduler] lease renewed for RS_DAILY_MART
+2026-11-26T02:32:09 INFO [merge] partition 132 written rows=38480
+2026-11-26T02:32:12 DEBUG [merge] heartbeat ok lag_ms=1421
+2026-11-26T02:32:15 WARN [merge] slow partition 531 took 3517ms
+2026-11-26T02:32:18 INFO [merge] committed offset 972
+2026-11-26T02:32:21 DEBUG [merge] heartbeat ok lag_ms=1369
+2026-11-26T02:32:24 DEBUG [merge] heartbeat ok lag_ms=3208
+2026-11-26T02:32:27 INFO [merge] processed batch 462 rows=4409
+2026-11-26T02:32:30 INFO [scheduler] lease renewed for RS_DAILY_MART
+2026-11-26T02:32:33 DEBUG [metrics] gc pause 863ms
+2026-11-26T02:32:36 DEBUG [merge] heartbeat ok lag_ms=3698
+2026-11-26T02:32:39 INFO [merge] partition 321 written rows=32953
+2026-11-26T02:32:42 DEBUG [metrics] gc pause 3649ms
+2026-11-26T02:32:45 INFO [merge] partition 166 written rows=46715
+2026-11-26T02:32:48 INFO [merge] processed batch 876 rows=30216
+2026-11-26T02:32:51 WARN [merge] slow partition 251 took 2849ms
+2026-11-26T02:32:54 INFO [merge] committed offset 835
+2026-11-26T02:32:57 DEBUG [merge] heartbeat ok lag_ms=3887
+2026-11-26T02:33:00 INFO [merge] partition 715 written rows=53887
+2026-11-26T02:33:03 WARN [merge] slow partition 788 took 287ms
+2026-11-26T02:33:06 INFO [merge] partition 594 written rows=78170
+2026-11-26T02:33:09 WARN [merge] slow partition 870 took 3130ms
+2026-11-26T02:33:12 INFO [scheduler] lease renewed for RS_DAILY_MART
+2026-11-26T02:33:15 DEBUG [merge] heartbeat ok lag_ms=12
+2026-11-26T02:33:18 WARN [merge] slow partition 439 took 2699ms
+2026-11-26T02:33:21 INFO [merge] committed offset 379
+2026-11-26T02:33:24 INFO [merge] committed offset 43
+2026-11-26T02:33:27 INFO [merge] partition 821 written rows=29364
+2026-11-26T02:33:30 INFO [merge] partition 380 written rows=51902
+2026-11-26T02:33:33 DEBUG [metrics] gc pause 3588ms
+2026-11-26T02:33:36 INFO [scheduler] lease renewed for RS_DAILY_MART
+2026-11-26T02:33:39 DEBUG [metrics] gc pause 1780ms
+2026-11-26T02:33:42 DEBUG [metrics] gc pause 3493ms
+2026-11-26T02:33:45 INFO [merge] partition 686 written rows=41881
+2026-11-26T02:33:48 INFO [merge] partition 920 written rows=76962
+2026-11-26T02:33:51 DEBUG [merge] heartbeat ok lag_ms=1658
+2026-11-26T02:33:54 DEBUG [metrics] gc pause 3216ms
+2026-11-26T02:33:57 DEBUG [merge] schema check ok for partition 881
+2026-11-26T02:34:00 DEBUG [metrics] gc pause 2600ms
+2026-11-26T02:34:03 INFO [merge] processed batch 387 rows=4017
+2026-11-26T02:34:06 INFO [merge] committed offset 889
+2026-11-26T02:34:09 INFO [merge] committed offset 631
+2026-11-26T02:34:12 INFO [merge] committed offset 775
+2026-11-26T02:34:15 INFO [merge] committed offset 273
+2026-11-26T02:34:18 DEBUG [metrics] gc pause 1402ms
+2026-11-26T02:34:21 INFO [merge] processed batch 442 rows=79912
+2026-11-26T02:34:24 INFO [scheduler] lease renewed for RS_DAILY_MART
+2026-11-26T02:34:27 DEBUG [metrics] gc pause 555ms
+2026-11-26T02:34:30 DEBUG [merge] heartbeat ok lag_ms=3818
+2026-11-26T02:34:33 INFO [merge] processed batch 221 rows=68056
+2026-11-26T02:34:36 DEBUG [metrics] gc pause 3610ms
+2026-11-26T02:34:39 INFO [merge] processed batch 108 rows=49376
+2026-11-26T02:34:42 INFO [merge] processed batch 800 rows=88355
+2026-11-26T02:34:45 WARN [merge] slow partition 637 took 3856ms
+2026-11-26T02:34:48 INFO [merge] partition 502 written rows=56811
+2026-11-26T02:34:51 DEBUG [merge] schema check ok for partition 573
+2026-11-26T02:34:54 DEBUG [merge] schema check ok for partition 526
+2026-11-26T02:34:57 DEBUG [metrics] gc pause 2984ms
+2026-11-26T02:35:00 INFO [merge] processed batch 7 rows=43825
+2026-11-26T02:35:03 INFO [merge] partition 892 written rows=56054
+2026-11-26T02:35:06 INFO [merge] processed batch 82 rows=27288
+2026-11-26T02:35:09 INFO [merge] partition 217 written rows=32489
+2026-11-26T02:35:12 INFO [merge] processed batch 938 rows=47887
+2026-11-26T02:35:15 INFO [merge] partition 201 written rows=25348
+2026-11-26T02:35:18 DEBUG [merge] heartbeat ok lag_ms=1094
+2026-11-26T02:35:21 WARN [merge] slow partition 635 took 3032ms
+2026-11-26T02:35:24 INFO [merge] committed offset 592
+2026-11-26T02:35:27 INFO [scheduler] lease renewed for RS_DAILY_MART
+2026-11-26T02:35:30 DEBUG [merge] schema check ok for partition 863
+2026-11-26T02:35:33 INFO [merge] processed batch 617 rows=9711
+2026-11-26T02:35:36 DEBUG [merge] schema check ok for partition 300
+2026-11-26T02:35:39 DEBUG [merge] schema check ok for partition 325
+2026-11-26T02:35:42 INFO [merge] processed batch 931 rows=49315
+2026-11-26T02:35:45 INFO [merge] partition 556 written rows=84162
+2026-11-26T02:35:48 DEBUG [merge] schema check ok for partition 26
+2026-11-26T02:35:51 DEBUG [merge] heartbeat ok lag_ms=60
+2026-11-26T02:35:54 DEBUG [merge] heartbeat ok lag_ms=1398
+2026-11-26T02:35:57 DEBUG [metrics] gc pause 78ms
+2026-11-26T02:36:00 DEBUG [merge] schema check ok for partition 299
+2026-11-26T02:36:03 INFO [merge] partition 373 written rows=83793
+2026-11-26T02:36:06 DEBUG [metrics] gc pause 3670ms
+2026-11-26T02:36:09 INFO [scheduler] lease renewed for RS_DAILY_MART
+2026-11-26T02:36:12 INFO [merge] processed batch 871 rows=77466
+2026-11-26T02:36:15 INFO [merge] processed batch 969 rows=16274
+2026-11-26T02:36:18 DEBUG [metrics] gc pause 3298ms
+2026-11-26T02:36:21 INFO [merge] processed batch 368 rows=29893
+2026-11-26T02:36:24 WARN [merge] slow partition 989 took 3056ms
+2026-11-26T02:36:27 INFO [merge] committed offset 950
+2026-11-26T02:36:30 INFO [merge] processed batch 885 rows=40378
+2026-11-26T02:36:33 INFO [scheduler] lease renewed for RS_DAILY_MART
+2026-11-26T02:36:36 INFO [merge] partition 565 written rows=44314
+2026-11-26T02:36:39 WARN [merge] slow partition 100 took 2340ms
+2026-11-26T02:36:42 DEBUG [metrics] gc pause 134ms
+2026-11-26T02:36:45 WARN [merge] slow partition 914 took 3661ms
+2026-11-26T02:36:48 INFO [scheduler] lease renewed for RS_DAILY_MART
+2026-11-26T02:36:51 INFO [merge] partition 103 written rows=11558
+2026-11-26T02:36:54 DEBUG [metrics] gc pause 2326ms
+2026-11-26T02:36:57 DEBUG [merge] heartbeat ok lag_ms=965
+2026-11-26T02:37:00 DEBUG [merge] heartbeat ok lag_ms=3340
+2026-11-26T02:37:03 DEBUG [merge] schema check ok for partition 510
+2026-11-26T02:37:06 INFO [merge] processed batch 640 rows=89880
+2026-11-26T02:37:09 INFO [merge] committed offset 75
+2026-11-26T02:37:12 WARN [merge] slow partition 693 took 3488ms
+2026-11-26T02:37:15 DEBUG [merge] schema check ok for partition 544
+2026-11-26T02:37:18 DEBUG [metrics] gc pause 596ms
+2026-11-26T02:37:21 INFO [merge] processed batch 34 rows=68472
+2026-11-26T02:37:24 INFO [merge] committed offset 335
+2026-11-26T02:37:27 WARN [merge] slow partition 496 took 3243ms
+2026-11-26T02:37:30 DEBUG [metrics] gc pause 189ms
+2026-11-26T02:37:33 DEBUG [metrics] gc pause 882ms
+2026-11-26T02:37:36 INFO [scheduler] lease renewed for RS_DAILY_MART
+2026-11-26T02:37:39 DEBUG [merge] heartbeat ok lag_ms=1513
+2026-11-26T02:37:42 DEBUG [merge] schema check ok for partition 581
+2026-11-26T02:37:45 INFO [merge] partition 532 written rows=47501
+2026-11-26T02:37:48 INFO [merge] processed batch 468 rows=34031
+2026-11-26T02:37:51 INFO [scheduler] lease renewed for RS_DAILY_MART
+2026-11-26T02:37:54 DEBUG [metrics] gc pause 2965ms
+2026-11-26T02:37:57 WARN [merge] slow partition 708 took 486ms
+2026-11-26T02:38:00 INFO [merge] partition 15 written rows=42867
+2026-11-26T02:38:03 DEBUG [merge] heartbeat ok lag_ms=999
+2026-11-26T02:38:06 DEBUG [merge] schema check ok for partition 77
+2026-11-26T02:38:09 INFO [merge] processed batch 3 rows=5876
+2026-11-26T02:38:12 INFO [merge] partition 528 written rows=47899
+2026-11-26T02:38:15 DEBUG [merge] heartbeat ok lag_ms=2798
+2026-11-26T02:38:18 DEBUG [metrics] gc pause 2078ms
+2026-11-26T02:38:21 DEBUG [merge] heartbeat ok lag_ms=1169
+2026-11-26T02:38:24 WARN [merge] slow partition 170 took 1343ms
+2026-11-26T02:38:27 DEBUG [metrics] gc pause 1582ms
+2026-11-26T02:38:30 INFO [merge] committed offset 331
+2026-11-26T02:38:33 DEBUG [merge] heartbeat ok lag_ms=419
+2026-11-26T02:38:36 INFO [merge] committed offset 680
+2026-11-26T02:38:39 INFO [scheduler] lease renewed for RS_DAILY_MART
+2026-11-26T02:38:42 INFO [merge] processed batch 627 rows=26002
+2026-11-26T02:38:45 INFO [merge] committed offset 125
+2026-11-26T02:38:48 INFO [merge] partition 111 written rows=66044
+2026-11-26T02:38:51 DEBUG [merge] schema check ok for partition 113
+2026-11-26T02:38:54 INFO [merge] partition 528 written rows=31694
+2026-11-26T02:38:57 INFO [merge] partition 769 written rows=5952
+2026-11-26T02:39:00 DEBUG [merge] schema check ok for partition 768
+2026-11-26T02:39:03 INFO [merge] committed offset 954
+2026-11-26T02:39:06 DEBUG [merge] heartbeat ok lag_ms=1594
+2026-11-26T02:39:09 DEBUG [merge] schema check ok for partition 732
+2026-11-26T02:39:12 DEBUG [merge] heartbeat ok lag_ms=252
+2026-11-26T02:39:15 INFO [merge] processed batch 79 rows=9425
+2026-11-26T02:39:18 DEBUG [metrics] gc pause 507ms
+2026-11-26T02:39:21 DEBUG [merge] schema check ok for partition 466
+2026-11-26T02:39:24 DEBUG [merge] schema check ok for partition 346
+2026-11-26T02:39:27 DEBUG [merge] schema check ok for partition 667
+2026-11-26T02:39:30 DEBUG [metrics] gc pause 2251ms
+2026-11-26T02:39:33 DEBUG [metrics] gc pause 1264ms
+2026-11-26T02:39:36 DEBUG [merge] heartbeat ok lag_ms=1263
+2026-11-26T02:39:39 INFO [merge] partition 403 written rows=23264
+2026-11-26T02:39:42 INFO [merge] processed batch 768 rows=64788
+2026-11-26T02:39:45 INFO [merge] processed batch 322 rows=27176
+2026-11-26T02:39:48 INFO [merge] processed batch 351 rows=81443
+2026-11-26T02:39:51 INFO [merge] processed batch 630 rows=36432
+2026-11-26T02:39:54 DEBUG [merge] heartbeat ok lag_ms=952
+2026-11-26T02:39:57 DEBUG [merge] schema check ok for partition 157
+2026-11-26T02:40:00 INFO [scheduler] lease renewed for RS_DAILY_MART
+2026-11-26T02:40:03 INFO [merge] processed batch 717 rows=66788
+2026-11-26T02:40:06 INFO [merge] committed offset 479
+2026-11-26T02:40:09 DEBUG [merge] heartbeat ok lag_ms=3415
+2026-11-26T02:40:12 WARN [merge] slow partition 597 took 3758ms
+2026-11-26T02:40:15 WARN [merge] slow partition 759 took 3712ms
+2026-11-26T02:40:18 DEBUG [merge] heartbeat ok lag_ms=1381
+2026-11-26T02:40:21 DEBUG [merge] heartbeat ok lag_ms=2433
+2026-11-26T02:40:24 WARN [merge] slow partition 736 took 690ms
+2026-11-26T02:40:27 DEBUG [merge] schema check ok for partition 263
+2026-11-26T02:40:30 WARN [merge] slow partition 144 took 398ms
+2026-11-26T02:40:33 INFO [scheduler] lease renewed for RS_DAILY_MART
+2026-11-26T02:40:36 INFO [merge] partition 145 written rows=35667
+2026-11-26T02:40:39 INFO [scheduler] lease renewed for RS_DAILY_MART
+2026-11-26T02:40:42 INFO [merge] committed offset 581
+2026-11-26T02:40:45 INFO [merge] committed offset 24
+2026-11-26T02:40:48 DEBUG [merge] heartbeat ok lag_ms=710
+2026-11-26T02:40:51 DEBUG [merge] schema check ok for partition 322
+2026-11-26T02:40:54 DEBUG [metrics] gc pause 601ms
+2026-11-26T02:40:57 INFO [merge] processed batch 320 rows=82935
+2026-11-26T02:41:00 INFO [scheduler] lease renewed for RS_DAILY_MART
+2026-11-26T02:41:03 DEBUG [merge] heartbeat ok lag_ms=3932
+2026-11-26T02:41:06 DEBUG [merge] schema check ok for partition 141
+2026-11-26T02:41:09 INFO [merge] processed batch 224 rows=8924
+2026-11-26T02:41:12 INFO [merge] committed offset 288
+2026-11-26T02:41:15 INFO [merge] processed batch 16 rows=16147
+2026-11-26T02:41:18 DEBUG [metrics] gc pause 1742ms
+2026-11-26T02:41:21 INFO [merge] partition 853 written rows=41295
+2026-11-26T02:41:24 DEBUG [merge] heartbeat ok lag_ms=1909
+2026-11-26T02:41:27 INFO [scheduler] lease renewed for RS_DAILY_MART
+2026-11-26T02:41:30 INFO [merge] processed batch 988 rows=49668
+2026-11-26T02:41:33 INFO [merge] committed offset 757
+2026-11-26T02:41:36 INFO [scheduler] lease renewed for RS_DAILY_MART
+2026-11-26T02:41:39 INFO [merge] committed offset 438
+2026-11-26T02:41:42 INFO [merge] partition 577 written rows=62129
+2026-11-26T02:41:45 INFO [scheduler] lease renewed for RS_DAILY_MART
+2026-11-26T02:41:48 INFO [scheduler] lease renewed for RS_DAILY_MART
+2026-11-26T02:41:51 DEBUG [merge] schema check ok for partition 688
+2026-11-26T02:41:54 INFO [merge] partition 80 written rows=9341
+2026-11-26T02:41:57 WARN [merge] slow partition 16 took 2835ms
+2026-11-26T02:42:00 DEBUG [merge] schema check ok for partition 806
+2026-11-26T02:42:03 DEBUG [merge] schema check ok for partition 463
+2026-11-26T02:42:06 INFO [scheduler] lease renewed for RS_DAILY_MART
+2026-11-26T02:42:09 DEBUG [metrics] gc pause 2077ms
+2026-11-26T02:42:12 INFO [merge] processed batch 969 rows=6250
+2026-11-26T02:42:15 DEBUG [merge] heartbeat ok lag_ms=2527
+2026-11-26T02:42:18 INFO [merge] partition 512 written rows=42179
+2026-11-26T02:42:21 WARN [merge] slow partition 651 took 529ms
+2026-11-26T02:42:24 INFO [merge] processed batch 98 rows=9657
+2026-11-26T02:42:27 INFO [scheduler] lease renewed for RS_DAILY_MART
+2026-11-26T02:42:30 INFO [merge] partition 146 written rows=17854
+2026-11-26T02:42:33 WARN [merge] slow partition 955 took 2974ms
+2026-11-26T02:42:36 DEBUG [metrics] gc pause 2944ms
+2026-11-26T02:42:39 INFO [merge] committed offset 216
+2026-11-26T02:42:42 INFO [merge] partition 238 written rows=28812
+2026-11-26T02:42:45 DEBUG [merge] schema check ok for partition 917
+2026-11-26T02:42:48 DEBUG [merge] schema check ok for partition 757
+2026-11-26T02:42:51 INFO [scheduler] lease renewed for RS_DAILY_MART
+2026-11-26T02:42:54 DEBUG [merge] schema check ok for partition 597
+2026-11-26T02:42:57 INFO [scheduler] lease renewed for RS_DAILY_MART
+2026-11-26T02:43:00 WARN [merge] slow partition 920 took 3248ms
+2026-11-26T02:43:03 DEBUG [merge] heartbeat ok lag_ms=2028
+2026-11-26T02:43:06 INFO [scheduler] lease renewed for RS_DAILY_MART
+2026-11-26T02:43:09 INFO [merge] processed batch 936 rows=26854
+2026-11-26T02:43:12 DEBUG [merge] heartbeat ok lag_ms=1516
+2026-11-26T02:43:15 DEBUG [merge] schema check ok for partition 11
+2026-11-26T02:43:18 INFO [merge] partition 134 written rows=28555
+2026-11-26T02:43:21 INFO [merge] committed offset 742
+2026-11-26T02:43:24 INFO [merge] partition 729 written rows=50325
+2026-11-26T02:43:27 DEBUG [metrics] gc pause 3332ms
+2026-11-26T02:43:30 INFO [merge] partition 473 written rows=85797
+2026-11-26T02:43:33 INFO [scheduler] lease renewed for RS_DAILY_MART
+2026-11-26T02:43:36 INFO [merge] processed batch 366 rows=85690
+2026-11-26T02:43:39 INFO [scheduler] lease renewed for RS_DAILY_MART
+2026-11-26T02:43:42 INFO [scheduler] lease renewed for RS_DAILY_MART
+2026-11-26T02:43:45 INFO [merge] partition 286 written rows=7433
+2026-11-26T02:43:48 INFO [merge] committed offset 751
+2026-11-26T02:43:51 INFO [merge] partition 793 written rows=67710
+2026-11-26T02:43:54 INFO [merge] partition 175 written rows=37199
+2026-11-26T02:43:57 DEBUG [metrics] gc pause 3387ms
+2026-11-26T02:44:00 DEBUG [metrics] gc pause 1757ms
+2026-11-26T02:44:03 INFO [merge] processed batch 294 rows=41574
+2026-11-26T02:44:06 DEBUG [merge] schema check ok for partition 805
+2026-11-26T02:44:09 DEBUG [merge] heartbeat ok lag_ms=316
+2026-11-26T02:44:12 DEBUG [merge] schema check ok for partition 70
+2026-11-26T02:44:15 INFO [scheduler] lease renewed for RS_DAILY_MART
+2026-11-26T02:44:18 DEBUG [metrics] gc pause 1904ms
+2026-11-26T02:44:21 INFO [merge] partition 603 written rows=55738
+2026-11-26T02:44:24 INFO [merge] partition 384 written rows=17439
+2026-11-26T02:44:27 DEBUG [metrics] gc pause 2635ms
+2026-11-26T02:44:30 DEBUG [merge] heartbeat ok lag_ms=3402
+2026-11-26T02:44:33 DEBUG [merge] heartbeat ok lag_ms=2034
+2026-11-26T02:44:36 WARN [merge] slow partition 876 took 500ms
+2026-11-26T02:44:39 DEBUG [metrics] gc pause 1140ms
+2026-11-26T02:44:42 WARN [merge] slow partition 352 took 1799ms
+2026-11-26T02:44:45 INFO [scheduler] lease renewed for RS_DAILY_MART
+2026-11-26T02:44:48 INFO [scheduler] lease renewed for RS_DAILY_MART
+2026-11-26T02:44:51 INFO [scheduler] lease renewed for RS_DAILY_MART
+2026-11-26T02:44:54 INFO [merge] partition 647 written rows=84872
+2026-11-26T02:44:57 WARN [merge] slow partition 992 took 114ms
+2026-11-26T02:45:00 INFO [merge] processed batch 73 rows=64561
+2026-11-26T02:45:03 DEBUG [merge] heartbeat ok lag_ms=432
+2026-11-26T02:45:06 INFO [merge] committed offset 483
+2026-11-26T02:45:09 WARN [merge] slow partition 602 took 449ms
+2026-11-26T02:45:12 INFO [merge] committed offset 589
+2026-11-26T02:45:15 WARN [merge] slow partition 392 took 2833ms
+2026-11-26T02:45:18 INFO [merge] committed offset 265
+2026-11-26T02:45:21 WARN [merge] slow partition 351 took 3753ms
+2026-11-26T02:45:24 INFO [merge] committed offset 335
+2026-11-26T02:45:27 INFO [scheduler] lease renewed for RS_DAILY_MART
+2026-11-26T02:45:30 WARN [merge] slow partition 442 took 644ms
+2026-11-26T02:45:33 DEBUG [merge] schema check ok for partition 316
+2026-11-26T02:45:36 INFO [merge] partition 222 written rows=58378
+2026-11-26T02:45:39 INFO [merge] committed offset 518
+2026-11-26T02:45:42 INFO [merge] committed offset 25
+2026-11-26T02:45:45 INFO [merge] processed batch 282 rows=10547
+2026-11-26T02:45:48 DEBUG [merge] schema check ok for partition 300
+2026-11-26T02:45:51 INFO [merge] processed batch 469 rows=22224
+2026-11-26T02:45:54 WARN [merge] slow partition 161 took 3912ms
+2026-11-26T02:45:57 DEBUG [merge] heartbeat ok lag_ms=2108
+2026-11-26T02:46:00 INFO [scheduler] lease renewed for RS_DAILY_MART
+2026-11-26T02:46:03 DEBUG [merge] schema check ok for partition 463
+2026-11-26T02:46:06 INFO [merge] committed offset 383
+2026-11-26T02:46:09 DEBUG [metrics] gc pause 3014ms
+2026-11-26T02:46:12 WARN [merge] slow partition 400 took 804ms
+2026-11-26T02:46:15 INFO [merge] committed offset 61
+2026-11-26T02:46:18 INFO [merge] processed batch 433 rows=46531
+2026-11-26T02:46:21 DEBUG [merge] schema check ok for partition 916
+2026-11-26T02:46:24 DEBUG [merge] heartbeat ok lag_ms=3753
+2026-11-26T02:46:27 INFO [merge] partition 280 written rows=88745
+2026-11-26T02:46:30 INFO [merge] committed offset 223
+2026-11-26T02:46:33 INFO [merge] partition 74 written rows=14563
+2026-11-26T02:46:36 INFO [merge] processed batch 820 rows=5357
+2026-11-26T02:46:39 INFO [merge] committed offset 34
+2026-11-26T02:46:42 DEBUG [merge] schema check ok for partition 504
+2026-11-26T02:46:45 INFO [merge] processed batch 305 rows=8664
+2026-11-26T02:46:48 DEBUG [merge] schema check ok for partition 148
+2026-11-26T02:46:51 INFO [merge] committed offset 99
+2026-11-26T02:46:54 INFO [scheduler] lease renewed for RS_DAILY_MART
+2026-11-26T02:46:57 DEBUG [merge] schema check ok for partition 485
+2026-11-26T02:47:00 INFO [merge] committed offset 912
+2026-11-26T02:47:03 INFO [merge] processed batch 346 rows=69552
+2026-11-26T02:47:06 WARN [merge] slow partition 240 took 3893ms
+2026-11-26T02:47:09 INFO [merge] partition 696 written rows=28760
+2026-11-26T02:47:12 INFO [merge] committed offset 184
+2026-11-26T02:47:15 INFO [merge] processed batch 924 rows=38591
+2026-11-26T02:47:18 DEBUG [merge] heartbeat ok lag_ms=3821
+2026-11-26T02:47:21 INFO [scheduler] lease renewed for RS_DAILY_MART
+2026-11-26T02:47:24 INFO [merge] committed offset 575
+2026-11-26T02:47:27 WARN [merge] slow partition 935 took 2325ms
+2026-11-26T02:47:30 DEBUG [metrics] gc pause 1998ms
+2026-11-26T02:47:33 INFO [merge] partition 169 written rows=71875
+2026-11-26T02:47:36 DEBUG [merge] schema check ok for partition 34
+2026-11-26T02:47:39 DEBUG [merge] schema check ok for partition 908
+2026-11-26T02:47:42 INFO [scheduler] lease renewed for RS_DAILY_MART
+2026-11-26T02:47:45 ERROR [merge] psycopg2.OperationalError: connection to server at "sim-rs-01.c0ffee.ap-south-1.redshift.amazonaws.com" port 5439 failed: timeout expired
+2026-11-26T02:47:48 ERROR [merge] FATAL: connection limit "500" exceeded for non-bootstrap users
+2026-11-26T02:47:51 FATAL [merge] step failed after 3 retries: OperationalError (checkpoint 2 committed)
+2026-11-26T02:47:54 INFO [merge] processed batch 121 rows=14609

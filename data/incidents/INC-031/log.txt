@@ -1,0 +1,374 @@
+2026-11-26T02:30:00 INFO [provision] committed offset 168
+2026-11-26T02:30:03 INFO [provision] partition 187 written rows=6522
+2026-11-26T02:30:06 DEBUG [metrics] gc pause 1640ms
+2026-11-26T02:30:09 DEBUG [metrics] gc pause 2356ms
+2026-11-26T02:30:12 DEBUG [provision] heartbeat ok lag_ms=3390
+2026-11-26T02:30:15 DEBUG [provision] schema check ok for partition 874
+2026-11-26T02:30:18 DEBUG [provision] heartbeat ok lag_ms=1568
+2026-11-26T02:30:21 DEBUG [metrics] gc pause 326ms
+2026-11-26T02:30:24 DEBUG [provision] heartbeat ok lag_ms=2948
+2026-11-26T02:30:27 INFO [provision] committed offset 854
+2026-11-26T02:30:30 INFO [provision] committed offset 561
+2026-11-26T02:30:33 INFO [provision] committed offset 836
+2026-11-26T02:30:36 INFO [provision] committed offset 568
+2026-11-26T02:30:39 DEBUG [provision] heartbeat ok lag_ms=2936
+2026-11-26T02:30:42 INFO [provision] committed offset 652
+2026-11-26T02:30:45 WARN [provision] slow partition 306 took 601ms
+2026-11-26T02:30:48 INFO [provision] partition 756 written rows=78938
+2026-11-26T02:30:51 INFO [provision] committed offset 295
+2026-11-26T02:30:54 INFO [provision] committed offset 237
+2026-11-26T02:30:57 INFO [provision] processed batch 16 rows=4569
+2026-11-26T02:31:00 DEBUG [metrics] gc pause 2161ms
+2026-11-26T02:31:03 INFO [provision] committed offset 558
+2026-11-26T02:31:06 INFO [provision] committed offset 272
+2026-11-26T02:31:09 WARN [provision] slow partition 63 took 2405ms
+2026-11-26T02:31:12 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:31:15 DEBUG [metrics] gc pause 3113ms
+2026-11-26T02:31:18 INFO [provision] committed offset 619
+2026-11-26T02:31:21 DEBUG [provision] schema check ok for partition 120
+2026-11-26T02:31:24 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:31:27 INFO [provision] partition 916 written rows=69084
+2026-11-26T02:31:30 DEBUG [provision] schema check ok for partition 753
+2026-11-26T02:31:33 DEBUG [provision] schema check ok for partition 293
+2026-11-26T02:31:36 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:31:39 WARN [provision] slow partition 221 took 288ms
+2026-11-26T02:31:42 INFO [provision] partition 4 written rows=73329
+2026-11-26T02:31:45 INFO [provision] processed batch 658 rows=61940
+2026-11-26T02:31:48 INFO [provision] processed batch 402 rows=33241
+2026-11-26T02:31:51 DEBUG [metrics] gc pause 532ms
+2026-11-26T02:31:54 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:31:57 DEBUG [provision] heartbeat ok lag_ms=1737
+2026-11-26T02:32:00 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:32:03 DEBUG [provision] heartbeat ok lag_ms=1763
+2026-11-26T02:32:06 INFO [provision] committed offset 602
+2026-11-26T02:32:09 WARN [provision] slow partition 832 took 2743ms
+2026-11-26T02:32:12 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:32:15 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:32:18 INFO [provision] committed offset 708
+2026-11-26T02:32:21 INFO [provision] committed offset 66
+2026-11-26T02:32:24 INFO [provision] committed offset 609
+2026-11-26T02:32:27 INFO [provision] committed offset 165
+2026-11-26T02:32:30 DEBUG [metrics] gc pause 2957ms
+2026-11-26T02:32:33 DEBUG [provision] heartbeat ok lag_ms=3850
+2026-11-26T02:32:36 WARN [provision] slow partition 181 took 895ms
+2026-11-26T02:32:39 WARN [provision] slow partition 616 took 1581ms
+2026-11-26T02:32:42 INFO [provision] committed offset 497
+2026-11-26T02:32:45 INFO [provision] partition 942 written rows=6553
+2026-11-26T02:32:48 DEBUG [provision] heartbeat ok lag_ms=309
+2026-11-26T02:32:51 INFO [provision] committed offset 319
+2026-11-26T02:32:54 INFO [provision] committed offset 190
+2026-11-26T02:32:57 INFO [provision] partition 831 written rows=49454
+2026-11-26T02:33:00 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:33:03 DEBUG [metrics] gc pause 3712ms
+2026-11-26T02:33:06 WARN [provision] slow partition 36 took 1704ms
+2026-11-26T02:33:09 INFO [provision] committed offset 711
+2026-11-26T02:33:12 DEBUG [metrics] gc pause 3914ms
+2026-11-26T02:33:15 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:33:18 DEBUG [metrics] gc pause 2269ms
+2026-11-26T02:33:21 DEBUG [metrics] gc pause 1835ms
+2026-11-26T02:33:24 WARN [provision] slow partition 807 took 331ms
+2026-11-26T02:33:27 INFO [provision] processed batch 349 rows=32759
+2026-11-26T02:33:30 INFO [provision] processed batch 594 rows=84756
+2026-11-26T02:33:33 INFO [provision] partition 349 written rows=74582
+2026-11-26T02:33:36 WARN [provision] slow partition 585 took 247ms
+2026-11-26T02:33:39 INFO [provision] committed offset 354
+2026-11-26T02:33:42 DEBUG [metrics] gc pause 62ms
+2026-11-26T02:33:45 INFO [provision] processed batch 494 rows=1587
+2026-11-26T02:33:48 DEBUG [provision] schema check ok for partition 895
+2026-11-26T02:33:51 DEBUG [provision] schema check ok for partition 618
+2026-11-26T02:33:54 INFO [provision] partition 404 written rows=60818
+2026-11-26T02:33:57 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:34:00 WARN [provision] slow partition 173 took 406ms
+2026-11-26T02:34:03 INFO [provision] partition 561 written rows=33717
+2026-11-26T02:34:06 WARN [provision] slow partition 978 took 1564ms
+2026-11-26T02:34:09 WARN [provision] slow partition 43 took 2618ms
+2026-11-26T02:34:12 DEBUG [provision] schema check ok for partition 586
+2026-11-26T02:34:15 INFO [provision] committed offset 470
+2026-11-26T02:34:18 INFO [provision] committed offset 341
+2026-11-26T02:34:21 WARN [provision] slow partition 823 took 2741ms
+2026-11-26T02:34:24 INFO [provision] partition 914 written rows=83038
+2026-11-26T02:34:27 DEBUG [provision] heartbeat ok lag_ms=259
+2026-11-26T02:34:30 WARN [provision] slow partition 364 took 733ms
+2026-11-26T02:34:33 INFO [provision] partition 74 written rows=19721
+2026-11-26T02:34:36 DEBUG [provision] schema check ok for partition 457
+2026-11-26T02:34:39 INFO [provision] processed batch 805 rows=85851
+2026-11-26T02:34:42 INFO [provision] partition 973 written rows=7468
+2026-11-26T02:34:45 WARN [provision] slow partition 583 took 1242ms
+2026-11-26T02:34:48 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:34:51 DEBUG [provision] schema check ok for partition 842
+2026-11-26T02:34:54 INFO [provision] partition 863 written rows=43586
+2026-11-26T02:34:57 DEBUG [metrics] gc pause 101ms
+2026-11-26T02:35:00 DEBUG [provision] schema check ok for partition 328
+2026-11-26T02:35:03 DEBUG [metrics] gc pause 2601ms
+2026-11-26T02:35:06 DEBUG [provision] heartbeat ok lag_ms=1227
+2026-11-26T02:35:09 INFO [provision] processed batch 713 rows=88261
+2026-11-26T02:35:12 DEBUG [metrics] gc pause 1419ms
+2026-11-26T02:35:15 INFO [provision] committed offset 911
+2026-11-26T02:35:18 DEBUG [provision] heartbeat ok lag_ms=271
+2026-11-26T02:35:21 WARN [provision] slow partition 693 took 2190ms
+2026-11-26T02:35:24 DEBUG [metrics] gc pause 2540ms
+2026-11-26T02:35:27 WARN [provision] slow partition 247 took 3066ms
+2026-11-26T02:35:30 INFO [provision] committed offset 168
+2026-11-26T02:35:33 DEBUG [provision] schema check ok for partition 283
+2026-11-26T02:35:36 INFO [provision] partition 449 written rows=72961
+2026-11-26T02:35:39 INFO [provision] processed batch 446 rows=58451
+2026-11-26T02:35:42 DEBUG [provision] schema check ok for partition 298
+2026-11-26T02:35:45 DEBUG [provision] schema check ok for partition 643
+2026-11-26T02:35:48 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:35:51 DEBUG [provision] heartbeat ok lag_ms=3002
+2026-11-26T02:35:54 DEBUG [provision] heartbeat ok lag_ms=452
+2026-11-26T02:35:57 INFO [provision] committed offset 302
+2026-11-26T02:36:00 INFO [provision] processed batch 381 rows=52344
+2026-11-26T02:36:03 INFO [provision] partition 966 written rows=17887
+2026-11-26T02:36:06 DEBUG [provision] heartbeat ok lag_ms=1980
+2026-11-26T02:36:09 INFO [provision] partition 734 written rows=77862
+2026-11-26T02:36:12 INFO [provision] processed batch 27 rows=37630
+2026-11-26T02:36:15 DEBUG [provision] heartbeat ok lag_ms=2699
+2026-11-26T02:36:18 INFO [provision] processed batch 450 rows=23223
+2026-11-26T02:36:21 DEBUG [metrics] gc pause 3003ms
+2026-11-26T02:36:24 INFO [provision] partition 940 written rows=75713
+2026-11-26T02:36:27 INFO [provision] processed batch 291 rows=75506
+2026-11-26T02:36:30 DEBUG [metrics] gc pause 1189ms
+2026-11-26T02:36:33 INFO [provision] processed batch 910 rows=35720
+2026-11-26T02:36:36 INFO [provision] committed offset 76
+2026-11-26T02:36:39 INFO [provision] processed batch 688 rows=36978
+2026-11-26T02:36:42 DEBUG [metrics] gc pause 3284ms
+2026-11-26T02:36:45 WARN [provision] slow partition 380 took 893ms
+2026-11-26T02:36:48 DEBUG [provision] heartbeat ok lag_ms=2108
+2026-11-26T02:36:51 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:36:54 DEBUG [provision] schema check ok for partition 426
+2026-11-26T02:36:57 DEBUG [provision] schema check ok for partition 456
+2026-11-26T02:37:00 DEBUG [provision] heartbeat ok lag_ms=1089
+2026-11-26T02:37:03 DEBUG [metrics] gc pause 1365ms
+2026-11-26T02:37:06 DEBUG [provision] schema check ok for partition 22
+2026-11-26T02:37:09 DEBUG [provision] heartbeat ok lag_ms=3819
+2026-11-26T02:37:12 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:37:15 INFO [provision] committed offset 67
+2026-11-26T02:37:18 DEBUG [metrics] gc pause 475ms
+2026-11-26T02:37:21 DEBUG [provision] heartbeat ok lag_ms=505
+2026-11-26T02:37:24 DEBUG [provision] heartbeat ok lag_ms=718
+2026-11-26T02:37:27 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:37:30 DEBUG [metrics] gc pause 2529ms
+2026-11-26T02:37:33 DEBUG [metrics] gc pause 151ms
+2026-11-26T02:37:36 DEBUG [provision] schema check ok for partition 108
+2026-11-26T02:37:39 DEBUG [provision] schema check ok for partition 987
+2026-11-26T02:37:42 INFO [provision] partition 977 written rows=66392
+2026-11-26T02:37:45 WARN [provision] slow partition 357 took 502ms
+2026-11-26T02:37:48 INFO [provision] processed batch 509 rows=27223
+2026-11-26T02:37:51 DEBUG [provision] heartbeat ok lag_ms=33
+2026-11-26T02:37:54 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:37:57 INFO [provision] processed batch 559 rows=85928
+2026-11-26T02:38:00 WARN [provision] slow partition 834 took 1236ms
+2026-11-26T02:38:03 INFO [provision] processed batch 562 rows=68837
+2026-11-26T02:38:06 INFO [provision] processed batch 758 rows=80915
+2026-11-26T02:38:09 INFO [provision] committed offset 326
+2026-11-26T02:38:12 DEBUG [metrics] gc pause 411ms
+2026-11-26T02:38:15 INFO [provision] processed batch 945 rows=77325
+2026-11-26T02:38:18 DEBUG [metrics] gc pause 3417ms
+2026-11-26T02:38:21 DEBUG [provision] heartbeat ok lag_ms=3169
+2026-11-26T02:38:24 INFO [provision] processed batch 27 rows=78998
+2026-11-26T02:38:27 DEBUG [provision] heartbeat ok lag_ms=1855
+2026-11-26T02:38:30 DEBUG [provision] heartbeat ok lag_ms=560
+2026-11-26T02:38:33 INFO [provision] committed offset 529
+2026-11-26T02:38:36 INFO [provision] partition 751 written rows=11076
+2026-11-26T02:38:39 INFO [provision] partition 638 written rows=20663
+2026-11-26T02:38:42 WARN [provision] slow partition 272 took 790ms
+2026-11-26T02:38:45 INFO [provision] partition 725 written rows=44355
+2026-11-26T02:38:48 INFO [provision] processed batch 153 rows=54107
+2026-11-26T02:38:51 INFO [provision] partition 661 written rows=23768
+2026-11-26T02:38:54 DEBUG [metrics] gc pause 2566ms
+2026-11-26T02:38:57 DEBUG [provision] schema check ok for partition 861
+2026-11-26T02:39:00 INFO [provision] partition 562 written rows=9198
+2026-11-26T02:39:03 DEBUG [provision] heartbeat ok lag_ms=292
+2026-11-26T02:39:06 INFO [provision] committed offset 580
+2026-11-26T02:39:09 INFO [provision] committed offset 716
+2026-11-26T02:39:12 INFO [provision] partition 194 written rows=3520
+2026-11-26T02:39:15 DEBUG [provision] schema check ok for partition 505
+2026-11-26T02:39:18 DEBUG [metrics] gc pause 1870ms
+2026-11-26T02:39:21 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:39:24 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:39:27 INFO [provision] committed offset 258
+2026-11-26T02:39:30 DEBUG [metrics] gc pause 345ms
+2026-11-26T02:39:33 DEBUG [metrics] gc pause 1460ms
+2026-11-26T02:39:36 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:39:39 INFO [provision] committed offset 688
+2026-11-26T02:39:42 DEBUG [provision] schema check ok for partition 395
+2026-11-26T02:39:45 DEBUG [provision] schema check ok for partition 659
+2026-11-26T02:39:48 DEBUG [provision] heartbeat ok lag_ms=2420
+2026-11-26T02:39:51 WARN [provision] slow partition 752 took 2787ms
+2026-11-26T02:39:54 INFO [provision] committed offset 391
+2026-11-26T02:39:57 DEBUG [provision] schema check ok for partition 60
+2026-11-26T02:40:00 DEBUG [provision] schema check ok for partition 974
+2026-11-26T02:40:03 DEBUG [provision] heartbeat ok lag_ms=2276
+2026-11-26T02:40:06 INFO [provision] partition 2 written rows=89264
+2026-11-26T02:40:09 INFO [provision] processed batch 761 rows=75447
+2026-11-26T02:40:12 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:40:15 DEBUG [provision] schema check ok for partition 22
+2026-11-26T02:40:18 DEBUG [metrics] gc pause 900ms
+2026-11-26T02:40:21 WARN [provision] slow partition 46 took 1606ms
+2026-11-26T02:40:24 DEBUG [provision] schema check ok for partition 659
+2026-11-26T02:40:27 INFO [provision] processed batch 812 rows=45612
+2026-11-26T02:40:30 INFO [provision] processed batch 539 rows=85618
+2026-11-26T02:40:33 INFO [provision] processed batch 348 rows=7378
+2026-11-26T02:40:36 INFO [provision] processed batch 562 rows=29588
+2026-11-26T02:40:39 DEBUG [provision] schema check ok for partition 641
+2026-11-26T02:40:42 WARN [provision] slow partition 50 took 3124ms
+2026-11-26T02:40:45 INFO [provision] processed batch 360 rows=49597
+2026-11-26T02:40:48 DEBUG [provision] schema check ok for partition 951
+2026-11-26T02:40:51 DEBUG [provision] heartbeat ok lag_ms=3072
+2026-11-26T02:40:54 INFO [provision] partition 794 written rows=9851
+2026-11-26T02:40:57 INFO [provision] committed offset 268
+2026-11-26T02:41:00 DEBUG [provision] heartbeat ok lag_ms=1527
+2026-11-26T02:41:03 INFO [provision] processed batch 716 rows=24600
+2026-11-26T02:41:06 INFO [provision] processed batch 451 rows=53288
+2026-11-26T02:41:09 DEBUG [provision] heartbeat ok lag_ms=2072
+2026-11-26T02:41:12 DEBUG [provision] heartbeat ok lag_ms=2508
+2026-11-26T02:41:15 DEBUG [metrics] gc pause 2142ms
+2026-11-26T02:41:18 INFO [provision] partition 625 written rows=2880
+2026-11-26T02:41:21 INFO [provision] committed offset 858
+2026-11-26T02:41:24 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:41:27 DEBUG [provision] heartbeat ok lag_ms=3145
+2026-11-26T02:41:30 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:41:33 WARN [provision] slow partition 24 took 3241ms
+2026-11-26T02:41:36 INFO [provision] processed batch 286 rows=25677
+2026-11-26T02:41:39 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:41:42 DEBUG [metrics] gc pause 1366ms
+2026-11-26T02:41:45 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:41:48 INFO [provision] committed offset 915
+2026-11-26T02:41:51 WARN [provision] slow partition 54 took 1019ms
+2026-11-26T02:41:54 DEBUG [provision] schema check ok for partition 37
+2026-11-26T02:41:57 INFO [provision] processed batch 219 rows=56640
+2026-11-26T02:42:00 INFO [provision] partition 569 written rows=57275
+2026-11-26T02:42:03 WARN [provision] slow partition 904 took 1938ms
+2026-11-26T02:42:06 WARN [provision] slow partition 874 took 3167ms
+2026-11-26T02:42:09 WARN [provision] slow partition 966 took 3644ms
+2026-11-26T02:42:12 WARN [provision] slow partition 255 took 2714ms
+2026-11-26T02:42:15 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:42:18 INFO [provision] committed offset 509
+2026-11-26T02:42:21 DEBUG [provision] heartbeat ok lag_ms=1881
+2026-11-26T02:42:24 INFO [provision] processed batch 781 rows=4377
+2026-11-26T02:42:27 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:42:30 INFO [provision] processed batch 119 rows=1400
+2026-11-26T02:42:33 INFO [provision] committed offset 822
+2026-11-26T02:42:36 INFO [provision] committed offset 868
+2026-11-26T02:42:39 DEBUG [provision] heartbeat ok lag_ms=44
+2026-11-26T02:42:42 INFO [provision] processed batch 591 rows=61822
+2026-11-26T02:42:45 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:42:48 WARN [provision] slow partition 117 took 1637ms
+2026-11-26T02:42:51 DEBUG [provision] heartbeat ok lag_ms=2047
+2026-11-26T02:42:54 DEBUG [provision] schema check ok for partition 267
+2026-11-26T02:42:57 INFO [provision] processed batch 288 rows=30279
+2026-11-26T02:43:00 INFO [provision] partition 763 written rows=89000
+2026-11-26T02:43:03 DEBUG [provision] schema check ok for partition 735
+2026-11-26T02:43:06 INFO [provision] committed offset 129
+2026-11-26T02:43:09 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:43:12 INFO [provision] processed batch 349 rows=36201
+2026-11-26T02:43:15 INFO [provision] processed batch 174 rows=51012
+2026-11-26T02:43:18 INFO [provision] committed offset 536
+2026-11-26T02:43:21 DEBUG [provision] schema check ok for partition 365
+2026-11-26T02:43:24 INFO [provision] committed offset 925
+2026-11-26T02:43:27 WARN [provision] slow partition 393 took 2082ms
+2026-11-26T02:43:30 DEBUG [provision] schema check ok for partition 925
+2026-11-26T02:43:33 DEBUG [metrics] gc pause 2743ms
+2026-11-26T02:43:36 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:43:39 DEBUG [provision] heartbeat ok lag_ms=726
+2026-11-26T02:43:42 DEBUG [metrics] gc pause 2284ms
+2026-11-26T02:43:45 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:43:48 INFO [provision] partition 311 written rows=34425
+2026-11-26T02:43:51 DEBUG [metrics] gc pause 3151ms
+2026-11-26T02:43:54 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:43:57 INFO [provision] processed batch 636 rows=9118
+2026-11-26T02:44:00 WARN [provision] slow partition 449 took 917ms
+2026-11-26T02:44:03 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:44:06 DEBUG [provision] schema check ok for partition 772
+2026-11-26T02:44:09 DEBUG [metrics] gc pause 741ms
+2026-11-26T02:44:12 INFO [provision] processed batch 14 rows=21768
+2026-11-26T02:44:15 INFO [provision] committed offset 658
+2026-11-26T02:44:18 WARN [provision] slow partition 161 took 1214ms
+2026-11-26T02:44:21 DEBUG [provision] schema check ok for partition 742
+2026-11-26T02:44:24 WARN [provision] slow partition 72 took 461ms
+2026-11-26T02:44:27 DEBUG [provision] schema check ok for partition 504
+2026-11-26T02:44:30 INFO [provision] processed batch 841 rows=69556
+2026-11-26T02:44:33 DEBUG [provision] schema check ok for partition 46
+2026-11-26T02:44:36 DEBUG [provision] schema check ok for partition 969
+2026-11-26T02:44:39 WARN [provision] slow partition 518 took 1830ms
+2026-11-26T02:44:42 INFO [provision] committed offset 723
+2026-11-26T02:44:45 WARN [provision] slow partition 868 took 1481ms
+2026-11-26T02:44:48 INFO [provision] committed offset 774
+2026-11-26T02:44:51 WARN [provision] slow partition 257 took 3759ms
+2026-11-26T02:44:54 INFO [provision] processed batch 644 rows=87380
+2026-11-26T02:44:57 INFO [provision] partition 642 written rows=45138
+2026-11-26T02:45:00 DEBUG [metrics] gc pause 2259ms
+2026-11-26T02:45:03 DEBUG [provision] schema check ok for partition 199
+2026-11-26T02:45:06 DEBUG [metrics] gc pause 1549ms
+2026-11-26T02:45:09 DEBUG [provision] schema check ok for partition 618
+2026-11-26T02:45:12 DEBUG [provision] heartbeat ok lag_ms=2491
+2026-11-26T02:45:15 DEBUG [provision] schema check ok for partition 45
+2026-11-26T02:45:18 DEBUG [provision] schema check ok for partition 813
+2026-11-26T02:45:21 INFO [provision] committed offset 704
+2026-11-26T02:45:24 DEBUG [metrics] gc pause 1416ms
+2026-11-26T02:45:27 DEBUG [metrics] gc pause 73ms
+2026-11-26T02:45:30 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:45:33 DEBUG [provision] heartbeat ok lag_ms=3265
+2026-11-26T02:45:36 INFO [provision] partition 723 written rows=70056
+2026-11-26T02:45:39 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:45:42 INFO [provision] processed batch 78 rows=48043
+2026-11-26T02:45:45 DEBUG [metrics] gc pause 3813ms
+2026-11-26T02:45:48 INFO [provision] partition 829 written rows=42776
+2026-11-26T02:45:51 INFO [provision] committed offset 621
+2026-11-26T02:45:54 INFO [provision] partition 356 written rows=36831
+2026-11-26T02:45:57 DEBUG [provision] heartbeat ok lag_ms=821
+2026-11-26T02:46:00 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:46:03 INFO [provision] partition 667 written rows=65415
+2026-11-26T02:46:06 INFO [provision] partition 149 written rows=46882
+2026-11-26T02:46:09 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:46:12 INFO [provision] committed offset 47
+2026-11-26T02:46:15 WARN [provision] slow partition 846 took 248ms
+2026-11-26T02:46:18 INFO [provision] processed batch 454 rows=67632
+2026-11-26T02:46:21 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:46:24 INFO [provision] processed batch 36 rows=43054
+2026-11-26T02:46:27 WARN [provision] slow partition 496 took 2594ms
+2026-11-26T02:46:30 DEBUG [provision] schema check ok for partition 731
+2026-11-26T02:46:33 DEBUG [metrics] gc pause 860ms
+2026-11-26T02:46:36 DEBUG [metrics] gc pause 1107ms
+2026-11-26T02:46:39 INFO [provision] committed offset 996
+2026-11-26T02:46:42 INFO [provision] partition 87 written rows=47699
+2026-11-26T02:46:45 DEBUG [provision] heartbeat ok lag_ms=3013
+2026-11-26T02:46:48 DEBUG [metrics] gc pause 1299ms
+2026-11-26T02:46:51 DEBUG [provision] schema check ok for partition 426
+2026-11-26T02:46:54 INFO [provision] partition 521 written rows=21481
+2026-11-26T02:46:57 INFO [provision] partition 669 written rows=32729
+2026-11-26T02:47:00 INFO [provision] partition 559 written rows=45829
+2026-11-26T02:47:03 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:47:06 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:47:09 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:47:12 DEBUG [provision] schema check ok for partition 70
+2026-11-26T02:47:15 DEBUG [provision] schema check ok for partition 31
+2026-11-26T02:47:18 INFO [provision] partition 785 written rows=12268
+2026-11-26T02:47:21 DEBUG [provision] schema check ok for partition 314
+2026-11-26T02:47:24 INFO [provision] processed batch 63 rows=78092
+2026-11-26T02:47:27 WARN [provision] slow partition 423 took 2097ms
+2026-11-26T02:47:30 DEBUG [metrics] gc pause 1356ms
+2026-11-26T02:47:33 DEBUG [provision] schema check ok for partition 849
+2026-11-26T02:47:36 DEBUG [metrics] gc pause 1945ms
+2026-11-26T02:47:39 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:47:42 INFO [provision] partition 1 written rows=18572
+2026-11-26T02:47:45 INFO [provision] partition 962 written rows=62747
+2026-11-26T02:47:48 DEBUG [provision] heartbeat ok lag_ms=473
+2026-11-26T02:47:51 DEBUG [metrics] gc pause 2703ms
+2026-11-26T02:47:54 INFO [provision] processed batch 799 rows=17739
+2026-11-26T02:47:57 INFO [provision] committed offset 429
+2026-11-26T02:48:00 DEBUG [provision] schema check ok for partition 988
+2026-11-26T02:48:03 DEBUG [metrics] gc pause 1546ms
+2026-11-26T02:48:06 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:48:09 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:48:12 INFO [provision] partition 15 written rows=31718
+2026-11-26T02:48:15 INFO [provision] partition 599 written rows=84085
+2026-11-26T02:48:18 DEBUG [metrics] gc pause 1484ms
+2026-11-26T02:48:21 WARN [provision] slow partition 338 took 1640ms
+2026-11-26T02:48:24 INFO [provision] partition 644 written rows=23218
+2026-11-26T02:48:27 INFO [provision] starting stopped instance i-0a1b2c3d4e5f60718 (r5.4xlarge, on-demand, no capacity reservation)
+2026-11-26T02:48:30 ERROR [provision] botocore.exceptions.ClientError: An error occurred (InsufficientInstanceCapacity) when calling the StartInstances operation (reached max retries: 4): We currently do not have sufficient r5.4xlarge capacity in the Availability Zone you requested (ap-south-1a). Our system will be working on provisioning additional capacity. You can currently get r5.4xlarge capacity by not specifying an Availability Zone in your request or choosing ap-south-1b, ap-south-1c.
+2026-11-26T02:48:33 FATAL [provision] step failed: EC2 instance i-0a1b2c3d4e5f60718 did not reach state 'running'; Ab Initio co>operating system host unavailable
+2026-11-26T02:48:36 INFO [provision] processed batch 877 rows=76809
+2026-11-26T02:48:39 INFO [scheduler] lease renewed for ABI_GL_LOAD
