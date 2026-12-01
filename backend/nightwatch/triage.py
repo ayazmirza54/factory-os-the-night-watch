@@ -46,7 +46,8 @@ def run(incident_id: str, pack: dict):
             break
         meta["attempts"] += 1
         try:
-            out, usage = llm.json_call(config.TRIAGE_MODEL, p, Decision, system=SYSTEM, timeout_ms=int(left * 1000))
+            out, usage = llm.json_call(config.TRIAGE_MODEL, p, Decision, system=SYSTEM, timeout_ms=int(left * 1000),
+                                       thinking=config.TRIAGE_THINKING)
             meta["prompt_tokens"] += usage["prompt_tokens"]
             meta["output_tokens"] += usage["output_tokens"]
             decision = Decision.model_validate(out)
