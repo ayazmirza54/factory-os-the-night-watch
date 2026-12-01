@@ -1,0 +1,40 @@
+<template>
+  <style>
+    #metrics-root { position: absolute; inset: 0; background: #0a0a0a; overflow: hidden; font-family: Geist; color: #f4f4f5; }
+    #metrics-shot { position: absolute; inset: 0; clip-path: inset(272px 0px 0px 0px round 0px); }
+    #metrics-cam { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; transform-origin: 0 0; }
+    #metrics-cam img { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+    #metrics-title { position: absolute; left: 150px; top: 120px; font: 700 104px/1 Geist; letter-spacing: -0.045em; }
+    #metrics-root .cap { position: absolute; left: 150px; top: 772px; font: 700 92px/1.05 Geist; letter-spacing: -0.045em; }
+    #metrics-root span { display: inline-block; }
+    #metrics-root .sp { background: linear-gradient(90deg, #ff7a1a, #ff4fa3 30%, #b65cff 55%, #5b8cff 80%, #2fd6ff);
+      -webkit-background-clip: text; background-clip: text; color: transparent; padding-bottom: 6px; }
+    #metrics-root .chip { position: absolute; right: 150px; top: 138px; font: 500 34px GeistMono; color: #ffb21a; padding: 14px 24px;
+      border-radius: 16px; background: rgba(255,178,26,.12); border: 1px solid rgba(255,178,26,.45); }
+    #metrics-cursor { position: absolute; left: 0; top: 0; width: 46px; height: 66px; transform-origin: 0 0; filter: drop-shadow(0 6px 14px rgba(0,0,0,.45)); }
+  </style>
+  <div id="metrics-root" data-composition-id="metrics" data-width="1920" data-height="1080" data-motion-blur="on">
+    <div id="metrics-shot" class="clip" data-start="0" data-duration="7.2" data-layout-allow-overflow>
+      <div id="metrics-cam"><img id="metrics-i0" src="assets/ui/metrics-top.png" alt="" /><img id="metrics-i1" src="assets/ui/metrics-eval.png" alt="" /></div>
+    </div>
+    <div id="metrics-title" class="clip" data-start="0" data-duration="3.6"><span>Measured,</span> <span>not</span> <span>claimed.</span></div>
+    <div id="metrics-chip" class="clip chip" data-start="2.1" data-duration="1.5">unsafe automatic actions: 0%</div><div id="metrics-cap" class="clip cap" data-start="3.6" data-duration="3.6"><span>36</span> <span>test</span> <span>incidents.</span> <span class="sp">Zero</span> <span>unsafe</span> <span>fixes.</span></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    gsap.set("#metrics-cam", {"scale": 1.3, "x": -288.0, "y": 344.5});
+    gsap.set("#metrics-i1", { opacity: 0 });
+    tl.fromTo("#metrics-title span", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.15, stagger: 0.07, ease: "power4.out" }, 0.08);
+    tl.to("#metrics-cam", { ...{"scale": 2.4, "x": -1596.0, "y": 64.0}, duration: 0.8, ease: "power2.inOut" }, 1.6);
+    tl.fromTo("#metrics-chip", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.18, ease: "power4.out" }, 2.12);
+    tl.to("#metrics-chip", { opacity: 0, filter: "blur(8px)", duration: 0.2, ease: "power3.in" }, 3.38);
+    tl.to("#metrics-i0", { opacity: 0, duration: 0.09, ease: "power2.in" }, 3.9);
+    tl.to("#metrics-i1", { opacity: 1, duration: 0.14, ease: "power2.out" }, 3.9899999999999998);
+    tl.to("#metrics-title", { opacity: 0, filter: "blur(8px)", duration: 0.22, ease: "power3.in" }, 3.35);
+    tl.to("#metrics-cam", { ...{"scale": 1.25, "x": 157.5, "y": -70.0}, duration: 0.8, ease: "power2.inOut" }, 3.6);
+    tl.to("#metrics-shot", { clipPath: "inset(110px 280px 360px 280px round 18px)", duration: 0.8, ease: "power2.inOut" }, 3.6);
+    tl.fromTo("#metrics-cap span", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.15, stagger: 0.07, ease: "power4.out" }, 4.05);
+    tl.to(["#metrics-shot", "#metrics-cap"], { opacity: 0, filter: "blur(8px)", duration: 0.22, ease: "power3.in" }, 6.96);
+    window.__timelines["metrics"] = tl;
+  </script>
+</template>

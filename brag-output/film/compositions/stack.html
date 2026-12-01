@@ -1,0 +1,25 @@
+<template>
+  <style>
+    #stack-root { position: absolute; inset: 0; background: #0c0c0e; overflow: hidden; font-family: Geist; color: #f4f4f5; }
+    #stack-k { position: absolute; left: 150px; top: 150px; font: 700 120px/1 Geist; letter-spacing: -0.045em; }
+    #stack-root span { display: inline-block; }
+    #stack-lines { position: absolute; left: 150px; top: 380px; }
+    #stack-root .ln { font: 600 64px/1.2 Geist; letter-spacing: -0.03em; margin-bottom: 44px; }
+    #stack-root .ln b { display: inline-block; width: 92px; font: 500 48px GeistMono; color: #a1a1aa; }
+    #stack-chips { position: absolute; left: 150px; top: 380px; width: 1620px; display: flex; flex-wrap: wrap; gap: 22px; }
+    #stack-chips i { font: 500 52px Geist; font-style: normal; letter-spacing: -0.02em; padding: 18px 32px; border-radius: 22px;
+      background: #17171a; border: 1px solid rgba(255,255,255,.1); }
+  </style>
+  <div id="stack-root" data-composition-id="stack" data-width="1920" data-height="1080">
+    <div id="stack-k" class="clip" data-start="0" data-duration="4.8"><span>Built</span> <span>with</span></div>
+    <div id="stack-lines" class="clip" data-start="0" data-duration="4.8"></div>
+    <div class="clip" id="stack-cw" data-start="0" data-duration="4.8"><div id="stack-chips"><i>Gemini 3.8 Flash</i><i>Gemini Live API</i><i>WebMCP</i><i>Next.js 16</i><i>FastAPI</i><i>Postgres</i><i>Vercel</i></div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#stack-k span", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.15, stagger: 0.07, ease: "power4.out" }, 0.08);
+    tl.fromTo("#stack-chips i", { opacity: 0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.14, stagger: 0.12, ease: "power4.out" }, 0.6);
+    tl.to("#stack-root > .clip", { opacity: 0, filter: "blur(8px)", duration: 0.22, ease: "power3.in" }, 4.56);
+    window.__timelines["stack"] = tl;
+  </script>
+</template>

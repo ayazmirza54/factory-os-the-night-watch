@@ -82,5 +82,95 @@
     "y": 213,
     "width": 1248,
     "height": 240
+  },
+  "res-panel": {
+    "x": 1164,
+    "y": 257,
+    "width": 420,
+    "height": 583
+  },
+  "metrics-eval": {
+    "x": 336,
+    "y": 209,
+    "width": 612,
+    "height": 358
+  },
+  "forge-bay": {
+    "x": 352,
+    "y": 678,
+    "width": 604,
+    "height": 169
+  },
+  "hi-card": {
+    "x": 336,
+    "y": 160,
+    "width": 844,
+    "height": 305
+  },
+  "ct-sim": {
+    "x": 336,
+    "y": 593,
+    "width": 1248,
+    "height": 154
+  },
+  "ct-fire": {
+    "x": 1499,
+    "y": 684,
+    "width": 69,
+    "height": 32
+  },
+  "gate-start": {
+    "x": 912,
+    "y": 208,
+    "width": 96,
+    "height": 96
+  },
+  "gate-panel": {
+    "x": 752,
+    "y": 161,
+    "width": 416,
+    "height": 551
+  },
+  "br-table": {
+    "x": 336,
+    "y": 317,
+    "width": 804,
+    "height": 227
+  },
+  "br-kpis": {
+    "x": 336,
+    "y": 213,
+    "width": 804,
+    "height": 88
+  },
+  "br-play": {
+    "x": 1164,
+    "y": 257,
+    "width": 420,
+    "height": 583
+  },
+  "mt-unsafe": {
+    "x": 966,
+    "y": 213,
+    "width": 198,
+    "height": 84
+  },
+  "mt-kpis": {
+    "x": 336,
+    "y": 213,
+    "width": 1248,
+    "height": 84
+  },
+  "forge-floor": {
+    "x": 336,
+    "y": 396,
+    "width": 1248,
+    "height": 126
+  },
+  "forge-gate": {
+    "x": 352,
+    "y": 594,
+    "width": 1216,
+    "height": 20
   }
 }

@@ -1,0 +1,35 @@
+<template>
+  <style>
+    #brief-root { position: absolute; inset: 0; background: #0a0a0a; overflow: hidden; font-family: Geist; color: #f4f4f5; }
+    #brief-shot { position: absolute; inset: 0; clip-path: inset(272px 0px 0px 0px round 0px); }
+    #brief-cam { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; transform-origin: 0 0; }
+    #brief-cam img { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+    #brief-title { position: absolute; left: 150px; top: 120px; font: 700 104px/1 Geist; letter-spacing: -0.045em; }
+    #brief-root .cap { position: absolute; left: 150px; top: 772px; font: 700 92px/1.05 Geist; letter-spacing: -0.045em; }
+    #brief-root span { display: inline-block; }
+    #brief-root .sp { background: linear-gradient(90deg, #ff7a1a, #ff4fa3 30%, #b65cff 55%, #5b8cff 80%, #2fd6ff);
+      -webkit-background-clip: text; background-clip: text; color: transparent; padding-bottom: 6px; }
+    #brief-root .chip { position: absolute; right: 150px; top: 138px; font: 500 34px GeistMono; color: #ffb21a; padding: 14px 24px;
+      border-radius: 16px; background: rgba(255,178,26,.12); border: 1px solid rgba(255,178,26,.45); }
+    #brief-cursor { position: absolute; left: 0; top: 0; width: 46px; height: 66px; transform-origin: 0 0; filter: drop-shadow(0 6px 14px rgba(0,0,0,.45)); }
+  </style>
+  <div id="brief-root" data-composition-id="brief" data-width="1920" data-height="1080" data-motion-blur="on">
+    <div id="brief-shot" class="clip" data-start="0" data-duration="7.2" data-layout-allow-overflow>
+      <div id="brief-cam"><img id="brief-i0" src="assets/ui/briefing.png" alt="" /></div>
+    </div>
+    <div id="brief-title" class="clip" data-start="0" data-duration="3.6"><span>09:00.</span> <span>Your</span> <span>shift,</span> <span>briefed.</span></div>
+    <div id="brief-cap" class="clip cap" data-start="3.6" data-duration="3.6"><span>Spoken</span> <span>in</span> <span>two</span> <span>minutes.</span> <span class="sp">Ask</span> <span>follow-ups.</span></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    gsap.set("#brief-cam", {"scale": 1.4, "x": -73.2, "y": 146.8});
+    tl.fromTo("#brief-title span", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.15, stagger: 0.07, ease: "power4.out" }, 0.08);
+    tl.to("#brief-cam", { ...{"scale": 1.3, "x": -826.2, "y": -37.1}, duration: 0.8, ease: "power2.inOut" }, 1.9);
+    tl.to("#brief-title", { opacity: 0, filter: "blur(8px)", duration: 0.22, ease: "power3.in" }, 3.35);
+    tl.to("#brief-cam", { ...{"scale": 1.0, "x": 0.0, "y": -55.0}, duration: 0.8, ease: "power2.inOut" }, 3.6);
+    tl.to("#brief-shot", { clipPath: "inset(110px 280px 360px 280px round 18px)", duration: 0.8, ease: "power2.inOut" }, 3.6);
+    tl.fromTo("#brief-cap span", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.15, stagger: 0.07, ease: "power4.out" }, 4.05);
+    tl.to(["#brief-shot", "#brief-cap"], { opacity: 0, filter: "blur(8px)", duration: 0.22, ease: "power3.in" }, 6.96);
+    window.__timelines["brief"] = tl;
+  </script>
+</template>
