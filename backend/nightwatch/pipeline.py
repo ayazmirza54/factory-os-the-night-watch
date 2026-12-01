@@ -11,6 +11,7 @@ from . import collector, executor, gate, intake, prefilter, push, triage
 from .simulator import Simulator
 from .store import Audit, make_store
 
+STUCK_AFTER_S = 90  # longer than Vercel's 60 s maxDuration: a TRIAGING incident this old was killed mid-triage
 STATE = {"AUTO": "AUTO", "GATE": "GATE", "ESCALATE": "HUMAN", "HELD": "HELD"}
 
 
@@ -116,6 +117,22 @@ class NightWatch:
                 raise ValueError(choice)
             self.save(inc)
             return inc
+
+    def recover_stuck(self, now=None):
+        """Escalate incidents whose triage never finished (function timeout or crash), so no alert is lost."""
+        now = now or time.time()
+        for inc in self.store.list("incidents"):
+            if inc["state"] != "TRIAGING" or now - inc["timeline"]["alert_received"] < STUCK_AFTER_S:
+                continue
+            with self.store.locked():
+                inc = self.store.get("incidents", inc["id"])
+                if inc["state"] != "TRIAGING":  # another instance got there first
+                    continue
+                reason = "triage did not finish (function timed out or crashed)"
+                inc.update(decision=None, state="HUMAN", routed_to=self.sim.jobs[inc["job"]]["owner"],
+                           gate={"tier": "ESCALATE", "confidence": 0.0, "raw_score": 0.0, "reasons": [reason]})
+                self.audit.append("escalated", inc["id"], {"to": inc["routed_to"], "reasons": [reason]})
+                self.save(inc)
 
     def reset(self):
         self.store.clear()

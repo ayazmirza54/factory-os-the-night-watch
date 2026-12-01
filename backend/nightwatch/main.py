@@ -7,7 +7,7 @@ import statistics
 from fastapi import APIRouter, FastAPI, Header, HTTPException
 from pydantic import BaseModel
 
-from . import config, intake, push, voice
+from . import config, intake, line, push, voice
 from .collector import load_seed
 from .executor import NotReleased
 from .pipeline import NightWatch
@@ -16,6 +16,7 @@ from .store import MemoryStore, verify_chain
 app = FastAPI(title="Factory OS: Night Watch", docs_url="/api/docs", openapi_url="/api/openapi.json")
 api = APIRouter(prefix="/api")
 nw = NightWatch()
+office = line.OfficeLine(nw)
 
 
 class HumanDecision(BaseModel):
@@ -93,6 +94,7 @@ def seed_list():
 
 @api.get("/incidents")
 def incidents():
+    nw.recover_stuck()
     return sorted(nw.store.list("incidents"), key=lambda i: i["timeline"]["alert_received"], reverse=True)
 
 
@@ -124,6 +126,31 @@ def audit():
 def simulator():
     s = nw.sim
     return {"jobs": s.jobs, "disk_usage_pct": s.disk, "db_connections": s.db}
+
+
+# ---------- the office line: stations 1-6 ----------
+
+@api.get("/line")
+def line_state():
+    return {"stations": line.STATIONS, "items": office.items(), "report": office.report(), "seed": office.seed_list()}
+
+
+@api.post("/line/{station}/trigger/{seed_id}")
+def line_trigger(station: str, seed_id: str):
+    try:
+        return office.trigger(station, seed_id)
+    except KeyError:
+        raise HTTPException(404, f"{station}/{seed_id}")
+
+
+@api.post("/line/items/{item_id}/decision")
+def line_decide(item_id: str, body: HumanDecision):
+    try:
+        return office.decide(item_id, body.choice, body.note)
+    except KeyError:
+        raise HTTPException(404)
+    except (NotReleased, ValueError) as e:
+        raise HTTPException(409, str(e))
 
 
 # ---------- push ----------

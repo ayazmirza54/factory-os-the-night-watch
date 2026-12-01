@@ -13,6 +13,7 @@ import { ThemeToggle } from "@/components/theme-toggle";
 import { cn } from "@/lib/utils";
 
 const NAV = [
+  { href: "/line", label: "Office Line" },
   { href: "/", label: "Control Room" },
   { href: "/gate", label: "Gate" },
   { href: "/briefing", label: "Briefing" },
