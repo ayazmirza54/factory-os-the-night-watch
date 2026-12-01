@@ -76,7 +76,7 @@ check is a guard against the *model* acting alone, not against a malicious opera
 ```bash
 pip install -r requirements-dev.txt && npm install
 cp .env.example .env            # add GEMINI_API_KEY to use Gemini; without it triage falls back to a labelled keyword baseline
-make seed                       # data/: 8 jobs + runbooks, 30 incidents (8 hard), voice script, baseline template
+make seed                       # data/: 11 jobs + runbooks, 36 incidents (8 hard, INC-031..036 = AWS/Ab Initio), voice script, baseline template
 make test                       # 56 tests: every gate branch, evidence check, action map, confirm phrases, voice tools, audit chain
 make eval                       # 30-incident triage eval -> data/eval_results.json (Metrics page reads it)
 make calibrate                  # eval + isotonic fit into config/calibration.json if ECE > 0.1
@@ -85,7 +85,7 @@ make api & make ui              # FastAPI :8000 + Next.js :3000
 ```
 
 Record yourself: put `data/voice/U01.wav … U30.wav` (16 kHz mono 16-bit) to make the voice eval use audio
-instead of text. Time yourself on the same 30 incidents in `data/baseline.csv`; the Metrics page picks it up.
+instead of text. Time yourself on the same incidents in `data/baseline.csv`; the Metrics page picks it up.
 
 ## Deploy
 

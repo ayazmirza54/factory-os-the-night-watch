@@ -96,5 +96,43 @@
     ],
     "owner": "aml_screen-owner@example.invalid",
     "runbook": "runbooks/AML_SCREEN.md"
+  },
+  "ABI_GL_LOAD": {
+    "host": "sim-abi-ec2-01",
+    "db": "sim-rs-01",
+    "feed": "gl_extract",
+    "steps": [
+      "provision",
+      "extract",
+      "transform",
+      "copy_to_redshift"
+    ],
+    "owner": "abi_gl_load-owner@example.invalid",
+    "runbook": "runbooks/ABI_GL_LOAD.md"
+  },
+  "RS_DAILY_MART": {
+    "host": "sim-abi-ec2-02",
+    "db": "sim-rs-01",
+    "feed": "rs_stage",
+    "steps": [
+      "extract",
+      "copy",
+      "merge"
+    ],
+    "owner": "rs_daily_mart-owner@example.invalid",
+    "runbook": "runbooks/RS_DAILY_MART.md"
+  },
+  "ABI_CUSTOMER_360": {
+    "host": "sim-abi-ec2-02",
+    "db": "sim-rs-02",
+    "feed": "crm_s3",
+    "steps": [
+      "extract",
+      "authorize",
+      "transform",
+      "publish"
+    ],
+    "owner": "abi_customer_360-owner@example.invalid",
+    "runbook": "runbooks/ABI_CUSTOMER_360.md"
   }
 }

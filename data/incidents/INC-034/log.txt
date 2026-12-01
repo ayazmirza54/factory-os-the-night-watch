@@ -1,0 +1,351 @@
+2026-11-26T02:30:00 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:30:03 INFO [extract] processed batch 138 rows=46140
+2026-11-26T02:30:06 INFO [extract] partition 767 written rows=83197
+2026-11-26T02:30:09 DEBUG [metrics] gc pause 111ms
+2026-11-26T02:30:12 DEBUG [metrics] gc pause 2835ms
+2026-11-26T02:30:15 INFO [extract] partition 109 written rows=7846
+2026-11-26T02:30:18 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:30:21 DEBUG [extract] heartbeat ok lag_ms=3728
+2026-11-26T02:30:24 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:30:27 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:30:30 DEBUG [extract] heartbeat ok lag_ms=884
+2026-11-26T02:30:33 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:30:36 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:30:39 DEBUG [metrics] gc pause 3268ms
+2026-11-26T02:30:42 INFO [extract] committed offset 163
+2026-11-26T02:30:45 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:30:48 INFO [extract] committed offset 121
+2026-11-26T02:30:51 INFO [extract] partition 428 written rows=22021
+2026-11-26T02:30:54 DEBUG [metrics] gc pause 1497ms
+2026-11-26T02:30:57 WARN [extract] slow partition 576 took 2622ms
+2026-11-26T02:31:00 WARN [extract] slow partition 986 took 3841ms
+2026-11-26T02:31:03 WARN [extract] slow partition 408 took 266ms
+2026-11-26T02:31:06 INFO [extract] committed offset 613
+2026-11-26T02:31:09 INFO [extract] processed batch 598 rows=75294
+2026-11-26T02:31:12 INFO [extract] partition 77 written rows=40131
+2026-11-26T02:31:15 WARN [extract] slow partition 941 took 3122ms
+2026-11-26T02:31:18 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:31:21 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:31:24 INFO [extract] committed offset 358
+2026-11-26T02:31:27 INFO [extract] partition 789 written rows=67591
+2026-11-26T02:31:30 DEBUG [extract] schema check ok for partition 932
+2026-11-26T02:31:33 DEBUG [extract] schema check ok for partition 428
+2026-11-26T02:31:36 WARN [extract] slow partition 694 took 1996ms
+2026-11-26T02:31:39 INFO [extract] processed batch 330 rows=16415
+2026-11-26T02:31:42 DEBUG [extract] schema check ok for partition 883
+2026-11-26T02:31:45 INFO [extract] processed batch 406 rows=61812
+2026-11-26T02:31:48 DEBUG [extract] schema check ok for partition 946
+2026-11-26T02:31:51 WARN [extract] slow partition 69 took 1537ms
+2026-11-26T02:31:54 INFO [extract] processed batch 321 rows=81772
+2026-11-26T02:31:57 WARN [extract] slow partition 423 took 1874ms
+2026-11-26T02:32:00 INFO [extract] processed batch 318 rows=22717
+2026-11-26T02:32:03 INFO [extract] partition 387 written rows=81000
+2026-11-26T02:32:06 WARN [extract] slow partition 48 took 197ms
+2026-11-26T02:32:09 INFO [extract] partition 706 written rows=53091
+2026-11-26T02:32:12 INFO [extract] processed batch 710 rows=83322
+2026-11-26T02:32:15 DEBUG [metrics] gc pause 2071ms
+2026-11-26T02:32:18 WARN [extract] slow partition 33 took 423ms
+2026-11-26T02:32:21 DEBUG [extract] schema check ok for partition 146
+2026-11-26T02:32:24 INFO [extract] processed batch 880 rows=83528
+2026-11-26T02:32:27 INFO [extract] committed offset 29
+2026-11-26T02:32:30 INFO [extract] committed offset 185
+2026-11-26T02:32:33 DEBUG [extract] heartbeat ok lag_ms=2303
+2026-11-26T02:32:36 INFO [extract] processed batch 179 rows=77133
+2026-11-26T02:32:39 INFO [extract] partition 272 written rows=51102
+2026-11-26T02:32:42 INFO [extract] committed offset 920
+2026-11-26T02:32:45 DEBUG [metrics] gc pause 3637ms
+2026-11-26T02:32:48 INFO [extract] partition 524 written rows=61822
+2026-11-26T02:32:51 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:32:54 DEBUG [extract] heartbeat ok lag_ms=2451
+2026-11-26T02:32:57 WARN [extract] slow partition 283 took 3092ms
+2026-11-26T02:33:00 DEBUG [metrics] gc pause 1287ms
+2026-11-26T02:33:03 DEBUG [metrics] gc pause 3550ms
+2026-11-26T02:33:06 DEBUG [metrics] gc pause 3542ms
+2026-11-26T02:33:09 INFO [extract] partition 585 written rows=80836
+2026-11-26T02:33:12 DEBUG [extract] heartbeat ok lag_ms=1428
+2026-11-26T02:33:15 DEBUG [metrics] gc pause 3782ms
+2026-11-26T02:33:18 WARN [extract] slow partition 147 took 2258ms
+2026-11-26T02:33:21 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:33:24 INFO [extract] committed offset 8
+2026-11-26T02:33:27 INFO [extract] processed batch 68 rows=72854
+2026-11-26T02:33:30 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:33:33 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:33:36 DEBUG [extract] heartbeat ok lag_ms=1738
+2026-11-26T02:33:39 DEBUG [metrics] gc pause 3489ms
+2026-11-26T02:33:42 INFO [extract] processed batch 579 rows=72143
+2026-11-26T02:33:45 DEBUG [extract] heartbeat ok lag_ms=1293
+2026-11-26T02:33:48 INFO [extract] processed batch 289 rows=89153
+2026-11-26T02:33:51 WARN [extract] slow partition 620 took 2606ms
+2026-11-26T02:33:54 DEBUG [extract] heartbeat ok lag_ms=1857
+2026-11-26T02:33:57 INFO [extract] partition 64 written rows=4669
+2026-11-26T02:34:00 WARN [extract] slow partition 632 took 1508ms
+2026-11-26T02:34:03 DEBUG [metrics] gc pause 1196ms
+2026-11-26T02:34:06 WARN [extract] slow partition 615 took 693ms
+2026-11-26T02:34:09 DEBUG [extract] heartbeat ok lag_ms=672
+2026-11-26T02:34:12 INFO [extract] processed batch 693 rows=67705
+2026-11-26T02:34:15 INFO [extract] partition 834 written rows=12770
+2026-11-26T02:34:18 INFO [extract] committed offset 559
+2026-11-26T02:34:21 DEBUG [extract] schema check ok for partition 329
+2026-11-26T02:34:24 INFO [extract] processed batch 854 rows=61976
+2026-11-26T02:34:27 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:34:30 INFO [extract] processed batch 724 rows=49924
+2026-11-26T02:34:33 DEBUG [extract] heartbeat ok lag_ms=2488
+2026-11-26T02:34:36 INFO [extract] processed batch 588 rows=27877
+2026-11-26T02:34:39 WARN [extract] slow partition 855 took 3114ms
+2026-11-26T02:34:42 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:34:45 DEBUG [extract] schema check ok for partition 674
+2026-11-26T02:34:48 DEBUG [extract] schema check ok for partition 95
+2026-11-26T02:34:51 INFO [extract] partition 116 written rows=28689
+2026-11-26T02:34:54 WARN [extract] slow partition 836 took 708ms
+2026-11-26T02:34:57 INFO [extract] partition 808 written rows=73955
+2026-11-26T02:35:00 DEBUG [extract] schema check ok for partition 869
+2026-11-26T02:35:03 WARN [extract] slow partition 603 took 2209ms
+2026-11-26T02:35:06 INFO [extract] committed offset 497
+2026-11-26T02:35:09 INFO [extract] processed batch 710 rows=54638
+2026-11-26T02:35:12 INFO [extract] committed offset 908
+2026-11-26T02:35:15 DEBUG [extract] heartbeat ok lag_ms=1596
+2026-11-26T02:35:18 INFO [extract] partition 613 written rows=4751
+2026-11-26T02:35:21 INFO [extract] processed batch 872 rows=69644
+2026-11-26T02:35:24 INFO [extract] committed offset 510
+2026-11-26T02:35:27 INFO [extract] processed batch 12 rows=23244
+2026-11-26T02:35:30 DEBUG [metrics] gc pause 2700ms
+2026-11-26T02:35:33 INFO [extract] committed offset 28
+2026-11-26T02:35:36 INFO [extract] partition 375 written rows=77854
+2026-11-26T02:35:39 DEBUG [extract] schema check ok for partition 598
+2026-11-26T02:35:42 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:35:45 INFO [extract] partition 902 written rows=26516
+2026-11-26T02:35:48 WARN [extract] slow partition 950 took 2710ms
+2026-11-26T02:35:51 DEBUG [extract] schema check ok for partition 206
+2026-11-26T02:35:54 WARN [extract] slow partition 581 took 2851ms
+2026-11-26T02:35:57 INFO [extract] partition 607 written rows=12144
+2026-11-26T02:36:00 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:36:03 INFO [extract] processed batch 116 rows=74552
+2026-11-26T02:36:06 DEBUG [extract] heartbeat ok lag_ms=2825
+2026-11-26T02:36:09 DEBUG [extract] heartbeat ok lag_ms=962
+2026-11-26T02:36:12 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:36:15 INFO [extract] committed offset 214
+2026-11-26T02:36:18 INFO [extract] partition 241 written rows=22813
+2026-11-26T02:36:21 DEBUG [extract] heartbeat ok lag_ms=56
+2026-11-26T02:36:24 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:36:27 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:36:30 DEBUG [extract] schema check ok for partition 246
+2026-11-26T02:36:33 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:36:36 INFO [extract] processed batch 862 rows=68196
+2026-11-26T02:36:39 DEBUG [extract] heartbeat ok lag_ms=3885
+2026-11-26T02:36:42 INFO [extract] committed offset 177
+2026-11-26T02:36:45 INFO [extract] committed offset 186
+2026-11-26T02:36:48 INFO [extract] partition 532 written rows=39501
+2026-11-26T02:36:51 DEBUG [metrics] gc pause 464ms
+2026-11-26T02:36:54 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:36:57 DEBUG [extract] schema check ok for partition 902
+2026-11-26T02:37:00 WARN [extract] slow partition 488 took 3294ms
+2026-11-26T02:37:03 INFO [extract] processed batch 821 rows=39130
+2026-11-26T02:37:06 INFO [extract] committed offset 685
+2026-11-26T02:37:09 INFO [extract] processed batch 16 rows=83837
+2026-11-26T02:37:12 INFO [extract] partition 169 written rows=18447
+2026-11-26T02:37:15 DEBUG [extract] heartbeat ok lag_ms=2898
+2026-11-26T02:37:18 DEBUG [extract] heartbeat ok lag_ms=3401
+2026-11-26T02:37:21 DEBUG [metrics] gc pause 3221ms
+2026-11-26T02:37:24 DEBUG [extract] heartbeat ok lag_ms=2021
+2026-11-26T02:37:27 INFO [extract] partition 215 written rows=34743
+2026-11-26T02:37:30 DEBUG [metrics] gc pause 3444ms
+2026-11-26T02:37:33 WARN [extract] slow partition 757 took 1942ms
+2026-11-26T02:37:36 INFO [extract] committed offset 341
+2026-11-26T02:37:39 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:37:42 WARN [extract] slow partition 534 took 957ms
+2026-11-26T02:37:45 DEBUG [extract] schema check ok for partition 513
+2026-11-26T02:37:48 INFO [extract] committed offset 49
+2026-11-26T02:37:51 WARN [extract] slow partition 878 took 2516ms
+2026-11-26T02:37:54 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:37:57 WARN [extract] slow partition 295 took 724ms
+2026-11-26T02:38:00 DEBUG [extract] heartbeat ok lag_ms=3908
+2026-11-26T02:38:03 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:38:06 DEBUG [extract] schema check ok for partition 169
+2026-11-26T02:38:09 INFO [extract] committed offset 968
+2026-11-26T02:38:12 INFO [extract] committed offset 275
+2026-11-26T02:38:15 DEBUG [extract] schema check ok for partition 444
+2026-11-26T02:38:18 WARN [extract] slow partition 684 took 1597ms
+2026-11-26T02:38:21 INFO [extract] committed offset 849
+2026-11-26T02:38:24 DEBUG [extract] heartbeat ok lag_ms=3644
+2026-11-26T02:38:27 WARN [extract] slow partition 45 took 3501ms
+2026-11-26T02:38:30 DEBUG [extract] heartbeat ok lag_ms=1114
+2026-11-26T02:38:33 INFO [extract] partition 947 written rows=80395
+2026-11-26T02:38:36 WARN [extract] slow partition 28 took 548ms
+2026-11-26T02:38:39 DEBUG [extract] heartbeat ok lag_ms=1173
+2026-11-26T02:38:42 INFO [extract] partition 365 written rows=36595
+2026-11-26T02:38:45 INFO [extract] partition 753 written rows=78830
+2026-11-26T02:38:48 INFO [extract] committed offset 361
+2026-11-26T02:38:51 INFO [extract] committed offset 675
+2026-11-26T02:38:54 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:38:57 DEBUG [extract] heartbeat ok lag_ms=1692
+2026-11-26T02:39:00 DEBUG [metrics] gc pause 2408ms
+2026-11-26T02:39:03 INFO [extract] processed batch 964 rows=35456
+2026-11-26T02:39:06 DEBUG [extract] schema check ok for partition 334
+2026-11-26T02:39:09 INFO [extract] partition 309 written rows=34894
+2026-11-26T02:39:12 DEBUG [extract] schema check ok for partition 711
+2026-11-26T02:39:15 INFO [extract] partition 530 written rows=9941
+2026-11-26T02:39:18 INFO [extract] partition 757 written rows=42707
+2026-11-26T02:39:21 WARN [extract] slow partition 138 took 3102ms
+2026-11-26T02:39:24 DEBUG [extract] schema check ok for partition 306
+2026-11-26T02:39:27 INFO [extract] processed batch 907 rows=74434
+2026-11-26T02:39:30 DEBUG [metrics] gc pause 1029ms
+2026-11-26T02:39:33 DEBUG [metrics] gc pause 3807ms
+2026-11-26T02:39:36 INFO [extract] partition 159 written rows=11019
+2026-11-26T02:39:39 DEBUG [extract] heartbeat ok lag_ms=2884
+2026-11-26T02:39:42 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:39:45 DEBUG [metrics] gc pause 2002ms
+2026-11-26T02:39:48 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:39:51 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:39:54 INFO [extract] partition 856 written rows=20871
+2026-11-26T02:39:57 INFO [extract] partition 119 written rows=22517
+2026-11-26T02:40:00 INFO [extract] processed batch 734 rows=27681
+2026-11-26T02:40:03 DEBUG [metrics] gc pause 767ms
+2026-11-26T02:40:06 INFO [extract] partition 487 written rows=19015
+2026-11-26T02:40:09 DEBUG [metrics] gc pause 3747ms
+2026-11-26T02:40:12 INFO [extract] committed offset 45
+2026-11-26T02:40:15 DEBUG [extract] heartbeat ok lag_ms=1420
+2026-11-26T02:40:18 DEBUG [metrics] gc pause 206ms
+2026-11-26T02:40:21 INFO [extract] processed batch 877 rows=57308
+2026-11-26T02:40:24 INFO [extract] committed offset 241
+2026-11-26T02:40:27 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:40:30 DEBUG [metrics] gc pause 657ms
+2026-11-26T02:40:33 DEBUG [extract] heartbeat ok lag_ms=1403
+2026-11-26T02:40:36 DEBUG [metrics] gc pause 1889ms
+2026-11-26T02:40:39 WARN [extract] slow partition 365 took 3660ms
+2026-11-26T02:40:42 INFO [extract] committed offset 993
+2026-11-26T02:40:45 DEBUG [metrics] gc pause 2165ms
+2026-11-26T02:40:48 INFO [extract] partition 820 written rows=49438
+2026-11-26T02:40:51 DEBUG [extract] heartbeat ok lag_ms=2285
+2026-11-26T02:40:54 WARN [extract] slow partition 784 took 2314ms
+2026-11-26T02:40:57 DEBUG [extract] heartbeat ok lag_ms=3740
+2026-11-26T02:41:00 DEBUG [extract] heartbeat ok lag_ms=2545
+2026-11-26T02:41:03 INFO [extract] partition 186 written rows=74578
+2026-11-26T02:41:06 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:41:09 INFO [extract] partition 139 written rows=85217
+2026-11-26T02:41:12 DEBUG [extract] schema check ok for partition 262
+2026-11-26T02:41:15 WARN [extract] slow partition 348 took 3325ms
+2026-11-26T02:41:18 INFO [extract] partition 201 written rows=25587
+2026-11-26T02:41:21 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:41:24 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:41:27 INFO [extract] partition 52 written rows=75069
+2026-11-26T02:41:30 DEBUG [metrics] gc pause 612ms
+2026-11-26T02:41:33 INFO [extract] partition 794 written rows=26686
+2026-11-26T02:41:36 INFO [extract] processed batch 887 rows=4200
+2026-11-26T02:41:39 DEBUG [extract] heartbeat ok lag_ms=926
+2026-11-26T02:41:42 DEBUG [extract] heartbeat ok lag_ms=912
+2026-11-26T02:41:45 INFO [extract] committed offset 301
+2026-11-26T02:41:48 INFO [extract] processed batch 674 rows=68603
+2026-11-26T02:41:51 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:41:54 INFO [extract] partition 492 written rows=66893
+2026-11-26T02:41:57 INFO [extract] processed batch 945 rows=64693
+2026-11-26T02:42:00 INFO [extract] committed offset 86
+2026-11-26T02:42:03 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:42:06 DEBUG [extract] schema check ok for partition 957
+2026-11-26T02:42:09 INFO [extract] processed batch 151 rows=40752
+2026-11-26T02:42:12 DEBUG [extract] heartbeat ok lag_ms=3429
+2026-11-26T02:42:15 INFO [extract] committed offset 483
+2026-11-26T02:42:18 INFO [extract] partition 668 written rows=82721
+2026-11-26T02:42:21 INFO [extract] committed offset 39
+2026-11-26T02:42:24 DEBUG [extract] heartbeat ok lag_ms=3347
+2026-11-26T02:42:27 DEBUG [metrics] gc pause 3830ms
+2026-11-26T02:42:30 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:42:33 WARN [extract] slow partition 110 took 1666ms
+2026-11-26T02:42:36 WARN [extract] slow partition 875 took 3819ms
+2026-11-26T02:42:39 DEBUG [extract] heartbeat ok lag_ms=202
+2026-11-26T02:42:42 INFO [extract] processed batch 382 rows=37181
+2026-11-26T02:42:45 INFO [extract] processed batch 770 rows=19864
+2026-11-26T02:42:48 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:42:51 INFO [extract] committed offset 228
+2026-11-26T02:42:54 INFO [extract] committed offset 348
+2026-11-26T02:42:57 DEBUG [extract] heartbeat ok lag_ms=84
+2026-11-26T02:43:00 DEBUG [metrics] gc pause 3078ms
+2026-11-26T02:43:03 WARN [extract] slow partition 483 took 984ms
+2026-11-26T02:43:06 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:43:09 INFO [extract] partition 879 written rows=60117
+2026-11-26T02:43:12 DEBUG [extract] heartbeat ok lag_ms=1108
+2026-11-26T02:43:15 WARN [extract] slow partition 515 took 3551ms
+2026-11-26T02:43:18 DEBUG [extract] schema check ok for partition 233
+2026-11-26T02:43:21 INFO [extract] committed offset 110
+2026-11-26T02:43:24 DEBUG [extract] heartbeat ok lag_ms=791
+2026-11-26T02:43:27 DEBUG [extract] schema check ok for partition 199
+2026-11-26T02:43:30 INFO [extract] committed offset 339
+2026-11-26T02:43:33 INFO [extract] committed offset 611
+2026-11-26T02:43:36 INFO [extract] processed batch 762 rows=27945
+2026-11-26T02:43:39 DEBUG [extract] heartbeat ok lag_ms=1564
+2026-11-26T02:43:42 INFO [extract] committed offset 239
+2026-11-26T02:43:45 WARN [extract] slow partition 38 took 3209ms
+2026-11-26T02:43:48 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:43:51 INFO [extract] committed offset 693
+2026-11-26T02:43:54 INFO [extract] committed offset 590
+2026-11-26T02:43:57 INFO [extract] partition 870 written rows=52552
+2026-11-26T02:44:00 INFO [extract] partition 507 written rows=50290
+2026-11-26T02:44:03 DEBUG [extract] heartbeat ok lag_ms=382
+2026-11-26T02:44:06 INFO [extract] partition 380 written rows=47386
+2026-11-26T02:44:09 INFO [extract] processed batch 212 rows=51446
+2026-11-26T02:44:12 DEBUG [metrics] gc pause 654ms
+2026-11-26T02:44:15 DEBUG [metrics] gc pause 1052ms
+2026-11-26T02:44:18 DEBUG [extract] schema check ok for partition 435
+2026-11-26T02:44:21 DEBUG [extract] schema check ok for partition 764
+2026-11-26T02:44:24 DEBUG [extract] schema check ok for partition 934
+2026-11-26T02:44:27 DEBUG [extract] heartbeat ok lag_ms=2642
+2026-11-26T02:44:30 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:44:33 WARN [extract] slow partition 770 took 3853ms
+2026-11-26T02:44:36 INFO [extract] committed offset 775
+2026-11-26T02:44:39 INFO [extract] committed offset 709
+2026-11-26T02:44:42 DEBUG [extract] schema check ok for partition 267
+2026-11-26T02:44:45 INFO [extract] partition 619 written rows=59968
+2026-11-26T02:44:48 INFO [extract] processed batch 385 rows=36627
+2026-11-26T02:44:51 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:44:54 DEBUG [extract] schema check ok for partition 41
+2026-11-26T02:44:57 INFO [extract] partition 871 written rows=68053
+2026-11-26T02:45:00 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:45:03 DEBUG [extract] heartbeat ok lag_ms=508
+2026-11-26T02:45:06 WARN [extract] slow partition 390 took 965ms
+2026-11-26T02:45:09 WARN [extract] slow partition 190 took 397ms
+2026-11-26T02:45:12 WARN [extract] slow partition 287 took 1049ms
+2026-11-26T02:45:15 INFO [extract] processed batch 96 rows=46520
+2026-11-26T02:45:18 INFO [extract] partition 219 written rows=84797
+2026-11-26T02:45:21 INFO [extract] processed batch 721 rows=69770
+2026-11-26T02:45:24 INFO [extract] processed batch 544 rows=68072
+2026-11-26T02:45:27 WARN [extract] slow partition 540 took 3660ms
+2026-11-26T02:45:30 WARN [extract] slow partition 515 took 3885ms
+2026-11-26T02:45:33 DEBUG [metrics] gc pause 1318ms
+2026-11-26T02:45:36 INFO [extract] partition 649 written rows=74641
+2026-11-26T02:45:39 WARN [extract] slow partition 784 took 1843ms
+2026-11-26T02:45:42 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:45:45 INFO [extract] partition 945 written rows=22236
+2026-11-26T02:45:48 INFO [extract] processed batch 749 rows=40746
+2026-11-26T02:45:51 DEBUG [extract] schema check ok for partition 543
+2026-11-26T02:45:54 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:45:57 INFO [extract] partition 600 written rows=65847
+2026-11-26T02:46:00 WARN [extract] slow partition 64 took 2145ms
+2026-11-26T02:46:03 DEBUG [extract] schema check ok for partition 930
+2026-11-26T02:46:06 INFO [extract] committed offset 782
+2026-11-26T02:46:09 INFO [extract] processed batch 778 rows=68054
+2026-11-26T02:46:12 WARN [extract] slow partition 543 took 2230ms
+2026-11-26T02:46:15 DEBUG [extract] schema check ok for partition 987
+2026-11-26T02:46:18 INFO [extract] partition 383 written rows=15196
+2026-11-26T02:46:21 DEBUG [metrics] gc pause 3295ms
+2026-11-26T02:46:24 INFO [extract] partition 423 written rows=64220
+2026-11-26T02:46:27 INFO [extract] committed offset 476
+2026-11-26T02:46:30 DEBUG [metrics] gc pause 88ms
+2026-11-26T02:46:33 INFO [extract] processed batch 742 rows=20253
+2026-11-26T02:46:36 WARN [extract] slow partition 890 took 2629ms
+2026-11-26T02:46:39 DEBUG [extract] schema check ok for partition 196
+2026-11-26T02:46:42 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:46:45 WARN [extract] slow partition 209 took 175ms
+2026-11-26T02:46:48 DEBUG [metrics] gc pause 911ms
+2026-11-26T02:46:51 INFO [extract] processed batch 67 rows=38815
+2026-11-26T02:46:54 DEBUG [extract] schema check ok for partition 281
+2026-11-26T02:46:57 INFO [scheduler] lease renewed for ABI_GL_LOAD
+2026-11-26T02:47:00 INFO [extract] partition 73 written rows=87215
+2026-11-26T02:47:03 DEBUG [metrics] gc pause 1348ms
+2026-11-26T02:47:06 INFO [extract] processed batch 397 rows=75486
+2026-11-26T02:47:09 DEBUG [metrics] gc pause 3660ms
+2026-11-26T02:47:12 WARN [ControlCenter] job ABI_GL_LOAD waiting on file trigger s3://sim-landing/gl_extract/gl_extract_20261126.dat.gz (check 23/24)
+2026-11-26T02:47:15 ERROR [ControlCenter] file trigger s3://sim-landing/gl_extract/gl_extract_20261126.dat.gz not satisfied after 120 min; SLA window 02:00 exceeded
+2026-11-26T02:47:18 FATAL [extract] step failed: UpstreamFileMissing(gl_extract) - Control>Center dependency unmet
+2026-11-26T02:47:21 INFO [extract] partition 41 written rows=10285
+2026-11-26T02:47:24 DEBUG [extract] heartbeat ok lag_ms=3414
+2026-11-26T02:47:27 DEBUG [metrics] gc pause 3078ms
+2026-11-26T02:47:30 DEBUG [metrics] gc pause 119ms

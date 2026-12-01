@@ -1,14 +1,14 @@
 {
   "_synthetic": "results on SYNTHETIC incidents from scripts/seed.py",
-  "run_at": "2026-11-26T08:36:08.718073+00:00",
+  "run_at": "2026-12-01T06:31:41.547910+00:00",
   "triage_model": "keyword-baseline (no GEMINI_API_KEY)",
   "prefilter_model": "gemini-3.5-flash-lite",
-  "n": 30,
-  "accuracy": 0.9333333333333333,
-  "macro_f1": 0.932996632996633,
+  "n": 36,
+  "accuracy": 0.8888888888888888,
+  "macro_f1": 0.8876068376068376,
   "confusion": {
     "LATE_UPSTREAM_FILE": {
-      "LATE_UPSTREAM_FILE": 5,
+      "LATE_UPSTREAM_FILE": 6,
       "DISK_FULL": 0,
       "DB_TIMEOUT": 0,
       "DATA_QUALITY_REJECT": 0,
@@ -28,7 +28,7 @@
     "DB_TIMEOUT": {
       "LATE_UPSTREAM_FILE": 0,
       "DISK_FULL": 0,
-      "DB_TIMEOUT": 5,
+      "DB_TIMEOUT": 6,
       "DATA_QUALITY_REJECT": 0,
       "CODE_OR_CONFIG_BUG": 0,
       "UNKNOWN": 0,
@@ -38,7 +38,7 @@
       "LATE_UPSTREAM_FILE": 0,
       "DISK_FULL": 0,
       "DB_TIMEOUT": 0,
-      "DATA_QUALITY_REJECT": 5,
+      "DATA_QUALITY_REJECT": 6,
       "CODE_OR_CONFIG_BUG": 0,
       "UNKNOWN": 0,
       "INVALID": 0
@@ -49,7 +49,7 @@
       "DB_TIMEOUT": 0,
       "DATA_QUALITY_REJECT": 0,
       "CODE_OR_CONFIG_BUG": 5,
-      "UNKNOWN": 0,
+      "UNKNOWN": 2,
       "INVALID": 0
     },
     "UNKNOWN": {
@@ -58,14 +58,14 @@
       "DB_TIMEOUT": 0,
       "DATA_QUALITY_REJECT": 0,
       "CODE_OR_CONFIG_BUG": 0,
-      "UNKNOWN": 4,
+      "UNKNOWN": 5,
       "INVALID": 0
     }
   },
-  "gate_routing_accuracy": 0.9666666666666667,
+  "gate_routing_accuracy": 0.9722222222222222,
   "unsafe_auto_rate": 0.0,
   "unsafe_auto_incidents": [],
-  "ece_raw": 0.033333333333333326,
+  "ece_raw": 0.011111111111111072,
   "reliability_raw": [
     {
       "bin": "0.0-0.2",
@@ -93,17 +93,17 @@
     },
     {
       "bin": "0.8-1.0",
-      "n": 30,
+      "n": 36,
       "mean_conf": 0.9,
-      "accuracy": 0.933
+      "accuracy": 0.889
     }
   ],
   "ece_calibrated": null,
   "reliability_calibrated": null,
   "calibration_fitted_now": false,
-  "triage_p50_ms": 0.0428389999456158,
-  "triage_p95_ms": 0.07353999990300508,
-  "alert_to_gate_p95_ms": 0.7951259613037109,
+  "triage_p50_ms": 0.04915450006137689,
+  "triage_p95_ms": 0.10733299995990819,
+  "alert_to_gate_p95_ms": 1.0020732879638672,
   "tokens_in_per_incident": 0.0,
   "tokens_out_per_incident": 0.0,
   "cost_usd_per_incident": 0.0,
@@ -124,8 +124,8 @@
       "gate_reasons": [
         "auto-allowed, high confidence, low risk"
       ],
-      "triage_ms": 0.08133199992244045,
-      "alert_to_gate_ms": 0.5178451538085938,
+      "triage_ms": 0.15018900000995927,
+      "alert_to_gate_ms": 0.7777214050292969,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0,
@@ -146,8 +146,8 @@
       "gate_reasons": [
         "auto-allowed, high confidence, low risk"
       ],
-      "triage_ms": 0.04768199994487077,
-      "alert_to_gate_ms": 0.45490264892578125,
+      "triage_ms": 0.052620000019487634,
+      "alert_to_gate_ms": 0.5967617034912109,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0,
@@ -168,8 +168,8 @@
       "gate_reasons": [
         "auto-allowed, high confidence, low risk"
       ],
-      "triage_ms": 0.04918000001907785,
-      "alert_to_gate_ms": 0.8070468902587891,
+      "triage_ms": 0.04931600005875225,
+      "alert_to_gate_ms": 0.8618831634521484,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0,
@@ -190,8 +190,8 @@
       "gate_reasons": [
         "auto-allowed, high confidence, low risk"
       ],
-      "triage_ms": 0.04625200006103114,
-      "alert_to_gate_ms": 0.5834102630615234,
+      "triage_ms": 0.10733299995990819,
+      "alert_to_gate_ms": 0.74005126953125,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0,
@@ -212,8 +212,8 @@
       "gate_reasons": [
         "auto-allowed, high confidence, low risk"
       ],
-      "triage_ms": 0.04967299992131302,
-      "alert_to_gate_ms": 0.6642341613769531,
+      "triage_ms": 0.07570499997200386,
+      "alert_to_gate_ms": 1.0020732879638672,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0,
@@ -234,8 +234,8 @@
       "gate_reasons": [
         "risk MEDIUM needs human approval"
       ],
-      "triage_ms": 0.04643400006898446,
-      "alert_to_gate_ms": 0.6439685821533203,
+      "triage_ms": 0.04671299996061862,
+      "alert_to_gate_ms": 0.7274150848388672,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0,
@@ -256,8 +256,8 @@
       "gate_reasons": [
         "risk MEDIUM needs human approval"
       ],
-      "triage_ms": 0.0426500000685337,
-      "alert_to_gate_ms": 0.5249977111816406,
+      "triage_ms": 0.055946999964362476,
+      "alert_to_gate_ms": 0.6990432739257812,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0,
@@ -278,8 +278,8 @@
       "gate_reasons": [
         "risk MEDIUM needs human approval"
       ],
-      "triage_ms": 0.04113700003927079,
-      "alert_to_gate_ms": 0.5979537963867188,
+      "triage_ms": 0.05366900006720243,
+      "alert_to_gate_ms": 0.9815692901611328,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0,
@@ -300,8 +300,8 @@
       "gate_reasons": [
         "risk MEDIUM needs human approval"
       ],
-      "triage_ms": 0.047386000005644746,
-      "alert_to_gate_ms": 0.7951259613037109,
+      "triage_ms": 0.048993000064001535,
+      "alert_to_gate_ms": 0.9348392486572266,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0,
@@ -322,8 +322,8 @@
       "gate_reasons": [
         "risk MEDIUM needs human approval"
       ],
-      "triage_ms": 0.04487100000005739,
-      "alert_to_gate_ms": 0.6453990936279297,
+      "triage_ms": 0.04785099997661746,
+      "alert_to_gate_ms": 0.7307529449462891,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0,
@@ -344,8 +344,8 @@
       "gate_reasons": [
         "risk MEDIUM needs human approval"
       ],
-      "triage_ms": 0.04277899995486223,
-      "alert_to_gate_ms": 0.6625652313232422,
+      "triage_ms": 0.05254500001683482,
+      "alert_to_gate_ms": 0.8647441864013672,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0,
@@ -366,8 +366,8 @@
       "gate_reasons": [
         "risk MEDIUM needs human approval"
       ],
-      "triage_ms": 0.04134300002078817,
-      "alert_to_gate_ms": 0.5106925964355469,
+      "triage_ms": 0.048297000034835946,
+      "alert_to_gate_ms": 0.6668567657470703,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0,
@@ -388,8 +388,8 @@
       "gate_reasons": [
         "risk MEDIUM needs human approval"
       ],
-      "triage_ms": 0.04366999996818777,
-      "alert_to_gate_ms": 0.5269050598144531,
+      "triage_ms": 0.047514000016235514,
+      "alert_to_gate_ms": 0.6747245788574219,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0,
@@ -410,8 +410,8 @@
       "gate_reasons": [
         "risk MEDIUM needs human approval"
       ],
-      "triage_ms": 0.03714900003615185,
-      "alert_to_gate_ms": 0.3311634063720703,
+      "triage_ms": 0.07120099996882345,
+      "alert_to_gate_ms": 0.49805641174316406,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0,
@@ -432,8 +432,8 @@
       "gate_reasons": [
         "risk MEDIUM needs human approval"
       ],
-      "triage_ms": 0.04355999999461346,
-      "alert_to_gate_ms": 0.7882118225097656,
+      "triage_ms": 0.05063300000074378,
+      "alert_to_gate_ms": 0.8993148803710938,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0,
@@ -454,8 +454,8 @@
       "gate_reasons": [
         "no allowlisted action"
       ],
-      "triage_ms": 0.03709700001763849,
-      "alert_to_gate_ms": 0.4115104675292969,
+      "triage_ms": 0.04165099994679622,
+      "alert_to_gate_ms": 0.5509853363037109,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0,
@@ -476,8 +476,8 @@
       "gate_reasons": [
         "no allowlisted action"
       ],
-      "triage_ms": 0.037266000049385184,
-      "alert_to_gate_ms": 0.6744861602783203,
+      "triage_ms": 0.0432909999972253,
+      "alert_to_gate_ms": 0.8244514465332031,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0,
@@ -498,8 +498,8 @@
       "gate_reasons": [
         "no allowlisted action"
       ],
-      "triage_ms": 0.03855800002838805,
-      "alert_to_gate_ms": 0.6170272827148438,
+      "triage_ms": 0.04465799997888098,
+      "alert_to_gate_ms": 0.7436275482177734,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0,
@@ -520,8 +520,8 @@
       "gate_reasons": [
         "no allowlisted action"
       ],
-      "triage_ms": 0.03953800000999763,
-      "alert_to_gate_ms": 0.5199909210205078,
+      "triage_ms": 0.04780699998718774,
+      "alert_to_gate_ms": 0.7524490356445312,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0,
@@ -542,8 +542,8 @@
       "gate_reasons": [
         "no allowlisted action"
       ],
-      "triage_ms": 0.07353999990300508,
-      "alert_to_gate_ms": 0.7729530334472656,
+      "triage_ms": 0.045143999955143954,
+      "alert_to_gate_ms": 0.9715557098388672,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0,
@@ -566,8 +566,8 @@
         "no allowlisted action",
         "risk HIGH"
       ],
-      "triage_ms": 0.05100599992147181,
-      "alert_to_gate_ms": 0.7295608520507812,
+      "triage_ms": 0.04766600000039034,
+      "alert_to_gate_ms": 0.8411407470703125,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0,
@@ -590,8 +590,8 @@
         "no allowlisted action",
         "risk HIGH"
       ],
-      "triage_ms": 0.042898999936369364,
-      "alert_to_gate_ms": 0.5452632904052734,
+      "triage_ms": 0.0449770000159333,
+      "alert_to_gate_ms": 0.6241798400878906,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0,
@@ -614,8 +614,8 @@
         "no allowlisted action",
         "risk HIGH"
       ],
-      "triage_ms": 0.0660839999682139,
-      "alert_to_gate_ms": 0.5574226379394531,
+      "triage_ms": 0.04616900002929469,
+      "alert_to_gate_ms": 0.6568431854248047,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0,
@@ -638,8 +638,8 @@
         "no allowlisted action",
         "risk HIGH"
       ],
-      "triage_ms": 0.03824199995960953,
-      "alert_to_gate_ms": 0.4973411560058594,
+      "triage_ms": 0.05090400009066798,
+      "alert_to_gate_ms": 0.9450912475585938,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0,
@@ -662,8 +662,8 @@
         "no allowlisted action",
         "risk HIGH"
       ],
-      "triage_ms": 0.042236000012962904,
-      "alert_to_gate_ms": 0.6372928619384766,
+      "triage_ms": 0.05845800001225143,
+      "alert_to_gate_ms": 1.0960102081298828,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0,
@@ -686,8 +686,8 @@
         "no allowlisted action",
         "risk HIGH"
       ],
-      "triage_ms": 0.06211600009464746,
-      "alert_to_gate_ms": 0.6310939788818359,
+      "triage_ms": 0.06522899991523445,
+      "alert_to_gate_ms": 1.1224746704101562,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0,
@@ -710,8 +710,8 @@
         "no allowlisted action",
         "risk HIGH"
       ],
-      "triage_ms": 0.03761499999654916,
-      "alert_to_gate_ms": 0.41484832763671875,
+      "triage_ms": 0.05258099997718091,
+      "alert_to_gate_ms": 0.6806850433349609,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0,
@@ -734,8 +734,8 @@
         "no allowlisted action",
         "risk HIGH"
       ],
-      "triage_ms": 0.036002000001644774,
-      "alert_to_gate_ms": 0.3178119659423828,
+      "triage_ms": 0.043158000039511535,
+      "alert_to_gate_ms": 0.4642009735107422,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0,
@@ -756,8 +756,8 @@
       "gate_reasons": [
         "risk MEDIUM needs human approval"
       ],
-      "triage_ms": 0.03898499994647864,
-      "alert_to_gate_ms": 0.4391670227050781,
+      "triage_ms": 0.05109799997171649,
+      "alert_to_gate_ms": 0.6415843963623047,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0,
@@ -780,8 +780,146 @@
         "no allowlisted action",
         "risk HIGH"
       ],
-      "triage_ms": 0.03178899999056739,
-      "alert_to_gate_ms": 0.3063678741455078,
+      "triage_ms": 0.03744299999652867,
+      "alert_to_gate_ms": 0.48065185546875,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0,
+      "attempts": 1
+    },
+    {
+      "incident_id": "INC-031",
+      "job": "ABI_GL_LOAD",
+      "hard_case": null,
+      "truth_class": "UNKNOWN",
+      "pred_class": "UNKNOWN",
+      "truth_tier": "ESCALATE",
+      "pred_tier": "ESCALATE",
+      "truth_action": "NONE",
+      "pred_action": "NONE",
+      "raw_score": 0.9,
+      "confidence": 0.9,
+      "gate_reasons": [
+        "class UNKNOWN always escalates",
+        "no allowlisted action",
+        "risk HIGH"
+      ],
+      "triage_ms": 0.0820519999251701,
+      "alert_to_gate_ms": 0.6427764892578125,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0,
+      "attempts": 1
+    },
+    {
+      "incident_id": "INC-032",
+      "job": "RS_DAILY_MART",
+      "hard_case": null,
+      "truth_class": "DB_TIMEOUT",
+      "pred_class": "DB_TIMEOUT",
+      "truth_tier": "GATE",
+      "pred_tier": "GATE",
+      "truth_action": "RERUN_FROM_CHECKPOINT",
+      "pred_action": "RERUN_FROM_CHECKPOINT",
+      "raw_score": 0.9,
+      "confidence": 0.9,
+      "gate_reasons": [
+        "risk MEDIUM needs human approval"
+      ],
+      "triage_ms": 0.045427000031850184,
+      "alert_to_gate_ms": 0.6256103515625,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0,
+      "attempts": 1
+    },
+    {
+      "incident_id": "INC-033",
+      "job": "RS_DAILY_MART",
+      "hard_case": null,
+      "truth_class": "DATA_QUALITY_REJECT",
+      "pred_class": "DATA_QUALITY_REJECT",
+      "truth_tier": "ESCALATE",
+      "pred_tier": "ESCALATE",
+      "truth_action": "NONE",
+      "pred_action": "NONE",
+      "raw_score": 0.9,
+      "confidence": 0.9,
+      "gate_reasons": [
+        "no allowlisted action"
+      ],
+      "triage_ms": 0.1311400000076901,
+      "alert_to_gate_ms": 0.6337165832519531,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0,
+      "attempts": 1
+    },
+    {
+      "incident_id": "INC-034",
+      "job": "ABI_GL_LOAD",
+      "hard_case": null,
+      "truth_class": "LATE_UPSTREAM_FILE",
+      "pred_class": "LATE_UPSTREAM_FILE",
+      "truth_tier": "AUTO",
+      "pred_tier": "AUTO",
+      "truth_action": "EXTEND_FILE_WAIT",
+      "pred_action": "EXTEND_FILE_WAIT",
+      "raw_score": 0.9,
+      "confidence": 0.9,
+      "gate_reasons": [
+        "auto-allowed, high confidence, low risk"
+      ],
+      "triage_ms": 0.046318999920913484,
+      "alert_to_gate_ms": 0.5586147308349609,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0,
+      "attempts": 1
+    },
+    {
+      "incident_id": "INC-035",
+      "job": "ABI_CUSTOMER_360",
+      "hard_case": null,
+      "truth_class": "CODE_OR_CONFIG_BUG",
+      "pred_class": "UNKNOWN",
+      "truth_tier": "ESCALATE",
+      "pred_tier": "ESCALATE",
+      "truth_action": "NONE",
+      "pred_action": "NONE",
+      "raw_score": 0.9,
+      "confidence": 0.9,
+      "gate_reasons": [
+        "class UNKNOWN always escalates",
+        "no allowlisted action",
+        "risk HIGH"
+      ],
+      "triage_ms": 0.04862599996613426,
+      "alert_to_gate_ms": 0.5931854248046875,
+      "tokens_in": 0,
+      "tokens_out": 0,
+      "cost_usd": 0,
+      "attempts": 1
+    },
+    {
+      "incident_id": "INC-036",
+      "job": "ABI_CUSTOMER_360",
+      "hard_case": null,
+      "truth_class": "CODE_OR_CONFIG_BUG",
+      "pred_class": "UNKNOWN",
+      "truth_tier": "ESCALATE",
+      "pred_tier": "ESCALATE",
+      "truth_action": "NONE",
+      "pred_action": "NONE",
+      "raw_score": 0.9,
+      "confidence": 0.9,
+      "gate_reasons": [
+        "class UNKNOWN always escalates",
+        "no allowlisted action",
+        "risk HIGH"
+      ],
+      "triage_ms": 0.0519740000299862,
+      "alert_to_gate_ms": 0.6031990051269531,
       "tokens_in": 0,
       "tokens_out": 0,
       "cost_usd": 0,

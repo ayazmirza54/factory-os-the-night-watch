@@ -1,0 +1,366 @@
+2026-11-26T02:30:00 DEBUG [extract] schema check ok for partition 167
+2026-11-26T02:30:03 INFO [scheduler] lease renewed for ABI_CUSTOMER_360
+2026-11-26T02:30:06 INFO [extract] partition 746 written rows=19495
+2026-11-26T02:30:09 INFO [extract] committed offset 101
+2026-11-26T02:30:12 DEBUG [extract] heartbeat ok lag_ms=2035
+2026-11-26T02:30:15 INFO [extract] partition 555 written rows=18482
+2026-11-26T02:30:18 WARN [extract] slow partition 915 took 3703ms
+2026-11-26T02:30:21 INFO [scheduler] lease renewed for ABI_CUSTOMER_360
+2026-11-26T02:30:24 INFO [scheduler] lease renewed for ABI_CUSTOMER_360
+2026-11-26T02:30:27 DEBUG [metrics] gc pause 593ms
+2026-11-26T02:30:30 INFO [extract] partition 704 written rows=8912
+2026-11-26T02:30:33 INFO [extract] partition 601 written rows=52050
+2026-11-26T02:30:36 DEBUG [extract] heartbeat ok lag_ms=2868
+2026-11-26T02:30:39 WARN [extract] slow partition 95 took 1628ms
+2026-11-26T02:30:42 DEBUG [extract] schema check ok for partition 176
+2026-11-26T02:30:45 INFO [extract] partition 360 written rows=64469
+2026-11-26T02:30:48 DEBUG [extract] schema check ok for partition 325
+2026-11-26T02:30:51 DEBUG [extract] schema check ok for partition 798
+2026-11-26T02:30:54 INFO [extract] committed offset 856
+2026-11-26T02:30:57 WARN [extract] slow partition 714 took 1899ms
+2026-11-26T02:31:00 DEBUG [extract] heartbeat ok lag_ms=508
+2026-11-26T02:31:03 INFO [extract] committed offset 68
+2026-11-26T02:31:06 DEBUG [metrics] gc pause 3575ms
+2026-11-26T02:31:09 DEBUG [extract] heartbeat ok lag_ms=2959
+2026-11-26T02:31:12 INFO [scheduler] lease renewed for ABI_CUSTOMER_360
+2026-11-26T02:31:15 INFO [scheduler] lease renewed for ABI_CUSTOMER_360
+2026-11-26T02:31:18 INFO [extract] committed offset 176
+2026-11-26T02:31:21 DEBUG [extract] schema check ok for partition 794
+2026-11-26T02:31:24 INFO [extract] partition 314 written rows=45149
+2026-11-26T02:31:27 INFO [scheduler] lease renewed for ABI_CUSTOMER_360
+2026-11-26T02:31:30 DEBUG [metrics] gc pause 903ms
+2026-11-26T02:31:33 INFO [scheduler] lease renewed for ABI_CUSTOMER_360
+2026-11-26T02:31:36 INFO [extract] processed batch 431 rows=38596
+2026-11-26T02:31:39 WARN [extract] slow partition 854 took 1264ms
+2026-11-26T02:31:42 DEBUG [extract] heartbeat ok lag_ms=1703
+2026-11-26T02:31:45 INFO [extract] partition 616 written rows=86344
+2026-11-26T02:31:48 INFO [scheduler] lease renewed for ABI_CUSTOMER_360
+2026-11-26T02:31:51 DEBUG [metrics] gc pause 36ms
+2026-11-26T02:31:54 DEBUG [metrics] gc pause 583ms
+2026-11-26T02:31:57 INFO [extract] committed offset 388
+2026-11-26T02:32:00 DEBUG [extract] schema check ok for partition 514
+2026-11-26T02:32:03 DEBUG [metrics] gc pause 1529ms
+2026-11-26T02:32:06 INFO [scheduler] lease renewed for ABI_CUSTOMER_360
+2026-11-26T02:32:09 INFO [extract] partition 336 written rows=64453
+2026-11-26T02:32:12 DEBUG [extract] schema check ok for partition 909
+2026-11-26T02:32:15 INFO [extract] processed batch 594 rows=19784
+2026-11-26T02:32:18 DEBUG [extract] schema check ok for partition 295
+2026-11-26T02:32:21 DEBUG [extract] heartbeat ok lag_ms=619
+2026-11-26T02:32:24 INFO [extract] committed offset 355
+2026-11-26T02:32:27 INFO [extract] processed batch 265 rows=10964
+2026-11-26T02:32:30 INFO [extract] committed offset 432
+2026-11-26T02:32:33 DEBUG [metrics] gc pause 2998ms
+2026-11-26T02:32:36 INFO [extract] processed batch 586 rows=37863
+2026-11-26T02:32:39 WARN [extract] slow partition 379 took 2644ms
+2026-11-26T02:32:42 INFO [scheduler] lease renewed for ABI_CUSTOMER_360
+2026-11-26T02:32:45 INFO [extract] committed offset 676
+2026-11-26T02:32:48 INFO [extract] committed offset 149
+2026-11-26T02:32:51 INFO [scheduler] lease renewed for ABI_CUSTOMER_360
+2026-11-26T02:32:54 DEBUG [metrics] gc pause 3304ms
+2026-11-26T02:32:57 INFO [extract] processed batch 493 rows=10210
+2026-11-26T02:33:00 INFO [extract] processed batch 148 rows=34432
+2026-11-26T02:33:03 DEBUG [extract] schema check ok for partition 280
+2026-11-26T02:33:06 INFO [scheduler] lease renewed for ABI_CUSTOMER_360
+2026-11-26T02:33:09 DEBUG [extract] schema check ok for partition 628
+2026-11-26T02:33:12 DEBUG [metrics] gc pause 921ms
+2026-11-26T02:33:15 DEBUG [metrics] gc pause 806ms
+2026-11-26T02:33:18 DEBUG [metrics] gc pause 3359ms
+2026-11-26T02:33:21 DEBUG [extract] schema check ok for partition 568
+2026-11-26T02:33:24 DEBUG [extract] schema check ok for partition 535
+2026-11-26T02:33:27 INFO [extract] committed offset 354
+2026-11-26T02:33:30 INFO [scheduler] lease renewed for ABI_CUSTOMER_360
+2026-11-26T02:33:33 DEBUG [extract] schema check ok for partition 990
+2026-11-26T02:33:36 DEBUG [extract] schema check ok for partition 357
+2026-11-26T02:33:39 INFO [extract] committed offset 256
+2026-11-26T02:33:42 INFO [scheduler] lease renewed for ABI_CUSTOMER_360
+2026-11-26T02:33:45 DEBUG [metrics] gc pause 3998ms
+2026-11-26T02:33:48 INFO [scheduler] lease renewed for ABI_CUSTOMER_360
+2026-11-26T02:33:51 INFO [extract] committed offset 117
+2026-11-26T02:33:54 INFO [extract] processed batch 386 rows=68687
+2026-11-26T02:33:57 DEBUG [extract] schema check ok for partition 32
+2026-11-26T02:34:00 DEBUG [metrics] gc pause 727ms
+2026-11-26T02:34:03 WARN [extract] slow partition 59 took 1621ms
+2026-11-26T02:34:06 INFO [scheduler] lease renewed for ABI_CUSTOMER_360
+2026-11-26T02:34:09 DEBUG [extract] schema check ok for partition 190
+2026-11-26T02:34:12 INFO [extract] processed batch 461 rows=53973
+2026-11-26T02:34:15 INFO [scheduler] lease renewed for ABI_CUSTOMER_360
+2026-11-26T02:34:18 DEBUG [extract] schema check ok for partition 985
+2026-11-26T02:34:21 DEBUG [metrics] gc pause 1979ms
+2026-11-26T02:34:24 DEBUG [extract] heartbeat ok lag_ms=2498
+2026-11-26T02:34:27 INFO [extract] processed batch 368 rows=86466
+2026-11-26T02:34:30 INFO [scheduler] lease renewed for ABI_CUSTOMER_360
+2026-11-26T02:34:33 DEBUG [metrics] gc pause 1485ms
+2026-11-26T02:34:36 DEBUG [metrics] gc pause 1154ms
+2026-11-26T02:34:39 INFO [extract] processed batch 685 rows=56635
+2026-11-26T02:34:42 INFO [extract] partition 144 written rows=51844
+2026-11-26T02:34:45 INFO [extract] processed batch 727 rows=31852
+2026-11-26T02:34:48 INFO [extract] committed offset 287
+2026-11-26T02:34:51 INFO [scheduler] lease renewed for ABI_CUSTOMER_360
+2026-11-26T02:34:54 WARN [extract] slow partition 112 took 2202ms
+2026-11-26T02:34:57 INFO [extract] partition 799 written rows=80384
+2026-11-26T02:35:00 DEBUG [extract] schema check ok for partition 773
+2026-11-26T02:35:03 DEBUG [metrics] gc pause 1238ms
+2026-11-26T02:35:06 INFO [extract] processed batch 410 rows=32223
+2026-11-26T02:35:09 WARN [extract] slow partition 996 took 752ms
+2026-11-26T02:35:12 INFO [extract] partition 479 written rows=53816
+2026-11-26T02:35:15 DEBUG [metrics] gc pause 1431ms
+2026-11-26T02:35:18 INFO [scheduler] lease renewed for ABI_CUSTOMER_360
+2026-11-26T02:35:21 DEBUG [extract] schema check ok for partition 677
+2026-11-26T02:35:24 INFO [extract] processed batch 12 rows=61958
+2026-11-26T02:35:27 INFO [extract] partition 864 written rows=30703
+2026-11-26T02:35:30 WARN [extract] slow partition 538 took 115ms
+2026-11-26T02:35:33 DEBUG [extract] schema check ok for partition 445
+2026-11-26T02:35:36 INFO [extract] partition 661 written rows=42027
+2026-11-26T02:35:39 INFO [extract] processed batch 953 rows=43825
+2026-11-26T02:35:42 INFO [extract] partition 632 written rows=4762
+2026-11-26T02:35:45 INFO [scheduler] lease renewed for ABI_CUSTOMER_360
+2026-11-26T02:35:48 INFO [scheduler] lease renewed for ABI_CUSTOMER_360
+2026-11-26T02:35:51 INFO [extract] partition 975 written rows=43151
+2026-11-26T02:35:54 DEBUG [extract] schema check ok for partition 862
+2026-11-26T02:35:57 DEBUG [extract] schema check ok for partition 103
+2026-11-26T02:36:00 INFO [scheduler] lease renewed for ABI_CUSTOMER_360
+2026-11-26T02:36:03 INFO [scheduler] lease renewed for ABI_CUSTOMER_360
+2026-11-26T02:36:06 INFO [extract] committed offset 145
+2026-11-26T02:36:09 DEBUG [extract] schema check ok for partition 748
+2026-11-26T02:36:12 WARN [extract] slow partition 957 took 975ms
+2026-11-26T02:36:15 INFO [extract] processed batch 11 rows=20367
+2026-11-26T02:36:18 INFO [extract] processed batch 140 rows=61321
+2026-11-26T02:36:21 WARN [extract] slow partition 760 took 3511ms
+2026-11-26T02:36:24 INFO [scheduler] lease renewed for ABI_CUSTOMER_360
+2026-11-26T02:36:27 INFO [scheduler] lease renewed for ABI_CUSTOMER_360
+2026-11-26T02:36:30 DEBUG [metrics] gc pause 2838ms
+2026-11-26T02:36:33 INFO [extract] processed batch 919 rows=42835
+2026-11-26T02:36:36 INFO [extract] partition 367 written rows=32499
+2026-11-26T02:36:39 DEBUG [extract] schema check ok for partition 665
+2026-11-26T02:36:42 INFO [extract] processed batch 120 rows=57995
+2026-11-26T02:36:45 DEBUG [extract] heartbeat ok lag_ms=2044
+2026-11-26T02:36:48 WARN [extract] slow partition 894 took 228ms
+2026-11-26T02:36:51 INFO [extract] processed batch 413 rows=81198
+2026-11-26T02:36:54 DEBUG [extract] heartbeat ok lag_ms=1503
+2026-11-26T02:36:57 WARN [extract] slow partition 951 took 902ms
+2026-11-26T02:37:00 INFO [extract] committed offset 886
+2026-11-26T02:37:03 INFO [extract] partition 263 written rows=42788
+2026-11-26T02:37:06 DEBUG [extract] schema check ok for partition 347
+2026-11-26T02:37:09 INFO [extract] committed offset 131
+2026-11-26T02:37:12 INFO [extract] partition 287 written rows=11999
+2026-11-26T02:37:15 WARN [extract] slow partition 672 took 3732ms
+2026-11-26T02:37:18 INFO [scheduler] lease renewed for ABI_CUSTOMER_360
+2026-11-26T02:37:21 DEBUG [metrics] gc pause 981ms
+2026-11-26T02:37:24 DEBUG [extract] heartbeat ok lag_ms=2396
+2026-11-26T02:37:27 WARN [extract] slow partition 602 took 1977ms
+2026-11-26T02:37:30 INFO [extract] processed batch 358 rows=87415
+2026-11-26T02:37:33 DEBUG [extract] schema check ok for partition 613
+2026-11-26T02:37:36 DEBUG [extract] heartbeat ok lag_ms=3372
+2026-11-26T02:37:39 DEBUG [metrics] gc pause 2670ms
+2026-11-26T02:37:42 DEBUG [extract] heartbeat ok lag_ms=2130
+2026-11-26T02:37:45 INFO [scheduler] lease renewed for ABI_CUSTOMER_360
+2026-11-26T02:37:48 DEBUG [extract] heartbeat ok lag_ms=3394
+2026-11-26T02:37:51 DEBUG [metrics] gc pause 2372ms
+2026-11-26T02:37:54 DEBUG [metrics] gc pause 600ms
+2026-11-26T02:37:57 DEBUG [extract] heartbeat ok lag_ms=547
+2026-11-26T02:38:00 INFO [scheduler] lease renewed for ABI_CUSTOMER_360
+2026-11-26T02:38:03 DEBUG [extract] schema check ok for partition 139
+2026-11-26T02:38:06 DEBUG [metrics] gc pause 771ms
+2026-11-26T02:38:09 INFO [extract] partition 58 written rows=48266
+2026-11-26T02:38:12 DEBUG [extract] heartbeat ok lag_ms=198
+2026-11-26T02:38:15 WARN [extract] slow partition 393 took 2297ms
+2026-11-26T02:38:18 DEBUG [metrics] gc pause 2343ms
+2026-11-26T02:38:21 DEBUG [extract] heartbeat ok lag_ms=1677
+2026-11-26T02:38:24 INFO [extract] processed batch 269 rows=72604
+2026-11-26T02:38:27 DEBUG [extract] schema check ok for partition 334
+2026-11-26T02:38:30 DEBUG [extract] heartbeat ok lag_ms=1120
+2026-11-26T02:38:33 INFO [extract] processed batch 609 rows=32694
+2026-11-26T02:38:36 DEBUG [extract] schema check ok for partition 362
+2026-11-26T02:38:39 DEBUG [extract] heartbeat ok lag_ms=3709
+2026-11-26T02:38:42 INFO [scheduler] lease renewed for ABI_CUSTOMER_360
+2026-11-26T02:38:45 WARN [extract] slow partition 260 took 1878ms
+2026-11-26T02:38:48 INFO [extract] partition 543 written rows=62856
+2026-11-26T02:38:51 WARN [extract] slow partition 409 took 632ms
+2026-11-26T02:38:54 DEBUG [metrics] gc pause 3419ms
+2026-11-26T02:38:57 WARN [extract] slow partition 402 took 2398ms
+2026-11-26T02:39:00 INFO [extract] partition 279 written rows=83070
+2026-11-26T02:39:03 DEBUG [extract] heartbeat ok lag_ms=3523
+2026-11-26T02:39:06 DEBUG [extract] heartbeat ok lag_ms=3194
+2026-11-26T02:39:09 DEBUG [metrics] gc pause 220ms
+2026-11-26T02:39:12 DEBUG [extract] schema check ok for partition 405
+2026-11-26T02:39:15 DEBUG [extract] schema check ok for partition 444
+2026-11-26T02:39:18 WARN [extract] slow partition 30 took 2534ms
+2026-11-26T02:39:21 INFO [extract] processed batch 855 rows=68020
+2026-11-26T02:39:24 WARN [extract] slow partition 660 took 2856ms
+2026-11-26T02:39:27 INFO [scheduler] lease renewed for ABI_CUSTOMER_360
+2026-11-26T02:39:30 DEBUG [metrics] gc pause 2351ms
+2026-11-26T02:39:33 DEBUG [metrics] gc pause 3800ms
+2026-11-26T02:39:36 INFO [extract] partition 500 written rows=35937
+2026-11-26T02:39:39 INFO [scheduler] lease renewed for ABI_CUSTOMER_360
+2026-11-26T02:39:42 INFO [extract] processed batch 722 rows=25994
+2026-11-26T02:39:45 INFO [extract] committed offset 85
+2026-11-26T02:39:48 DEBUG [extract] schema check ok for partition 828
+2026-11-26T02:39:51 DEBUG [extract] heartbeat ok lag_ms=1871
+2026-11-26T02:39:54 DEBUG [extract] schema check ok for partition 929
+2026-11-26T02:39:57 DEBUG [extract] heartbeat ok lag_ms=772
+2026-11-26T02:40:00 INFO [extract] partition 692 written rows=86500
+2026-11-26T02:40:03 INFO [extract] committed offset 83
+2026-11-26T02:40:06 INFO [extract] processed batch 134 rows=58259
+2026-11-26T02:40:09 DEBUG [extract] schema check ok for partition 781
+2026-11-26T02:40:12 DEBUG [metrics] gc pause 792ms
+2026-11-26T02:40:15 DEBUG [extract] heartbeat ok lag_ms=3889
+2026-11-26T02:40:18 DEBUG [metrics] gc pause 3716ms
+2026-11-26T02:40:21 DEBUG [metrics] gc pause 1520ms
+2026-11-26T02:40:24 INFO [extract] committed offset 256
+2026-11-26T02:40:27 INFO [extract] processed batch 213 rows=41460
+2026-11-26T02:40:30 DEBUG [metrics] gc pause 3027ms
+2026-11-26T02:40:33 INFO [extract] committed offset 528
+2026-11-26T02:40:36 INFO [extract] committed offset 823
+2026-11-26T02:40:39 WARN [extract] slow partition 414 took 1613ms
+2026-11-26T02:40:42 DEBUG [extract] schema check ok for partition 779
+2026-11-26T02:40:45 WARN [extract] slow partition 943 took 171ms
+2026-11-26T02:40:48 INFO [extract] processed batch 51 rows=48226
+2026-11-26T02:40:51 WARN [extract] slow partition 943 took 2235ms
+2026-11-26T02:40:54 DEBUG [extract] heartbeat ok lag_ms=3413
+2026-11-26T02:40:57 WARN [extract] slow partition 886 took 3744ms
+2026-11-26T02:41:00 DEBUG [extract] heartbeat ok lag_ms=1109
+2026-11-26T02:41:03 DEBUG [metrics] gc pause 2824ms
+2026-11-26T02:41:06 WARN [extract] slow partition 465 took 441ms
+2026-11-26T02:41:09 INFO [extract] processed batch 985 rows=64030
+2026-11-26T02:41:12 INFO [extract] partition 635 written rows=14975
+2026-11-26T02:41:15 INFO [extract] partition 902 written rows=70534
+2026-11-26T02:41:18 DEBUG [extract] heartbeat ok lag_ms=3108
+2026-11-26T02:41:21 DEBUG [extract] heartbeat ok lag_ms=1115
+2026-11-26T02:41:24 DEBUG [extract] schema check ok for partition 417
+2026-11-26T02:41:27 WARN [extract] slow partition 259 took 1865ms
+2026-11-26T02:41:30 DEBUG [extract] heartbeat ok lag_ms=3559
+2026-11-26T02:41:33 DEBUG [extract] schema check ok for partition 941
+2026-11-26T02:41:36 INFO [extract] committed offset 933
+2026-11-26T02:41:39 DEBUG [extract] schema check ok for partition 550
+2026-11-26T02:41:42 INFO [extract] partition 878 written rows=42117
+2026-11-26T02:41:45 WARN [extract] slow partition 241 took 2810ms
+2026-11-26T02:41:48 DEBUG [extract] schema check ok for partition 226
+2026-11-26T02:41:51 INFO [scheduler] lease renewed for ABI_CUSTOMER_360
+2026-11-26T02:41:54 WARN [extract] slow partition 634 took 191ms
+2026-11-26T02:41:57 INFO [extract] committed offset 679
+2026-11-26T02:42:00 INFO [extract] partition 945 written rows=18403
+2026-11-26T02:42:03 DEBUG [extract] heartbeat ok lag_ms=746
+2026-11-26T02:42:06 INFO [extract] committed offset 391
+2026-11-26T02:42:09 INFO [extract] partition 523 written rows=41596
+2026-11-26T02:42:12 DEBUG [extract] heartbeat ok lag_ms=1610
+2026-11-26T02:42:15 DEBUG [extract] heartbeat ok lag_ms=3636
+2026-11-26T02:42:18 INFO [extract] committed offset 562
+2026-11-26T02:42:21 DEBUG [extract] schema check ok for partition 224
+2026-11-26T02:42:24 INFO [extract] processed batch 676 rows=50027
+2026-11-26T02:42:27 DEBUG [metrics] gc pause 2701ms
+2026-11-26T02:42:30 WARN [extract] slow partition 85 took 822ms
+2026-11-26T02:42:33 DEBUG [extract] heartbeat ok lag_ms=1420
+2026-11-26T02:42:36 DEBUG [extract] schema check ok for partition 117
+2026-11-26T02:42:39 INFO [scheduler] lease renewed for ABI_CUSTOMER_360
+2026-11-26T02:42:42 INFO [scheduler] lease renewed for ABI_CUSTOMER_360
+2026-11-26T02:42:45 DEBUG [metrics] gc pause 1873ms
+2026-11-26T02:42:48 DEBUG [metrics] gc pause 3069ms
+2026-11-26T02:42:51 INFO [extract] committed offset 233
+2026-11-26T02:42:54 DEBUG [extract] heartbeat ok lag_ms=316
+2026-11-26T02:42:57 DEBUG [extract] schema check ok for partition 571
+2026-11-26T02:43:00 INFO [extract] committed offset 355
+2026-11-26T02:43:03 WARN [extract] slow partition 683 took 3886ms
+2026-11-26T02:43:06 INFO [extract] partition 678 written rows=26824
+2026-11-26T02:43:09 DEBUG [metrics] gc pause 2856ms
+2026-11-26T02:43:12 INFO [scheduler] lease renewed for ABI_CUSTOMER_360
+2026-11-26T02:43:15 INFO [scheduler] lease renewed for ABI_CUSTOMER_360
+2026-11-26T02:43:18 INFO [extract] processed batch 887 rows=60195
+2026-11-26T02:43:21 INFO [scheduler] lease renewed for ABI_CUSTOMER_360
+2026-11-26T02:43:24 DEBUG [extract] schema check ok for partition 107
+2026-11-26T02:43:27 DEBUG [extract] schema check ok for partition 350
+2026-11-26T02:43:30 INFO [extract] processed batch 395 rows=17345
+2026-11-26T02:43:33 DEBUG [metrics] gc pause 1080ms
+2026-11-26T02:43:36 INFO [extract] committed offset 337
+2026-11-26T02:43:39 INFO [extract] processed batch 612 rows=42452
+2026-11-26T02:43:42 WARN [extract] slow partition 321 took 2401ms
+2026-11-26T02:43:45 INFO [extract] committed offset 297
+2026-11-26T02:43:48 INFO [extract] committed offset 527
+2026-11-26T02:43:51 INFO [extract] partition 561 written rows=33912
+2026-11-26T02:43:54 DEBUG [extract] heartbeat ok lag_ms=3465
+2026-11-26T02:43:57 DEBUG [extract] heartbeat ok lag_ms=201
+2026-11-26T02:44:00 DEBUG [extract] schema check ok for partition 258
+2026-11-26T02:44:03 DEBUG [extract] heartbeat ok lag_ms=1337
+2026-11-26T02:44:06 DEBUG [metrics] gc pause 2827ms
+2026-11-26T02:44:09 WARN [extract] slow partition 864 took 87ms
+2026-11-26T02:44:12 DEBUG [extract] heartbeat ok lag_ms=1566
+2026-11-26T02:44:15 DEBUG [extract] heartbeat ok lag_ms=3858
+2026-11-26T02:44:18 DEBUG [extract] heartbeat ok lag_ms=318
+2026-11-26T02:44:21 WARN [extract] slow partition 903 took 938ms
+2026-11-26T02:44:24 DEBUG [metrics] gc pause 3673ms
+2026-11-26T02:44:27 INFO [extract] partition 8 written rows=82145
+2026-11-26T02:44:30 DEBUG [metrics] gc pause 2582ms
+2026-11-26T02:44:33 INFO [scheduler] lease renewed for ABI_CUSTOMER_360
+2026-11-26T02:44:36 INFO [extract] processed batch 499 rows=15585
+2026-11-26T02:44:39 WARN [extract] slow partition 494 took 423ms
+2026-11-26T02:44:42 INFO [extract] partition 926 written rows=46195
+2026-11-26T02:44:45 INFO [extract] partition 597 written rows=47980
+2026-11-26T02:44:48 INFO [extract] partition 597 written rows=86394
+2026-11-26T02:44:51 WARN [extract] slow partition 545 took 2227ms
+2026-11-26T02:44:54 INFO [scheduler] lease renewed for ABI_CUSTOMER_360
+2026-11-26T02:44:57 INFO [extract] processed batch 979 rows=62210
+2026-11-26T02:45:00 DEBUG [extract] schema check ok for partition 437
+2026-11-26T02:45:03 INFO [extract] processed batch 548 rows=34717
+2026-11-26T02:45:06 DEBUG [extract] heartbeat ok lag_ms=1278
+2026-11-26T02:45:09 INFO [extract] committed offset 879
+2026-11-26T02:45:12 INFO [extract] committed offset 201
+2026-11-26T02:45:15 INFO [extract] processed batch 843 rows=78924
+2026-11-26T02:45:18 INFO [extract] processed batch 467 rows=3291
+2026-11-26T02:45:21 INFO [extract] partition 741 written rows=51484
+2026-11-26T02:45:24 INFO [extract] partition 349 written rows=1420
+2026-11-26T02:45:27 INFO [extract] processed batch 679 rows=1898
+2026-11-26T02:45:30 INFO [extract] processed batch 268 rows=47873
+2026-11-26T02:45:33 DEBUG [extract] heartbeat ok lag_ms=2522
+2026-11-26T02:45:36 INFO [extract] processed batch 524 rows=11963
+2026-11-26T02:45:39 INFO [scheduler] lease renewed for ABI_CUSTOMER_360
+2026-11-26T02:45:42 INFO [extract] processed batch 182 rows=65615
+2026-11-26T02:45:45 DEBUG [extract] schema check ok for partition 245
+2026-11-26T02:45:48 INFO [scheduler] lease renewed for ABI_CUSTOMER_360
+2026-11-26T02:45:51 INFO [scheduler] lease renewed for ABI_CUSTOMER_360
+2026-11-26T02:45:54 WARN [extract] slow partition 61 took 3409ms
+2026-11-26T02:45:57 DEBUG [metrics] gc pause 1585ms
+2026-11-26T02:46:00 INFO [extract] processed batch 340 rows=77695
+2026-11-26T02:46:03 INFO [extract] partition 476 written rows=31647
+2026-11-26T02:46:06 DEBUG [metrics] gc pause 677ms
+2026-11-26T02:46:09 DEBUG [extract] schema check ok for partition 776
+2026-11-26T02:46:12 WARN [extract] slow partition 267 took 848ms
+2026-11-26T02:46:15 INFO [extract] processed batch 989 rows=46085
+2026-11-26T02:46:18 DEBUG [metrics] gc pause 1922ms
+2026-11-26T02:46:21 DEBUG [metrics] gc pause 3459ms
+2026-11-26T02:46:24 WARN [extract] slow partition 99 took 2778ms
+2026-11-26T02:46:27 WARN [extract] slow partition 829 took 2411ms
+2026-11-26T02:46:30 DEBUG [extract] schema check ok for partition 304
+2026-11-26T02:46:33 INFO [extract] processed batch 649 rows=50787
+2026-11-26T02:46:36 INFO [extract] processed batch 733 rows=4342
+2026-11-26T02:46:39 INFO [scheduler] lease renewed for ABI_CUSTOMER_360
+2026-11-26T02:46:42 INFO [extract] processed batch 718 rows=42190
+2026-11-26T02:46:45 INFO [extract] partition 671 written rows=32766
+2026-11-26T02:46:48 DEBUG [extract] schema check ok for partition 298
+2026-11-26T02:46:51 DEBUG [extract] heartbeat ok lag_ms=3505
+2026-11-26T02:46:54 DEBUG [extract] heartbeat ok lag_ms=1783
+2026-11-26T02:46:57 WARN [extract] slow partition 430 took 2942ms
+2026-11-26T02:47:00 INFO [extract] processed batch 997 rows=85005
+2026-11-26T02:47:03 INFO [extract] committed offset 715
+2026-11-26T02:47:06 INFO [extract] partition 907 written rows=23719
+2026-11-26T02:47:09 INFO [extract] processed batch 44 rows=55098
+2026-11-26T02:47:12 INFO [extract] committed offset 172
+2026-11-26T02:47:15 INFO [extract] partition 209 written rows=48185
+2026-11-26T02:47:18 INFO [scheduler] lease renewed for ABI_CUSTOMER_360
+2026-11-26T02:47:21 WARN [extract] slow partition 946 took 1236ms
+2026-11-26T02:47:24 WARN [extract] slow partition 898 took 2320ms
+2026-11-26T02:47:27 INFO [extract] committed offset 160
+2026-11-26T02:47:30 INFO [scheduler] lease renewed for ABI_CUSTOMER_360
+2026-11-26T02:47:33 INFO [extract] committed offset 611
+2026-11-26T02:47:36 INFO [scheduler] lease renewed for ABI_CUSTOMER_360
+2026-11-26T02:47:39 WARN [extract] slow partition 323 took 670ms
+2026-11-26T02:47:42 WARN [extract] slow partition 447 took 2200ms
+2026-11-26T02:47:45 DEBUG [metrics] gc pause 1675ms
+2026-11-26T02:47:48 DEBUG [extract] schema check ok for partition 356
+2026-11-26T02:47:51 DEBUG [metrics] gc pause 325ms
+2026-11-26T02:47:54 INFO [extract] committed offset 131
+2026-11-26T02:47:57 DEBUG [metrics] gc pause 3118ms
+2026-11-26T02:48:00 INFO [scheduler] lease renewed for ABI_CUSTOMER_360
+2026-11-26T02:48:03 ERROR [extract] botocore.exceptions.ClientError: An error occurred (AccessDenied) when calling the GetObject operation: User: arn:aws:sts::123456789012:assumed-role/sim-abi-batch-role/i-0a1b2c3d4e5f60718 is not authorized to perform: s3:GetObject on resource: "arn:aws:s3:::sim-landing/crm_s3/crm_20261126.parquet" because no identity-based policy allows the s3:GetObject action
+2026-11-26T02:48:06 ERROR [extract] IAM policy sim-abi-batch-s3-read was detached from role sim-abi-batch-role (CloudTrail DetachRolePolicy 2026-11-25T19:42)
+2026-11-26T02:48:09 FATAL [extract] step failed: AccessDenied
+2026-11-26T02:48:12 INFO [extract] partition 183 written rows=10659
+2026-11-26T02:48:15 INFO [extract] partition 755 written rows=68020

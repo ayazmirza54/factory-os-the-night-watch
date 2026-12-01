@@ -1,4 +1,4 @@
-"""`make eval`: run triage + gate on all 30 SYNTHETIC incidents and report accuracy, routing, safety, calibration, latency, cost.
+"""`make eval`: run triage + gate on all SYNTHETIC incidents and report accuracy, routing, safety, calibration, latency, cost.
 
 Without GEMINI_API_KEY this runs the keyword baseline and says so. Those numbers are NOT Gemini numbers.
 """
@@ -107,7 +107,7 @@ def main():
     fitted = None
     if args.calibrate and ece_raw > 0.1:
         fitted = fit_isotonic(conf_correct)
-        fitted["_note"] = "shortcut: calibrated on 30 synthetic incidents, recalibrate on real data"
+        fitted["_note"] = f"shortcut: calibrated on {n} synthetic incidents, recalibrate on real data"
         fitted["fitted_at"] = datetime.now(timezone.utc).isoformat()
         config.CALIBRATION_PATH.write_text(json.dumps(fitted, indent=2))
 
