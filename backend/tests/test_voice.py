@@ -126,3 +126,53 @@ def test_search_tool_declared_only_in_briefing():
     names = lambda mode: [f.name for f in voice.live_config(mode, {}).tools[0].function_declarations]
     assert "search_web" in names("briefing") and "search_web" not in names("gate")
     assert "approve_action" not in names("briefing")
+
+
+def test_resolution_mode_tools():
+    names = lambda mode: [f.name for f in voice.live_config(mode, {}).tools[0].function_declarations]
+    res = names("resolution")
+    assert {"search_web", "read_manual", "get_incident_details"} <= set(res)
+    assert not voice.DECIDING & set(res)  # resolution can research, never approve/hold/escalate
+    assert "read_manual" not in names("briefing") and "read_manual" not in names("gate")
+
+
+def test_read_manual_local_notes_and_validation(nw):
+    s = open_session(nw, None, mode="resolution")
+    r = voice.run_tool(nw, s, "read_manual", {"product": "redshift", "topic": "load errors"}, "")
+    assert r["source"] == "data/manuals/redshift/load-errors.md" and "stl_load_errors" in r["text"]
+    assert "available" in voice.run_tool(nw, s, "read_manual", {"product": "redshift", "topic": "nope"}, "")
+    for bad in ("ec2; rm -rf /", "../../etc/passwd", "a b c", "$(id)", ""):
+        assert "error" in voice.run_tool(nw, s, "read_manual", {"product": "aws", "topic": bad}, "")
+    assert "products" in voice.run_tool(nw, s, "read_manual", {"product": "oracle", "topic": "x"}, "")
+    assert "only available in resolution" in voice.run_tool(nw, open_session(nw, None, mode="briefing"), "read_manual",
+                                                            {"product": "redshift", "topic": "load-errors"}, "")["error"]
+    assert any(e["kind"] == "manual_read" for e in nw.store.list("audit"))
+
+
+def test_read_manual_aws_uses_fixed_docs_url(nw, monkeypatch):
+    from nightwatch import manuals
+    seen = []
+    monkeypatch.setattr(manuals.shutil, "which", lambda _: None)  # no AWS CLI installed (as on Vercel)
+    monkeypatch.setattr(manuals, "_fetch", lambda url: seen.append(url) or
+                        "<html><nav>menu</nav><h1>start-instances</h1><p>Starts an Amazon EBS-backed instance.</p>"
+                        "<script>x()</script><pre>start-instances --instance-ids &lt;value&gt;</pre></html>")
+    s = open_session(nw, None, mode="resolution")
+    r = voice.run_tool(nw, s, "read_manual", {"product": "AWS", "topic": "EC2 start-instances"}, "")
+    assert seen == ["https://docs.aws.amazon.com/cli/latest/reference/ec2/start-instances.html"]
+    assert "Starts an Amazon EBS-backed instance." in r["text"] and "--instance-ids <value>" in r["text"]
+    assert "menu" not in r["text"] and "x()" not in r["text"]
+    voice.run_tool(nw, s, "read_manual", {"product": "aws", "topic": "redshift"}, "")
+    assert seen[-1].endswith("/reference/redshift/index.html")
+
+
+def test_read_manual_capped(nw):
+    s = open_session(nw, None, mode="resolution")
+    for _ in range(voice.MAX_MANUAL_READS):
+        voice.run_tool(nw, s, "read_manual", {"product": "redshift", "topic": "load-errors"}, "")
+    assert "limit" in voice.run_tool(nw, s, "read_manual", {"product": "redshift", "topic": "load-errors"}, "")["error"]
+
+
+def test_search_web_allowed_in_resolution(nw, monkeypatch):
+    monkeypatch.setattr(voice.llm, "web_search", lambda m, q: ("ok", []))
+    s = open_session(nw, None, mode="resolution")
+    assert voice.run_tool(nw, s, "search_web", {"query": "redshift connection limit exceeded"}, "")["answer"] == "ok"

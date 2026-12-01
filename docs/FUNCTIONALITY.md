@@ -64,6 +64,12 @@ Buttons and voice follow the same rules.
   - read: `get_incident_details`, `get_disk_usage`, `get_recent_runs`, `get_db_connections`
   - decide: `approve_action`, `hold_incident`, `escalate_incident`
 - **Briefing session** (09:00): a spoken summary of 2 min or less covering failed / auto-fixed / human-decided / open incidents and SLA status, then follow-up questions. It can only read, never approve.
+- **Briefing tabs**: **Updates** is the 09:00 briefing as before. **Resolution** works through open incidents one at a time and gives numbered fix steps with exact commands. Its research tools are all read-only:
+  - `read_manual`: AWS CLI help (`aws <service> <command> help`, or the official AWS CLI reference page) plus team notes in `data/manuals/<product>/` (Redshift notes included; Ab Initio docs are licensed, so add your own)
+  - `search_web`
+  - the incident read tools
+
+  The tool takes only 1–2 plain words, so nothing the model writes is ever executed; the engineer runs every command. 10 manual reads per session, every read audited, 10-minute cap.
 - **Web research in the briefing**: ask "how do I fix this?" and the model calls `search_web`. The server runs a Google Search-grounded Gemini call and returns a short answer with up to 5 source links. Limits:
   - briefing only, never in the gate session
   - 5 searches per session

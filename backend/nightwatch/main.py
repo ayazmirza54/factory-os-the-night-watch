@@ -27,7 +27,7 @@ class HumanDecision(BaseModel):
 
 
 class TokenReq(BaseModel):
-    mode: str = "gate"  # gate | briefing
+    mode: str = "gate"  # gate | briefing | resolution
     incident_id: str | None = None
 
 
@@ -174,7 +174,7 @@ def push_subscribe(sub: dict):
 @api.post("/voice/token")
 def voice_token(req: TokenReq):
     if req.mode not in voice.SESSION_CAP_S:
-        raise HTTPException(422, "mode must be gate or briefing")
+        raise HTTPException(422, "mode must be gate, briefing or resolution")
     try:
         return voice.mint_token(nw, req.mode, req.incident_id)
     except KeyError:

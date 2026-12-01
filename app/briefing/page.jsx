@@ -5,6 +5,7 @@ import { AlarmClock, CheckCircle2, Pause, ShieldAlert, Zap } from "lucide-react"
 import { Badge } from "@/components/ui/badge";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
+import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { SiteHeader } from "@/components/site-header";
 import { VoicePanel } from "@/components/voice-panel";
 import { TIER } from "@/components/incident-card";
@@ -107,8 +108,22 @@ export default function Briefing() {
           </div>
 
           <aside className="min-w-0 lg:sticky lg:top-28 lg:self-start">
-            <VoicePanel mode="briefing" idleTitle="Play the 09:00 briefing"
-              idleHint="Read-only: the briefing can explain incidents but cannot approve actions." />
+            <Tabs defaultValue="updates" className="gap-3">
+              <TabsList className="w-full">
+                <TabsTrigger value="updates">Updates</TabsTrigger>
+                <TabsTrigger value="resolution">Resolution{pack?.still_open?.length ? ` · ${pack.still_open.length} open` : ""}</TabsTrigger>
+              </TabsList>
+              <TabsContent value="updates">
+                <VoicePanel mode="briefing" idleTitle="Play the 09:00 briefing"
+                  idleHint="Everything that happened overnight, then your questions. Read-only: it cannot approve actions." />
+              </TabsContent>
+              <TabsContent value="resolution">
+                <VoicePanel mode="resolution" idleTitle="Work through open issues"
+                  disabled={pack && pack.still_open.length === 0}
+                  idleHint={pack && pack.still_open.length === 0 ? "Nothing open. No issues to resolve."
+                    : "Researches fixes for open incidents in AWS CLI manuals, your Ab Initio / Redshift notes and the web, then gives you the commands. You run them: it cannot execute anything."} />
+              </TabsContent>
+            </Tabs>
           </aside>
         </div>
       </main>
