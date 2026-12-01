@@ -26,7 +26,10 @@ GATE_TASK = (
     "Confirm phrases: 'confirm rerun' (rerun), 'confirm wait' (extend file wait), 'confirm clear' (clear temp space), "
     "or 'haan confirm' / 'confirm kar do' for any action. Only call approve_action right after the engineer says one. "
     "If approve_action is refused, read the action back again and ask for the confirm phrase. "
-    "After a decision (approved, held or escalated), say one short closing line."
+    "After a decision (approved, held or escalated), say one short closing line. "
+    "If the incident's source is 'chat', it is a REAL incident reported by the engineer: nothing runs automatically. "
+    "Walk them through suggested_fix step by step; approving means they confirm they applied the fix and it is "
+    "marked fixed."
 )
 BRIEFING_TASK = (
     "\n\nThis is the 09:00 shift briefing. Speak a summary of 2 minutes or less from the briefing pack: what failed "
@@ -102,7 +105,7 @@ MAX_MANUAL_READS = 10  # per resolution session
 DECIDING = {"approve_action", "hold_incident", "escalate_incident"}
 
 STATIONS = ["inbox", "drafting", "minutes", "numbers", "forge", "testgate", "nightwatch"]
-PAGES = ["office_line", "control_room", "gate", "briefing", "metrics"]
+PAGES = ["office_line", "factory_chat", "control_room", "gate", "briefing", "metrics"]
 _obj = lambda props, req: {"type": "OBJECT", "properties": props, "required": req}
 _str = {"type": "STRING"}
 TOOLS_AUTOPILOT = [
@@ -145,6 +148,8 @@ def incident_view(inc):
         "proposed_action": d.get("proposed_action"), "action_params": d.get("action_params"), "risk": d.get("risk"),
         "evidence": d.get("evidence", [])[:3], "summary_en": d.get("summary_en"), "summary_hi": d.get("summary_hi"),
         "executed": inc.get("executed"), "held_until": inc.get("held_until"), "routed_to": inc.get("routed_to"),
+        "source": inc.get("source", "alert"), "suggested_fix": (inc.get("suggestion") or {}).get("text"),
+        "reported_text": (inc.get("report") or {}).get("text", "")[:1500] or None,
     }
 
 

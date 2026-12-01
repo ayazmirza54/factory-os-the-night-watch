@@ -16,6 +16,7 @@ import { cn } from "@/lib/utils";
 
 const NAV = [
   { href: "/line", label: "Office Line" },
+  { href: "/chat", label: "FactoryChat" },
   { href: "/", label: "Control Room" },
   { href: "/gate", label: "Gate" },
   { href: "/briefing", label: "Briefing" },

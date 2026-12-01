@@ -4,10 +4,10 @@ import json
 import os
 import statistics
 
-from fastapi import APIRouter, FastAPI, Header, HTTPException
+from fastapi import APIRouter, FastAPI, Header, HTTPException, Request
 from pydantic import BaseModel
 
-from . import config, intake, line, push, voice
+from . import chat, config, intake, line, push, voice
 from .collector import load_seed
 from .executor import NotReleased
 from .pipeline import NightWatch
@@ -165,6 +165,58 @@ def line_decide(item_id: str, body: HumanDecision):
         raise HTTPException(404)
     except (NotReleased, ValueError) as e:
         raise HTTPException(409, str(e))
+
+
+# ---------- FactoryChat: real incidents from the engineer's own words ----------
+
+class ChatReport(BaseModel):
+    text: str
+    job: str | None = None
+    reporter: str | None = None
+
+
+class ChatMessage(BaseModel):
+    text: str
+
+
+def _client(request: Request) -> str:
+    return (request.headers.get("x-forwarded-for") or (request.client.host if request.client else "?")).split(",")[0].strip()
+
+
+@api.get("/chat")
+def chat_list():
+    incs = [i for i in nw.store.list("incidents") if i.get("source") == "chat"]
+    return sorted(incs, key=lambda i: i["timeline"]["alert_received"], reverse=True)
+
+
+@api.post("/chat/report")
+def chat_report(body: ChatReport, request: Request):
+    if chat.limited(nw.store, _client(request), "report"):
+        raise HTTPException(429, "too many reports from you in the last minute; try again shortly")
+    try:
+        return chat.report(nw, body.text, body.job, body.reporter)
+    except ValueError as e:
+        raise HTTPException(422, str(e))
+
+
+@api.post("/chat/{incident_id}/suggest")
+def chat_suggest(incident_id: str):
+    try:
+        return chat.suggest(nw, incident_id)
+    except KeyError:
+        raise HTTPException(404, "no such FactoryChat incident")
+
+
+@api.post("/chat/{incident_id}/message")
+def chat_message(incident_id: str, body: ChatMessage, request: Request):
+    if chat.limited(nw.store, _client(request), "message"):
+        raise HTTPException(429, "too many messages in the last minute; try again shortly")
+    try:
+        return chat.message(nw, incident_id, body.text)
+    except KeyError:
+        raise HTTPException(404, "no such FactoryChat incident")
+    except ValueError as e:
+        raise HTTPException(422, str(e))
 
 
 # ---------- push ----------
