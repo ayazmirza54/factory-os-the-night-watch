@@ -1,0 +1,49 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; background: #0c0c0e; overflow: hidden; font-family: Geist; color: #f4f4f5; }
+    #rv-shot { position: absolute; inset: 0; clip-path: inset(517px 0px 517px 820px round 6px); }
+    #rv-cam { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; transform-origin: 0 0; }
+    #rv-cam img { width: 1920px; height: 1080px; display: block; }
+    #rv-line { position: absolute; left: 820px; right: 0; top: 517px; height: 46px; background: rgba(255,178,26,.16);
+      border-left: 4px solid #ffb21a; font: 400 21px/46px GeistMono; color: #fff; padding-left: 82px; white-space: pre; }
+    #rv-title { position: absolute; left: 306px; top: 150px; font: 700 96px/1.0 Geist; letter-spacing: -0.04em; }
+    #rv-title span, #rv-ask span, #rv-safe span { display: inline-block; }
+    #rv-sub { position: absolute; left: 310px; top: 276px; font: 500 40px Geist; letter-spacing: -0.01em; color: #a1a1aa; }
+    #rv-ask { position: absolute; left: 82px; top: 250px; font: 700 96px/1.0 Geist; letter-spacing: -0.04em; }
+    #rv-safe { position: absolute; left: 96px; top: 400px; width: 600px; font: 700 80px/1.05 Geist; letter-spacing: -0.04em; }
+    .rv-green { color: #34d399; }
+  </style>
+  <div id="root" data-composition-id="reveal" data-width="1920" data-height="1080" data-motion-blur="on">
+    <div id="rv-shot" class="clip" data-start="0" data-duration="9.6" data-layout-allow-overflow>
+      <div id="rv-cam"><img src="assets/ui/control-queue.png" alt="" /></div>
+    </div>
+    <div id="rv-line" class="clip" data-start="0" data-duration="1.2" data-layout-allow-overflow>ERROR [load] OperationalError: connection to server at &quot;sim-db-02&quot; port 5432 timed out after 30000 ms</div>
+    <div id="rv-title" class="clip" data-start="0" data-duration="4.9"><span>Night</span> <span>Watch</span> <span>read</span> <span>it</span> <span>first.</span></div>
+    <div id="rv-sub" class="clip" data-start="0" data-duration="4.9">Triaged by Gemini in 5.5 s. Confidence 0.98.</div>
+    <div id="rv-ask" class="clip" data-start="0" data-duration="7.1"><span>It</span> <span>asks</span> <span>before</span> <span>it</span> <span>acts.</span></div>
+    <div id="rv-safe" class="clip" data-start="0" data-duration="9.6"><span class="rv-green">Safe</span> <span class="rv-green">fixes</span> <span>run</span> <span>on</span> <span>their</span> <span>own.</span></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    // camera states on the real Control Room capture (CSS px of the 1920x1080 screen)
+    const cam = (s, cx, cy, sx = 960, sy = 540) => ({ scale: s, x: sx - s * cx, y: sy - s * cy });
+    gsap.set("#rv-cam", cam(1.55, 758, 274.5, 960, 640));
+    // line 653 becomes the card: the clip grows from the line into the real incident card
+    tl.to("#rv-shot", { clipPath: "inset(403px 306px 204px 306px round 18px)", duration: 0.7, ease: "power2.inOut" }, 0.15);
+    tl.to("#rv-line", { opacity: 0, filter: "blur(6px)", duration: 0.3, ease: "power3.in" }, 0.25);
+    tl.fromTo("#rv-title span", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.15, stagger: 0.07, ease: "power4.out" }, 0.95);
+    tl.fromTo("#rv-sub", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.2, ease: "power4.out" }, 2.3);
+    tl.to(["#rv-title", "#rv-sub"], { opacity: 0, filter: "blur(8px)", duration: 0.25, ease: "power3.in" }, 4.55);
+    // punch in: the gate row (risk, the human-approval reason, Approve / Hold / Escalate)
+    tl.to("#rv-cam", { ...cam(2.1, 790, 380), duration: 0.8, ease: "power2.inOut" }, 4.8);
+    tl.to("#rv-shot", { clipPath: "inset(440px 0px 440px 0px round 0px)", duration: 0.8, ease: "power2.inOut" }, 4.8);
+    tl.fromTo("#rv-ask span", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.15, stagger: 0.07, ease: "power4.out" }, 5.35);
+    tl.to("#rv-ask", { opacity: 0, filter: "blur(8px)", duration: 0.22, ease: "power3.in" }, 6.85);
+    // pull back: all three tiers in the real queue
+    tl.to("#rv-cam", { ...cam(0.9, 624, 600), duration: 0.8, ease: "power2.inOut" }, 7.0);
+    tl.to("#rv-shot", { clipPath: "inset(92px 410px 0px 700px round 0px)", duration: 0.8, ease: "power2.inOut" }, 7.0);
+    tl.fromTo("#rv-safe span", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.15, stagger: 0.07, ease: "power4.out" }, 7.35);
+    tl.to(["#rv-shot", "#rv-safe"], { opacity: 0, filter: "blur(8px)", duration: 0.25, ease: "power3.in" }, 9.33);
+    window.__timelines["reveal"] = tl;
+  </script>
+</template>

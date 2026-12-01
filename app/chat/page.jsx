@@ -14,6 +14,7 @@ import { VoicePanel } from "@/components/voice-panel";
 import { useLang } from "@/components/lang-toggle";
 import { api } from "@/lib/live";
 import { cn } from "@/lib/utils";
+import { obj, usePageTools } from "@/lib/webmcp";
 
 const EXAMPLES = [
   { label: "Redshift COPY rejected rows", job: "RS_DAILY_MART", text: "Nightly RS_DAILY_MART load failed at 02:10.\nERROR: Load into table 'daily_txn' failed. Check 'stl_load_errors' system table for details.\nstl_load_errors: 18234 rows, colname=txn_amount, err_reason='Invalid digit, Value 'N', Pos 0, Type: Decimal'" },
@@ -180,19 +181,42 @@ export default function FactoryChat() {
   const current = list.find((i) => i.id === sel);
   const upsert = (inc) => setList((l) => [inc, ...l.filter((i) => i.id !== inc.id)]);
 
-  const submit = async (e) => {
-    e.preventDefault();
+  // Report -> triage -> suggested fix, on screen. Used by the form and by the report_incident WebMCP tool.
+  const report = async (body, jobName) => {
     setStage("triage");
     try {
-      const inc = await api("/chat/report", { text, job: job || null });
-      upsert(inc); setSel(inc.id); setText(""); setJob("");
+      const inc = await api("/chat/report", { text: body, job: jobName || null });
+      upsert(inc); setSel(inc.id);
       setStage("suggest");
-      upsert(await api(`/chat/${inc.id}/suggest`, {}));
-    } catch (err) {
-      toast.error(err.message);
+      const done = await api(`/chat/${inc.id}/suggest`, {});
+      upsert(done);
+      return done;
+    } finally {
+      setStage(null);
     }
-    setStage(null);
   };
+  const submit = async (e) => {
+    e.preventDefault();
+    try { await report(text, job); setText(""); setJob(""); } catch (err) { toast.error(err.message); }
+  };
+
+  // WebMCP: FactoryChat as tools, for Autopilot and browser agents. Secrets are redacted server-side; nothing is executed.
+  usePageTools([
+    { name: "report_incident", description: "Open a real incident from a description and the pasted error. FactoryChat redacts "
+        + "secrets, triages and categorises it, puts it on the Office Line and suggests a fix. Nothing is executed.",
+      inputSchema: obj({ description: { type: "string", description: "What went wrong, with the error text" },
+        job: { type: "string", description: "Job or system name, if known" } }, ["description"]),
+      annotations: { consequentialHint: true },
+      execute: async ({ description, job: j }) => {
+        if (!String(description ?? "").trim()) return { error: "describe the problem first" };
+        const inc = await report(String(description), j ? String(j) : null);
+        return { ok: true, incident: { id: inc.id, class: inc.decision?.failure_class, summary: inc.decision?.summary_en, tier: inc.gate?.tier,
+          suggested_fix: inc.suggestion?.text } };
+      } },
+    { name: "list_reported_incidents", description: "Incidents reported through FactoryChat, newest first.",
+      annotations: { readOnlyHint: true },
+      execute: () => ({ incidents: list.map((i) => ({ id: i.id, state: i.state, class: i.decision?.failure_class, summary: i.decision?.summary_en })) }) },
+  ]);
 
   return (
     <>

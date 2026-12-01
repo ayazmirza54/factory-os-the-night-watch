@@ -1,0 +1,47 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; background: #0c0c0e; overflow: hidden; font-family: Geist; color: #f4f4f5; }
+    #ec-lock { position: absolute; left: 470px; top: 300px; width: 980px; height: 240px; }
+    #ec-mark { position: absolute; left: 0; top: 0; width: 240px; height: 240px; overflow: visible; }
+    #ec-name { position: absolute; left: 290px; top: 34px; font: 700 132px/1 Geist; letter-spacing: -0.045em; white-space: nowrap; }
+    #ec-name span { display: inline-block; }
+    #ec-os { position: absolute; left: 298px; top: 176px; font: 500 34px GeistMono; letter-spacing: 0.42em; color: #8b8b93; }
+    #ec-cta { position: absolute; left: 0; right: 0; top: 650px; text-align: center; font: 600 52px Geist; letter-spacing: -0.02em; }
+    #ec-cta i { font-style: normal; color: #8b8b93; font-weight: 500; }
+    #ec-made { position: absolute; left: 0; right: 0; top: 930px; text-align: center; font: 500 30px Geist; color: #8b8b93; }
+  </style>
+  <div id="root" data-composition-id="endcard" data-width="1920" data-height="1080">
+    <div id="ec-lock" class="clip" data-start="0" data-duration="4.8" data-layout-allow-overflow>
+      <svg id="ec-mark" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="ec-s" gradientUnits="userSpaceOnUse" x1="12" y1="0" x2="52" y2="0">
+            <stop offset="0" stop-color="#ff7a1a"/><stop offset="0.25" stop-color="#ff4fa3"/><stop offset="0.5" stop-color="#b65cff"/><stop offset="0.75" stop-color="#5b8cff"/><stop offset="1" stop-color="#2fd6ff"/>
+          </linearGradient>
+          <linearGradient id="ec-m" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff6dc"/><stop offset="1" stop-color="#ffc24a"/></linearGradient>
+          <radialGradient id="ec-g" cx="0.5" cy="0.38" r="0.6"><stop offset="0" stop-color="#ffb21a" stop-opacity="0.22"/><stop offset="1" stop-color="#ffb21a" stop-opacity="0"/></radialGradient>
+          <mask id="ec-cm"><rect width="64" height="64" fill="#fff"/><circle cx="39.5" cy="17.5" r="11.5" fill="#000"/></mask>
+        </defs>
+        <g id="ec-tile"><rect width="64" height="64" rx="15" fill="#141416"/><rect width="64" height="64" rx="15" fill="url(#ec-g)"/>
+          <rect x=".75" y=".75" width="62.5" height="62.5" rx="14.25" fill="none" stroke="#fff" stroke-opacity=".1" stroke-width="1.5"/></g>
+        <circle id="ec-moon" cx="32" cy="24" r="13" fill="url(#ec-m)" mask="url(#ec-cm)"/>
+        <g fill="url(#ec-s)"><rect class="ec-c0" x="12" y="49" width="4" height="4" rx="0.8"/><rect class="ec-c1" x="17" y="49" width="4" height="4" rx="0.8"/><rect class="ec-c1" x="17" y="44" width="4" height="4" rx="0.8"/><rect class="ec-c2" x="22" y="49" width="4" height="4" rx="0.8"/><rect class="ec-c2" x="22" y="44" width="4" height="4" rx="0.8"/><rect class="ec-c3" x="27" y="49" width="4" height="4" rx="0.8"/><rect class="ec-c3" x="27" y="44" width="4" height="4" rx="0.8"/><rect class="ec-c3" x="27" y="39" width="4" height="4" rx="0.8"/><rect class="ec-c4" x="32" y="49" width="4" height="4" rx="0.8"/><rect class="ec-c4" x="32" y="44" width="4" height="4" rx="0.8"/><rect class="ec-c4" x="32" y="39" width="4" height="4" rx="0.8"/><rect class="ec-c5" x="37" y="49" width="4" height="4" rx="0.8"/><rect class="ec-c5" x="37" y="44" width="4" height="4" rx="0.8"/><rect class="ec-c6" x="42" y="49" width="4" height="4" rx="0.8"/><rect class="ec-c6" x="42" y="44" width="4" height="4" rx="0.8"/><rect class="ec-c7" x="47" y="49" width="4" height="4" rx="0.8"/></g>
+      </svg>
+      <div id="ec-name"><span>N</span><span>i</span><span>g</span><span>h</span><span>t</span><span>&nbsp;</span><span>W</span><span>a</span><span>t</span><span>c</span><span>h</span></div>
+      <div id="ec-os">FACTORY OS</div>
+    </div>
+    <div id="ec-cta" class="clip" data-start="0" data-duration="4.8"><i>Try it</i>&nbsp; factory-os-night-watch.vercel.app</div>
+    <div id="ec-made" class="clip" data-start="0" data-duration="4.8">Made by Ayaz × Claude × Gemini × Codex with ✨ and ⚡</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    // the mark is built on the impact: tile, then the moon, then the voice wave column by column
+    tl.fromTo("#ec-tile", { scale: 0.55, opacity: 0, transformOrigin: "50% 50%" }, { scale: 1, opacity: 1, duration: 0.7, ease: "expo.out" }, 0.0);
+    tl.fromTo("#ec-moon", { opacity: 0, y: 6 }, { opacity: 1, y: 0, duration: 0.6, ease: "expo.out" }, 0.22);
+    for (let c = 0; c < 8; c++) tl.fromTo(`.ec-c${c}`, { opacity: 0, y: 4 }, { opacity: 1, y: 0, duration: 0.28, stagger: 0.04, ease: "expo.out" }, 0.42 + c * 0.05);
+    tl.fromTo("#ec-name span", { opacity: 0.0, filter: "blur(6px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.18, stagger: 0.045, ease: "power4.out" }, 0.7);
+    tl.fromTo("#ec-os", { opacity: 0, x: -18 }, { opacity: 1, x: 0, duration: 0.6, ease: "expo.out" }, 1.3);
+    tl.fromTo("#ec-cta", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.25, ease: "power4.out" }, 1.85);
+    tl.fromTo("#ec-made", { opacity: 0 }, { opacity: 1, duration: 0.4, ease: "power2.out" }, 2.3);
+    window.__timelines["endcard"] = tl;
+  </script>
+</template>

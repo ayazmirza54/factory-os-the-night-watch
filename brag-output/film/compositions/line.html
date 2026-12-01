@@ -1,0 +1,55 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; background: #0a0a0a; overflow: hidden; font-family: Geist; }
+    #ln-paper { position: absolute; inset: 0; background: #ffffff; z-index: 1; }
+    #ln-seven { z-index: 2; position: absolute; left: 150px; top: 360px; font: 700 210px/0.95 Geist; letter-spacing: -0.05em; color: #0b0b0c; }
+    #ln-seven span, #ln-cap1 span, #ln-cap2 span { display: inline-block; }
+    #ln-shot { z-index: 3; position: absolute; inset: 0; clip-path: inset(0px 0px 0px 0px round 0px); }
+    .ln-cam { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; transform-origin: 0 0; }
+    .ln-cam img { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+    #ln-cap1, #ln-cap2 { z-index: 4; position: absolute; left: 386px; top: 800px; font: 700 84px/1.0 Geist; letter-spacing: -0.04em; color: #f4f4f5; }
+    #ln-cap2 b { color: #ffb21a; font-weight: 700; }
+    #ln-cursor { z-index: 5; position: absolute; left: 0; top: 0; width: 46px; height: 66px; transform-origin: 0 0;
+      filter: drop-shadow(0 6px 14px rgba(0,0,0,.45)); }
+  </style>
+  <div id="root" data-composition-id="line" data-width="1920" data-height="1080" data-motion-blur="on">
+    <div id="ln-shot" class="clip" data-start="0" data-duration="7.2" data-layout-allow-overflow>
+      <div id="ln-camA" class="ln-cam"><img id="ln-wait" src="assets/ui/line-drafting-waiting.png" alt="" /><img id="ln-sent" src="assets/ui/line-drafting-sent.png" alt="" /></div>
+    </div>
+    <div id="ln-paper" class="clip" data-start="0" data-duration="1.8"></div>
+    <div id="ln-seven" class="clip" data-start="0" data-duration="1.8"><span>Seven</span> <span>stations.</span></div>
+    <div id="ln-cap1" class="clip" data-start="0" data-duration="5.3"><span>A</span> <span>person</span> <span>at</span> <span>every</span> <span>gate.</span></div>
+    <div id="ln-cap2" class="clip" data-start="0" data-duration="7.2"><span>AI</span> <span>drafts.</span> <span><b>You</b></span> <span><b>stamp.</b></span></div>
+    <img id="ln-cursor" class="clip" src="assets/ui/cursor.svg" alt="" data-start="0" data-duration="5.2" data-layout-ignore />
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const cam = (s, cx, cy) => ({ scale: s, x: 960 - s * cx, y: 540 - s * cy });
+    const A = cam(1.15, 990, 650), B = cam(1.9, 654, 737);
+    gsap.set("#ln-camA", A);
+    gsap.set("#ln-sent", { opacity: 0, y: -36 }); // the approved item sits 36 px lower on that page: line it up
+    // paper world: the claim in type
+    tl.fromTo("#ln-seven span", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.15, stagger: 0.08, ease: "power4.out" }, 0.1);
+    // the real floor rises in over the page (whip up)
+    tl.fromTo("#ln-shot", { y: 1080 }, { y: 0, duration: 0.42, ease: "power3.out" }, 1.38);
+    tl.to("#ln-seven", { opacity: 0, filter: "blur(8px)", duration: 0.2, ease: "power3.in" }, 1.3);
+    // punch into the Drafting bay: the AI's draft waits at the gate for a person
+    tl.to("#ln-camA", { ...B, duration: 0.8, ease: "power2.inOut" }, 2.8);
+    tl.to("#ln-shot", { clipPath: "inset(329px 386px 329px 386px round 20px)", duration: 0.8, ease: "power2.inOut" }, 2.8);
+    tl.fromTo("#ln-cap1 span", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.15, stagger: 0.07, ease: "power4.out" }, 3.05);
+    // the cursor comes in and stamps it: Approve -> Sent
+    tl.fromTo("#ln-cursor", { x: 1980, y: 1150, scale: 1 }, { x: 527, y: 700, duration: 0.8, ease: "expo.out" }, 3.4);
+    tl.to("#ln-cursor", { scale: 0.86, duration: 0.07, ease: "power2.in" }, 4.33);
+    tl.to("#ln-cursor", { scale: 1, duration: 0.12, ease: "power2.out" }, 4.4);
+    tl.to("#ln-sent", { opacity: 1, duration: 0.1, ease: "none" }, 4.43);
+    tl.to("#ln-wait", { opacity: 0, duration: 0.1, ease: "none" }, 4.45);
+    tl.to("#ln-cursor", { opacity: 0, x: 600, y: 760, duration: 0.3, ease: "power3.in" }, 4.85);
+    tl.to("#ln-cap1", { opacity: 0, filter: "blur(8px)", duration: 0.2, ease: "power3.in" }, 5.1);
+    // pull back to the line: the work moved on
+    tl.to("#ln-camA", { ...A, duration: 0.8, ease: "power2.inOut" }, 5.3);
+    tl.to("#ln-sent", { y: 0, duration: 0.8, ease: "power2.inOut" }, 5.3);
+    tl.to("#ln-shot", { clipPath: "inset(0px 0px 300px 0px round 0px)", duration: 0.8, ease: "power2.inOut" }, 5.3);
+    tl.fromTo("#ln-cap2 span", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.15, stagger: 0.07, ease: "power4.out" }, 5.5);
+    window.__timelines["line"] = tl;
+  </script>
+</template>

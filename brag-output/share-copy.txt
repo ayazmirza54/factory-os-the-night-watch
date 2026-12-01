@@ -1,0 +1,3 @@
+03:07. A pipeline fails. Night Watch has already read all 658 lines, quotes the one that matters, and asks before it acts. Then run the whole factory by voice: "What needs me?" … "Confirm approve." Done.
+
+Try it: https://factory-os-night-watch.vercel.app

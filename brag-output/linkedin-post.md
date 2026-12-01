@@ -1,0 +1,32 @@
+03:07.
+CDR_DAILY_LOAD failed.
+You're on call.
+
+If you've ever owned a data pipeline, you know this moment. Phone buzzing, eyes half open, 658 lines of logs, and the one line that matters is line 653.
+
+So I built Night Watch, the night shift for a Factory OS.
+
+It started as an explainer video I made: an "office assembly line" where AI does the work and a person stamps every gate. Then I turned the video into a working product, one station at a time.
+
+How the build went:
+
+🌙 Night 1: an incident pipeline. Gemini reads the failure, quotes the evidence word for word, and a deterministic gate decides the risk. Safe fixes run on their own, and everything else waits for a human.
+
+🏭 Then the Office Line. Seven stations (inbox, drafting, minutes, numbers, code, tests, Night Watch), each with its own approval gate and a pointer showing where every work order is.
+
+💥 Then production pushed back. Incidents got stuck in triage and the Control Room crashed. Gemini calls timed out at 3 a.m. load. The fix wasn't a bigger timeout. It was a lower thinking level, a 20-second cap on each attempt and a retry. Then I re-ran the eval on production.
+
+🎙️ Then the hero feature: Autopilot. You can run the whole factory by voice. "What needs me?" "Approve it. Confirm approve." Approvals need your own confirm phrase, checked on the server, and every action is written to a hash-chained audit log.
+
+💬 Finally, FactoryChat: paste a real error, and it redacts secrets, opens an incident, triages it and suggests a fix, 24x7.
+
+37 incidents across AWS, Redshift, Ab Initio and IAM. 94 tests. 11 PRs.
+Even the launch film below is code: HTML rendered to video, cut to its own 100 BPM score.
+
+The lesson: AI that acts needs a gate, and the gate shouldn't be AI.
+
+Try it 👉 https://factory-os-night-watch.vercel.app
+
+Made by Ayaz × Claude × Gemini × Codex with ✨ and ⚡
+
+#AI #DataEngineering #Gemini #ClaudeCode #BuildInPublic #DevOps

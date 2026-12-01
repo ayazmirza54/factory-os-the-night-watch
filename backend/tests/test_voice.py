@@ -241,3 +241,12 @@ def test_autopilot_bad_inputs_are_errors_not_crashes(nw):
     assert "error" in voice.run_tool(nw, s, "decide_incident", {"incident_id": "NW-9999", "choice": "approve"}, "confirm rerun")
     assert "error" in voice.run_tool(nw, s, "get_line_item", {"item_id": "OL-9999"}, "")
     assert len(voice.run_tool(nw, s, "list_inputs", {"station": "nightwatch"}, "")["inputs"]) == 36
+
+
+def test_autopilot_page_tools_run_only_in_the_browser(nw):
+    # WebMCP page tools are declared to the model but executed by the page; the server never runs them.
+    names = {f.name for f in voice.live_config("autopilot", {}).tools[0].function_declarations}
+    assert voice.BROWSER_ONLY <= names
+    s = open_session(nw, None, mode="autopilot")
+    for name in voice.BROWSER_ONLY:
+        assert "runs in the browser" in voice.run_tool(nw, s, name, {"name": "decide_incident"}, "confirm rerun")["error"]

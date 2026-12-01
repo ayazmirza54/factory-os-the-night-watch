@@ -113,6 +113,21 @@ One voice session that operates the whole Factory OS. It's mounted in the root l
 
 Without the phrase the approval is refused and logged as `approval_refused`. Every action is in the audit chain as `human:voice`.
 
+**WebMCP: every page is a toolbox.** Each page registers what it can do as [WebMCP](https://github.com/webmachinelearning/webmcp)
+tools on `document.modelContext` (native where the browser has it, the `@w3c/webmcp-polyfill` elsewhere; see
+`lib/webmcp.js`). Autopilot discovers them with `getTools()` whenever it opens a page and runs them with `executeTool()`,
+so it gains new skills page by page. Any browser agent that speaks WebMCP can use the same tools.
+
+| Page | WebMCP tools |
+|---|---|
+| every page | `read_screen` (see what's on screen), `highlight` (point at an id or station), `open_page`, `set_language` |
+| Control Room | `list_incidents`, `list_demo_failures`, `fire_demo_failure` |
+| Office Line | `show_station`, `where_is_everything` |
+| FactoryChat | `report_incident` (open, triage and get a fix for a real error), `list_reported_incidents` |
+| Metrics | `read_metrics` |
+
+No page tool can approve anything. Approvals stay on the server, behind the confirm phrase above.
+
 ## 4. Notifications and schedule
 
 - **Web Push** (`push.py`): sent to the engineer's phone for YELLOW incidents (VAPID keys from env). A failed push never blocks the gate.
