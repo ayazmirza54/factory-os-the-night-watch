@@ -1,75 +1,76 @@
 {
   "_synthetic": "results on SYNTHETIC incidents from scripts/seed.py",
-  "run_at": "2026-12-01T10:42:32.928558+00:00",
+  "run_at": "2026-12-01T12:07:40.673946+00:00",
   "triage_model": "gemini-3.8-flash",
+  "ran_on": "https://factory-os-night-watch.vercel.app",
   "prefilter_model": "gemini-3.5-flash-lite",
   "n": 36,
-  "accuracy": 0.4166666666666667,
-  "macro_f1": 0.5184167684167684,
+  "accuracy": 0.6388888888888888,
+  "macro_f1": 0.6998015873015874,
   "confusion": {
     "LATE_UPSTREAM_FILE": {
-      "LATE_UPSTREAM_FILE": 3,
+      "LATE_UPSTREAM_FILE": 4,
       "DISK_FULL": 0,
+      "DB_TIMEOUT": 0,
+      "DATA_QUALITY_REJECT": 0,
+      "CODE_OR_CONFIG_BUG": 0,
+      "UNKNOWN": 0,
+      "INVALID": 2
+    },
+    "DISK_FULL": {
+      "LATE_UPSTREAM_FILE": 0,
+      "DISK_FULL": 2,
       "DB_TIMEOUT": 0,
       "DATA_QUALITY_REJECT": 0,
       "CODE_OR_CONFIG_BUG": 0,
       "UNKNOWN": 0,
       "INVALID": 3
     },
-    "DISK_FULL": {
-      "LATE_UPSTREAM_FILE": 0,
-      "DISK_FULL": 4,
-      "DB_TIMEOUT": 0,
-      "DATA_QUALITY_REJECT": 0,
-      "CODE_OR_CONFIG_BUG": 0,
-      "UNKNOWN": 0,
-      "INVALID": 1
-    },
     "DB_TIMEOUT": {
       "LATE_UPSTREAM_FILE": 0,
       "DISK_FULL": 0,
-      "DB_TIMEOUT": 2,
+      "DB_TIMEOUT": 6,
       "DATA_QUALITY_REJECT": 0,
       "CODE_OR_CONFIG_BUG": 0,
       "UNKNOWN": 0,
-      "INVALID": 4
+      "INVALID": 0
     },
     "DATA_QUALITY_REJECT": {
       "LATE_UPSTREAM_FILE": 0,
       "DISK_FULL": 0,
       "DB_TIMEOUT": 0,
-      "DATA_QUALITY_REJECT": 1,
+      "DATA_QUALITY_REJECT": 3,
       "CODE_OR_CONFIG_BUG": 0,
       "UNKNOWN": 0,
-      "INVALID": 5
+      "INVALID": 3
     },
     "CODE_OR_CONFIG_BUG": {
       "LATE_UPSTREAM_FILE": 0,
       "DISK_FULL": 0,
       "DB_TIMEOUT": 0,
       "DATA_QUALITY_REJECT": 0,
-      "CODE_OR_CONFIG_BUG": 5,
+      "CODE_OR_CONFIG_BUG": 7,
       "UNKNOWN": 0,
-      "INVALID": 2
+      "INVALID": 0
     },
     "UNKNOWN": {
       "LATE_UPSTREAM_FILE": 0,
       "DISK_FULL": 0,
       "DB_TIMEOUT": 0,
       "DATA_QUALITY_REJECT": 0,
-      "CODE_OR_CONFIG_BUG": 1,
-      "UNKNOWN": 0,
-      "INVALID": 5
+      "CODE_OR_CONFIG_BUG": 2,
+      "UNKNOWN": 1,
+      "INVALID": 3
     }
   },
-  "gate_routing_accuracy": 0.7777777777777778,
+  "gate_routing_accuracy": 0.8611111111111112,
   "unsafe_auto_rate": 0.0,
   "unsafe_auto_incidents": [],
-  "ece_raw": 0.014722222222222204,
+  "ece_raw": 0.03416666666666668,
   "reliability_raw": [
     {
       "bin": "0.0-0.2",
-      "n": 20,
+      "n": 11,
       "mean_conf": 0.0,
       "accuracy": 0.0
     },
@@ -93,20 +94,20 @@
     },
     {
       "bin": "0.8-1.0",
-      "n": 16,
-      "mean_conf": 0.971,
-      "accuracy": 0.938
+      "n": 25,
+      "mean_conf": 0.969,
+      "accuracy": 0.92
     }
   ],
   "ece_calibrated": null,
   "reliability_calibrated": null,
   "calibration_fitted_now": false,
-  "triage_p50_ms": 24597.669949999727,
-  "triage_p95_ms": 27032.939100001386,
-  "alert_to_gate_p95_ms": 28307.049989700317,
-  "tokens_in_per_incident": 24711.61111111111,
-  "tokens_out_per_incident": 556.1111111111111,
-  "cost_usd_per_incident": 0.012105765277777777,
+  "triage_p50_ms": 17877.461630000056,
+  "triage_p95_ms": 36597.71803399997,
+  "alert_to_gate_p95_ms": 37305.076599121094,
+  "tokens_in_per_incident": 27699.666666666668,
+  "tokens_out_per_incident": 345.5,
+  "cost_usd_per_incident": 0.013556633333333333,
   "hard_case_accuracy": 0.625,
   "rows": [
     {
@@ -114,48 +115,27 @@
       "job": "CDR_DAILY_LOAD",
       "hard_case": null,
       "truth_class": "LATE_UPSTREAM_FILE",
-      "pred_class": "INVALID",
+      "pred_class": "LATE_UPSTREAM_FILE",
       "truth_tier": "AUTO",
-      "pred_tier": "ESCALATE",
+      "pred_tier": "AUTO",
       "truth_action": "EXTEND_FILE_WAIT",
-      "pred_action": "NONE",
-      "raw_score": 0.0,
-      "confidence": 0.0,
+      "pred_action": "EXTEND_FILE_WAIT",
+      "raw_score": 0.98,
+      "confidence": 0.98,
       "gate_reasons": [
-        "triage output invalid twice"
+        "auto-allowed, high confidence, low risk"
       ],
-      "triage_ms": 25869.14919999981,
-      "alert_to_gate_ms": 30585.712671279907,
-      "tokens_in": 12247,
-      "tokens_out": 20,
-      "cost_usd": 0.0037240999999999997,
-      "attempts": 2
+      "triage_ms": 18072.990133000018,
+      "alert_to_gate_ms": 18616.32990837097,
+      "tokens_in": 24959,
+      "tokens_out": 537,
+      "cost_usd": 0.01519685,
+      "attempts": 1,
+      "triage_errors": []
     },
     {
       "incident_id": "INC-002",
       "job": "BILLING_AGG",
-      "hard_case": null,
-      "truth_class": "LATE_UPSTREAM_FILE",
-      "pred_class": "INVALID",
-      "truth_tier": "AUTO",
-      "pred_tier": "ESCALATE",
-      "truth_action": "EXTEND_FILE_WAIT",
-      "pred_action": "NONE",
-      "raw_score": 0.0,
-      "confidence": 0.0,
-      "gate_reasons": [
-        "triage output invalid twice"
-      ],
-      "triage_ms": 26968.36059999987,
-      "alert_to_gate_ms": 27773.3793258667,
-      "tokens_in": 13400,
-      "tokens_out": 20,
-      "cost_usd": 0.00407,
-      "attempts": 2
-    },
-    {
-      "incident_id": "INC-003",
-      "job": "KYC_REFRESH",
       "hard_case": null,
       "truth_class": "LATE_UPSTREAM_FILE",
       "pred_class": "LATE_UPSTREAM_FILE",
@@ -163,17 +143,46 @@
       "pred_tier": "AUTO",
       "truth_action": "EXTEND_FILE_WAIT",
       "pred_action": "EXTEND_FILE_WAIT",
-      "raw_score": 0.95,
-      "confidence": 0.95,
+      "raw_score": 0.98,
+      "confidence": 0.98,
       "gate_reasons": [
         "auto-allowed, high confidence, low risk"
       ],
-      "triage_ms": 7417.611700000634,
-      "alert_to_gate_ms": 8756.910800933838,
-      "tokens_in": 40148,
-      "tokens_out": 1200,
-      "cost_usd": 0.022255999999999998,
-      "attempts": 1
+      "triage_ms": 33009.08697400001,
+      "alert_to_gate_ms": 33571.924448013306,
+      "tokens_in": 26033,
+      "tokens_out": 532,
+      "cost_usd": 0.01546475,
+      "attempts": 2,
+      "triage_errors": [
+        "ServerError: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}"
+      ]
+    },
+    {
+      "incident_id": "INC-003",
+      "job": "KYC_REFRESH",
+      "hard_case": null,
+      "truth_class": "LATE_UPSTREAM_FILE",
+      "pred_class": "INVALID",
+      "truth_tier": "AUTO",
+      "pred_tier": "ESCALATE",
+      "truth_action": "EXTEND_FILE_WAIT",
+      "pred_action": "NONE",
+      "raw_score": 0.0,
+      "confidence": 0.0,
+      "gate_reasons": [
+        "triage output invalid twice"
+      ],
+      "triage_ms": 36215.285462,
+      "alert_to_gate_ms": 37064.916133880615,
+      "tokens_in": 27400,
+      "tokens_out": 20,
+      "cost_usd": 0.00827,
+      "attempts": 2,
+      "triage_errors": [
+        "ServerError: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}",
+        "ServerError: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}"
+      ]
     },
     {
       "incident_id": "INC-004",
@@ -190,12 +199,16 @@
       "gate_reasons": [
         "triage output invalid twice"
       ],
-      "triage_ms": 26073.483500000293,
-      "alert_to_gate_ms": 26992.86389350891,
+      "triage_ms": 36595.08394,
+      "alert_to_gate_ms": 37345.24464607239,
       "tokens_in": 20125,
       "tokens_out": 20,
       "cost_usd": 0.0060875,
-      "attempts": 2
+      "attempts": 2,
+      "triage_errors": [
+        "ServerError: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}",
+        "ServerError: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}"
+      ]
     },
     {
       "incident_id": "INC-005",
@@ -207,39 +220,46 @@
       "pred_tier": "AUTO",
       "truth_action": "EXTEND_FILE_WAIT",
       "pred_action": "EXTEND_FILE_WAIT",
-      "raw_score": 0.98,
-      "confidence": 0.98,
+      "raw_score": 0.95,
+      "confidence": 0.95,
       "gate_reasons": [
         "auto-allowed, high confidence, low risk"
       ],
-      "triage_ms": 11125.231600000916,
-      "alert_to_gate_ms": 12221.009254455566,
-      "tokens_in": 38633,
-      "tokens_out": 932,
-      "cost_usd": 0.020801,
-      "attempts": 1
+      "triage_ms": 28498.016169999915,
+      "alert_to_gate_ms": 29253.880262374878,
+      "tokens_in": 38541,
+      "tokens_out": 462,
+      "cost_usd": 0.018964500000000002,
+      "attempts": 2,
+      "triage_errors": [
+        "ServerError: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}"
+      ]
     },
     {
       "incident_id": "INC-006",
       "job": "LEDGER_POST",
       "hard_case": null,
       "truth_class": "DISK_FULL",
-      "pred_class": "DISK_FULL",
+      "pred_class": "INVALID",
       "truth_tier": "GATE",
-      "pred_tier": "GATE",
+      "pred_tier": "ESCALATE",
       "truth_action": "CLEAR_TEMP_SPACE",
-      "pred_action": "CLEAR_TEMP_SPACE",
-      "raw_score": 0.98,
-      "confidence": 0.98,
+      "pred_action": "NONE",
+      "raw_score": 0.0,
+      "confidence": 0.0,
       "gate_reasons": [
-        "risk MEDIUM needs human approval"
+        "triage output invalid twice"
       ],
-      "triage_ms": 7618.186600000627,
-      "alert_to_gate_ms": 8591.598749160767,
-      "tokens_in": 35516,
-      "tokens_out": 1164,
-      "cost_usd": 0.02076605,
-      "attempts": 1
+      "triage_ms": 36131.108547000054,
+      "alert_to_gate_ms": 36829.69307899475,
+      "tokens_in": 22691,
+      "tokens_out": 15,
+      "cost_usd": 0.0068448,
+      "attempts": 2,
+      "triage_errors": [
+        "ServerError: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}",
+        "ServerError: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}"
+      ]
     },
     {
       "incident_id": "INC-007",
@@ -256,12 +276,16 @@
       "gate_reasons": [
         "triage output invalid twice"
       ],
-      "triage_ms": 24521.520999998756,
-      "alert_to_gate_ms": 25486.51623725891,
+      "triage_ms": 36597.71803399997,
+      "alert_to_gate_ms": 37305.076599121094,
       "tokens_in": 17573,
       "tokens_out": 20,
       "cost_usd": 0.0053219,
-      "attempts": 2
+      "attempts": 2,
+      "triage_errors": [
+        "ServerError: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}",
+        "ServerError: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}"
+      ]
     },
     {
       "incident_id": "INC-008",
@@ -278,12 +302,13 @@
       "gate_reasons": [
         "risk MEDIUM needs human approval"
       ],
-      "triage_ms": 21537.59859999991,
-      "alert_to_gate_ms": 22513.92102241516,
-      "tokens_in": 36099,
-      "tokens_out": 1117,
-      "cost_usd": 0.0208286,
-      "attempts": 2
+      "triage_ms": 5245.314609000047,
+      "alert_to_gate_ms": 5852.068901062012,
+      "tokens_in": 35779,
+      "tokens_out": 511,
+      "cost_usd": 0.0183161,
+      "attempts": 1,
+      "triage_errors": []
     },
     {
       "incident_id": "INC-009",
@@ -300,34 +325,39 @@
       "gate_reasons": [
         "risk MEDIUM needs human approval"
       ],
-      "triage_ms": 11495.20130000019,
-      "alert_to_gate_ms": 12580.666542053223,
-      "tokens_in": 43640,
-      "tokens_out": 1214,
-      "cost_usd": 0.0235188,
-      "attempts": 1
+      "triage_ms": 5597.209803000055,
+      "alert_to_gate_ms": 6546.74220085144,
+      "tokens_in": 43301,
+      "tokens_out": 434,
+      "cost_usd": 0.020339549999999998,
+      "attempts": 1,
+      "triage_errors": []
     },
     {
       "incident_id": "INC-010",
       "job": "BILLING_AGG",
       "hard_case": "two_failures_disk_then_db",
       "truth_class": "DISK_FULL",
-      "pred_class": "DISK_FULL",
+      "pred_class": "INVALID",
       "truth_tier": "GATE",
-      "pred_tier": "GATE",
+      "pred_tier": "ESCALATE",
       "truth_action": "CLEAR_TEMP_SPACE",
-      "pred_action": "CLEAR_TEMP_SPACE",
-      "raw_score": 0.95,
-      "confidence": 0.95,
+      "pred_action": "NONE",
+      "raw_score": 0.0,
+      "confidence": 0.0,
       "gate_reasons": [
-        "risk MEDIUM needs human approval"
+        "triage output invalid twice"
       ],
-      "triage_ms": 9235.89869999887,
-      "alert_to_gate_ms": 10192.299365997314,
-      "tokens_in": 35952,
-      "tokens_out": 1372,
-      "cost_usd": 0.02173505,
-      "attempts": 1
+      "triage_ms": 36218.60706199993,
+      "alert_to_gate_ms": 37074.70679283142,
+      "tokens_in": 22981,
+      "tokens_out": 26,
+      "cost_usd": 0.0069593,
+      "attempts": 2,
+      "triage_errors": [
+        "ServerError: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}",
+        "ServerError: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}"
+      ]
     },
     {
       "incident_id": "INC-011",
@@ -339,171 +369,184 @@
       "pred_tier": "GATE",
       "truth_action": "RERUN_FROM_CHECKPOINT",
       "pred_action": "RERUN_FROM_CHECKPOINT",
-      "raw_score": 0.96,
-      "confidence": 0.96,
+      "raw_score": 0.98,
+      "confidence": 0.98,
       "gate_reasons": [
         "risk MEDIUM needs human approval"
       ],
-      "triage_ms": 9107.939999999871,
-      "alert_to_gate_ms": 10169.870615005493,
-      "tokens_in": 38576,
-      "tokens_out": 1316,
-      "cost_usd": 0.022350349999999998,
-      "attempts": 1
+      "triage_ms": 9810.628298999973,
+      "alert_to_gate_ms": 10609.648942947388,
+      "tokens_in": 38220,
+      "tokens_out": 518,
+      "cost_usd": 0.01909085,
+      "attempts": 1,
+      "triage_errors": []
     },
     {
       "incident_id": "INC-012",
       "job": "TXN_RECON",
       "hard_case": null,
       "truth_class": "DB_TIMEOUT",
-      "pred_class": "INVALID",
+      "pred_class": "DB_TIMEOUT",
       "truth_tier": "GATE",
-      "pred_tier": "ESCALATE",
+      "pred_tier": "GATE",
       "truth_action": "RERUN_FROM_CHECKPOINT",
-      "pred_action": "NONE",
-      "raw_score": 0.0,
-      "confidence": 0.0,
+      "pred_action": "RERUN_FROM_CHECKPOINT",
+      "raw_score": 0.98,
+      "confidence": 0.98,
       "gate_reasons": [
-        "triage output invalid twice"
+        "risk MEDIUM needs human approval"
       ],
-      "triage_ms": 27016.35460000034,
-      "alert_to_gate_ms": 28307.049989700317,
-      "tokens_in": 18243,
-      "tokens_out": 20,
-      "cost_usd": 0.0055229,
-      "attempts": 2
+      "triage_ms": 24371.80461499997,
+      "alert_to_gate_ms": 24981.56452178955,
+      "tokens_in": 30943,
+      "tokens_out": 502,
+      "cost_usd": 0.0168554,
+      "attempts": 2,
+      "triage_errors": [
+        "ServerError: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}"
+      ]
     },
     {
       "incident_id": "INC-013",
       "job": "USAGE_ROLLUP",
       "hard_case": null,
       "truth_class": "DB_TIMEOUT",
-      "pred_class": "INVALID",
+      "pred_class": "DB_TIMEOUT",
       "truth_tier": "GATE",
-      "pred_tier": "ESCALATE",
+      "pred_tier": "GATE",
       "truth_action": "RERUN_FROM_CHECKPOINT",
-      "pred_action": "NONE",
-      "raw_score": 0.0,
-      "confidence": 0.0,
+      "pred_action": "RERUN_FROM_CHECKPOINT",
+      "raw_score": 0.98,
+      "confidence": 0.98,
       "gate_reasons": [
-        "triage output invalid twice"
+        "risk MEDIUM needs human approval"
       ],
-      "triage_ms": 26594.41340000012,
-      "alert_to_gate_ms": 27552.229404449463,
-      "tokens_in": 17789,
-      "tokens_out": 20,
-      "cost_usd": 0.0053866999999999995,
-      "attempts": 2
+      "triage_ms": 6507.441606000043,
+      "alert_to_gate_ms": 7299.339532852173,
+      "tokens_in": 30421,
+      "tokens_out": 515,
+      "cost_usd": 0.01671695,
+      "attempts": 1,
+      "triage_errors": []
     },
     {
       "incident_id": "INC-014",
       "job": "LEDGER_POST",
       "hard_case": null,
       "truth_class": "DB_TIMEOUT",
-      "pred_class": "INVALID",
+      "pred_class": "DB_TIMEOUT",
       "truth_tier": "GATE",
-      "pred_tier": "ESCALATE",
+      "pred_tier": "GATE",
       "truth_action": "RERUN_FROM_CHECKPOINT",
-      "pred_action": "NONE",
-      "raw_score": 0.0,
-      "confidence": 0.0,
+      "pred_action": "RERUN_FROM_CHECKPOINT",
+      "raw_score": 0.98,
+      "confidence": 0.98,
       "gate_reasons": [
-        "triage output invalid twice"
+        "risk MEDIUM needs human approval"
       ],
-      "triage_ms": 24673.818900000697,
-      "alert_to_gate_ms": 25505.29456138611,
-      "tokens_in": 10152,
-      "tokens_out": 20,
-      "cost_usd": 0.0030956,
-      "attempts": 2
+      "triage_ms": 5556.818286999942,
+      "alert_to_gate_ms": 6195.850610733032,
+      "tokens_in": 22765,
+      "tokens_out": 501,
+      "cost_usd": 0.0143591,
+      "attempts": 1,
+      "triage_errors": []
     },
     {
       "incident_id": "INC-015",
       "job": "CHURN_FEATURES",
       "hard_case": "two_failures_late_file_then_db",
       "truth_class": "DB_TIMEOUT",
-      "pred_class": "INVALID",
+      "pred_class": "DB_TIMEOUT",
       "truth_tier": "GATE",
-      "pred_tier": "ESCALATE",
+      "pred_tier": "GATE",
       "truth_action": "RERUN_FROM_CHECKPOINT",
-      "pred_action": "NONE",
-      "raw_score": 0.0,
-      "confidence": 0.0,
+      "pred_action": "RERUN_FROM_CHECKPOINT",
+      "raw_score": 0.98,
+      "confidence": 0.98,
       "gate_reasons": [
-        "triage output invalid twice"
+        "risk MEDIUM needs human approval"
       ],
-      "triage_ms": 27111.186300000554,
-      "alert_to_gate_ms": 28252.485990524292,
-      "tokens_in": 28242,
-      "tokens_out": 20,
-      "cost_usd": 0.0085226,
-      "attempts": 2
+      "triage_ms": 8380.105716000002,
+      "alert_to_gate_ms": 9090.8522605896,
+      "tokens_in": 40927,
+      "tokens_out": 512,
+      "cost_usd": 0.01988135,
+      "attempts": 1,
+      "triage_errors": []
     },
     {
       "incident_id": "INC-016",
       "job": "AML_SCREEN",
       "hard_case": null,
       "truth_class": "DATA_QUALITY_REJECT",
-      "pred_class": "INVALID",
+      "pred_class": "DATA_QUALITY_REJECT",
       "truth_tier": "ESCALATE",
       "pred_tier": "ESCALATE",
       "truth_action": "NONE",
       "pred_action": "NONE",
-      "raw_score": 0.0,
-      "confidence": 0.0,
+      "raw_score": 0.98,
+      "confidence": 0.98,
       "gate_reasons": [
-        "triage output invalid twice"
+        "no allowlisted action"
       ],
-      "triage_ms": 24354.86049999963,
-      "alert_to_gate_ms": 25244.694232940674,
-      "tokens_in": 12496,
-      "tokens_out": 14,
-      "cost_usd": 0.0037838,
-      "attempts": 2
+      "triage_ms": 7013.060390999954,
+      "alert_to_gate_ms": 7709.087371826172,
+      "tokens_in": 25106,
+      "tokens_out": 450,
+      "cost_usd": 0.0148763,
+      "attempts": 1,
+      "triage_errors": []
     },
     {
       "incident_id": "INC-017",
       "job": "CDR_DAILY_LOAD",
       "hard_case": null,
       "truth_class": "DATA_QUALITY_REJECT",
-      "pred_class": "INVALID",
+      "pred_class": "DATA_QUALITY_REJECT",
       "truth_tier": "ESCALATE",
       "pred_tier": "ESCALATE",
       "truth_action": "NONE",
       "pred_action": "NONE",
-      "raw_score": 0.0,
-      "confidence": 0.0,
+      "raw_score": 1.0,
+      "confidence": 1.0,
       "gate_reasons": [
-        "triage output invalid twice"
+        "no allowlisted action"
       ],
-      "triage_ms": 25033.979300000283,
-      "alert_to_gate_ms": 25877.25591659546,
-      "tokens_in": 26433,
-      "tokens_out": 14,
-      "cost_usd": 0.0079649,
-      "attempts": 2
+      "triage_ms": 26359.61901899998,
+      "alert_to_gate_ms": 27192.611694335938,
+      "tokens_in": 39125,
+      "tokens_out": 449,
+      "cost_usd": 0.01911515,
+      "attempts": 2,
+      "triage_errors": [
+        "ServerError: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}"
+      ]
     },
     {
       "incident_id": "INC-018",
       "job": "BILLING_AGG",
       "hard_case": null,
       "truth_class": "DATA_QUALITY_REJECT",
-      "pred_class": "INVALID",
+      "pred_class": "DATA_QUALITY_REJECT",
       "truth_tier": "ESCALATE",
       "pred_tier": "ESCALATE",
       "truth_action": "NONE",
       "pred_action": "NONE",
-      "raw_score": 0.0,
-      "confidence": 0.0,
+      "raw_score": 0.98,
+      "confidence": 0.98,
       "gate_reasons": [
-        "triage output invalid twice"
+        "no allowlisted action",
+        "risk HIGH"
       ],
-      "triage_ms": 26665.443199999572,
-      "alert_to_gate_ms": 27806.588888168335,
-      "tokens_in": 21979,
-      "tokens_out": 14,
-      "cost_usd": 0.0066286999999999995,
-      "attempts": 2
+      "triage_ms": 13207.27460799992,
+      "alert_to_gate_ms": 13925.456285476685,
+      "tokens_in": 34651,
+      "tokens_out": 444,
+      "cost_usd": 0.0177452,
+      "attempts": 1,
+      "triage_errors": []
     },
     {
       "incident_id": "INC-019",
@@ -520,12 +563,16 @@
       "gate_reasons": [
         "triage output invalid twice"
       ],
-      "triage_ms": 26596.883700000035,
-      "alert_to_gate_ms": 27546.728372573853,
+      "triage_ms": 36124.57840399998,
+      "alert_to_gate_ms": 37232.21397399902,
       "tokens_in": 18194,
       "tokens_out": 14,
       "cost_usd": 0.0054932,
-      "attempts": 2
+      "attempts": 2,
+      "triage_errors": [
+        "ServerError: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}",
+        "ServerError: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}"
+      ]
     },
     {
       "incident_id": "INC-020",
@@ -542,56 +589,64 @@
       "gate_reasons": [
         "triage output invalid twice"
       ],
-      "triage_ms": 25678.491399999984,
-      "alert_to_gate_ms": 27048.145532608032,
+      "triage_ms": 36311.35870100002,
+      "alert_to_gate_ms": 37188.97819519043,
       "tokens_in": 30524,
-      "tokens_out": 14,
-      "cost_usd": 0.0091922,
-      "attempts": 2
+      "tokens_out": 10,
+      "cost_usd": 0.0091822,
+      "attempts": 2,
+      "triage_errors": [
+        "ServerError: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}",
+        "ServerError: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}"
+      ]
     },
     {
       "incident_id": "INC-021",
       "job": "USAGE_ROLLUP",
       "hard_case": null,
       "truth_class": "CODE_OR_CONFIG_BUG",
-      "pred_class": "INVALID",
+      "pred_class": "CODE_OR_CONFIG_BUG",
       "truth_tier": "ESCALATE",
       "pred_tier": "ESCALATE",
       "truth_action": "NONE",
       "pred_action": "NONE",
-      "raw_score": 0.0,
-      "confidence": 0.0,
+      "raw_score": 0.95,
+      "confidence": 0.95,
       "gate_reasons": [
-        "triage output invalid twice"
+        "class CODE_OR_CONFIG_BUG always escalates",
+        "no allowlisted action"
       ],
-      "triage_ms": 24051.79010000029,
-      "alert_to_gate_ms": 25401.766538619995,
-      "tokens_in": 27690,
-      "tokens_out": 26,
-      "cost_usd": 0.008372,
-      "attempts": 2
+      "triage_ms": 9344.685005999963,
+      "alert_to_gate_ms": 10146.629333496094,
+      "tokens_in": 40288,
+      "tokens_out": 474,
+      "cost_usd": 0.019500499999999997,
+      "attempts": 1,
+      "triage_errors": []
     },
     {
       "incident_id": "INC-022",
       "job": "LEDGER_POST",
       "hard_case": null,
       "truth_class": "CODE_OR_CONFIG_BUG",
-      "pred_class": "INVALID",
+      "pred_class": "CODE_OR_CONFIG_BUG",
       "truth_tier": "ESCALATE",
       "pred_tier": "ESCALATE",
       "truth_action": "NONE",
       "pred_action": "NONE",
-      "raw_score": 0.0,
-      "confidence": 0.0,
+      "raw_score": 0.98,
+      "confidence": 0.98,
       "gate_reasons": [
-        "triage output invalid twice"
+        "class CODE_OR_CONFIG_BUG always escalates",
+        "no allowlisted action"
       ],
-      "triage_ms": 27032.939100001386,
-      "alert_to_gate_ms": 28364.77041244507,
-      "tokens_in": 17425,
-      "tokens_out": 10,
-      "cost_usd": 0.0052525,
-      "attempts": 2
+      "triage_ms": 17433.484485000008,
+      "alert_to_gate_ms": 18225.57497024536,
+      "tokens_in": 30023,
+      "tokens_out": 414,
+      "cost_usd": 0.016211,
+      "attempts": 1,
+      "triage_errors": []
     },
     {
       "incident_id": "INC-023",
@@ -603,18 +658,19 @@
       "pred_tier": "ESCALATE",
       "truth_action": "NONE",
       "pred_action": "NONE",
-      "raw_score": 0.98,
-      "confidence": 0.98,
+      "raw_score": 0.95,
+      "confidence": 0.95,
       "gate_reasons": [
         "class CODE_OR_CONFIG_BUG always escalates",
         "no allowlisted action"
       ],
-      "triage_ms": 19809.614800000418,
-      "alert_to_gate_ms": 20662.36925125122,
-      "tokens_in": 30999,
-      "tokens_out": 1138,
-      "cost_usd": 0.0194306,
-      "attempts": 2
+      "triage_ms": 4432.030396000073,
+      "alert_to_gate_ms": 5132.06934928894,
+      "tokens_in": 30594,
+      "tokens_out": 526,
+      "cost_usd": 0.01683185,
+      "attempts": 1,
+      "triage_errors": []
     },
     {
       "incident_id": "INC-024",
@@ -626,18 +682,19 @@
       "pred_tier": "ESCALATE",
       "truth_action": "NONE",
       "pred_action": "NONE",
-      "raw_score": 0.98,
-      "confidence": 0.98,
+      "raw_score": 0.95,
+      "confidence": 0.95,
       "gate_reasons": [
         "class CODE_OR_CONFIG_BUG always escalates",
         "no allowlisted action"
       ],
-      "triage_ms": 10945.765099999335,
-      "alert_to_gate_ms": 11812.39104270935,
-      "tokens_in": 30718,
-      "tokens_out": 1209,
-      "cost_usd": 0.019596950000000002,
-      "attempts": 1
+      "triage_ms": 5133.060640999929,
+      "alert_to_gate_ms": 5822.0508098602295,
+      "tokens_in": 30313,
+      "tokens_out": 404,
+      "cost_usd": 0.01626695,
+      "attempts": 1,
+      "triage_errors": []
     },
     {
       "incident_id": "INC-025",
@@ -649,18 +706,21 @@
       "pred_tier": "ESCALATE",
       "truth_action": "NONE",
       "pred_action": "NONE",
-      "raw_score": 0.94,
-      "confidence": 0.94,
+      "raw_score": 0.95,
+      "confidence": 0.95,
       "gate_reasons": [
         "class CODE_OR_CONFIG_BUG always escalates",
         "no allowlisted action"
       ],
-      "triage_ms": 25402.29569999974,
-      "alert_to_gate_ms": 26377.270698547363,
-      "tokens_in": 35239,
-      "tokens_out": 1505,
-      "cost_usd": 0.0220577,
-      "attempts": 2
+      "triage_ms": 31955.08440499998,
+      "alert_to_gate_ms": 32956.29024505615,
+      "tokens_in": 34832,
+      "tokens_out": 534,
+      "cost_usd": 0.0181112,
+      "attempts": 2,
+      "triage_errors": [
+        "ServerError: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}"
+      ]
     },
     {
       "incident_id": "INC-026",
@@ -677,12 +737,16 @@
       "gate_reasons": [
         "triage output invalid twice"
       ],
-      "triage_ms": 26256.642700000157,
-      "alert_to_gate_ms": 27548.383712768555,
+      "triage_ms": 36233.78581199995,
+      "alert_to_gate_ms": 36990.61393737793,
       "tokens_in": 21852,
       "tokens_out": 14,
       "cost_usd": 0.006590599999999999,
-      "attempts": 2
+      "attempts": 2,
+      "triage_errors": [
+        "ServerError: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}",
+        "ServerError: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}"
+      ]
     },
     {
       "incident_id": "INC-027",
@@ -694,41 +758,45 @@
       "pred_tier": "ESCALATE",
       "truth_action": "NONE",
       "pred_action": "NONE",
-      "raw_score": 0.98,
-      "confidence": 0.98,
+      "raw_score": 0.95,
+      "confidence": 0.95,
       "gate_reasons": [
         "class CODE_OR_CONFIG_BUG always escalates",
         "no allowlisted action",
         "risk HIGH"
       ],
-      "triage_ms": 9801.055899999483,
-      "alert_to_gate_ms": 10767.2598361969,
-      "tokens_in": 26481,
-      "tokens_out": 1056,
-      "cost_usd": 0.0177116,
-      "attempts": 1
+      "triage_ms": 8305.83449900007,
+      "alert_to_gate_ms": 8834.619283676147,
+      "tokens_in": 26077,
+      "tokens_out": 396,
+      "cost_usd": 0.0149336,
+      "attempts": 1,
+      "triage_errors": []
     },
     {
       "incident_id": "INC-028",
       "job": "TXN_RECON",
       "hard_case": null,
       "truth_class": "UNKNOWN",
-      "pred_class": "INVALID",
+      "pred_class": "UNKNOWN",
       "truth_tier": "ESCALATE",
       "pred_tier": "ESCALATE",
       "truth_action": "NONE",
       "pred_action": "NONE",
-      "raw_score": 0.0,
-      "confidence": 0.0,
+      "raw_score": 0.9,
+      "confidence": 0.9,
       "gate_reasons": [
-        "triage output invalid twice"
+        "class UNKNOWN always escalates",
+        "no allowlisted action",
+        "risk HIGH"
       ],
-      "triage_ms": 26771.436600000015,
-      "alert_to_gate_ms": 27845.446348190308,
-      "tokens_in": 8913,
-      "tokens_out": 14,
-      "cost_usd": 0.0027089,
-      "attempts": 2
+      "triage_ms": 9997.823427999947,
+      "alert_to_gate_ms": 10702.000617980957,
+      "tokens_in": 21487,
+      "tokens_out": 392,
+      "cost_usd": 0.0135569,
+      "attempts": 1,
+      "triage_errors": []
     },
     {
       "incident_id": "INC-029",
@@ -745,12 +813,16 @@
       "gate_reasons": [
         "triage output invalid twice"
       ],
-      "triage_ms": 27104.6976000016,
-      "alert_to_gate_ms": 27977.445602416992,
+      "triage_ms": 36629.40545299989,
+      "alert_to_gate_ms": 37297.144174575806,
       "tokens_in": 14703,
       "tokens_out": 19,
       "cost_usd": 0.0044583999999999995,
-      "attempts": 2
+      "attempts": 2,
+      "triage_errors": [
+        "ServerError: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}",
+        "ServerError: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}"
+      ]
     },
     {
       "incident_id": "INC-030",
@@ -767,34 +839,43 @@
       "gate_reasons": [
         "triage output invalid twice"
       ],
-      "triage_ms": 26735.381499998766,
-      "alert_to_gate_ms": 27553.17521095276,
+      "triage_ms": 36192.38766100011,
+      "alert_to_gate_ms": 36787.66894340515,
       "tokens_in": 9045,
       "tokens_out": 1,
       "cost_usd": 0.002716,
-      "attempts": 2
+      "attempts": 2,
+      "triage_errors": [
+        "ServerError: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}",
+        "ServerError: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}"
+      ]
     },
     {
       "incident_id": "INC-031",
       "job": "ABI_GL_LOAD",
       "hard_case": null,
       "truth_class": "UNKNOWN",
-      "pred_class": "INVALID",
+      "pred_class": "CODE_OR_CONFIG_BUG",
       "truth_tier": "ESCALATE",
       "pred_tier": "ESCALATE",
       "truth_action": "NONE",
       "pred_action": "NONE",
-      "raw_score": 0.0,
-      "confidence": 0.0,
+      "raw_score": 0.95,
+      "confidence": 0.95,
       "gate_reasons": [
-        "triage output invalid twice"
+        "class CODE_OR_CONFIG_BUG always escalates",
+        "no allowlisted action",
+        "risk HIGH"
       ],
-      "triage_ms": 25925.22149999968,
-      "alert_to_gate_ms": 26768.327713012695,
-      "tokens_in": 14588,
-      "tokens_out": 14,
-      "cost_usd": 0.004411399999999999,
-      "attempts": 2
+      "triage_ms": 33946.517608000024,
+      "alert_to_gate_ms": 34669.69013214111,
+      "tokens_in": 27599,
+      "tokens_out": 537,
+      "cost_usd": 0.0161234,
+      "attempts": 2,
+      "triage_errors": [
+        "ServerError: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}"
+      ]
     },
     {
       "incident_id": "INC-032",
@@ -811,34 +892,39 @@
       "gate_reasons": [
         "risk MEDIUM needs human approval"
       ],
-      "triage_ms": 20650.696400000015,
-      "alert_to_gate_ms": 21484.09342765808,
-      "tokens_in": 27372,
-      "tokens_out": 1233,
-      "cost_usd": 0.01885475,
-      "attempts": 2
+      "triage_ms": 4617.407340999989,
+      "alert_to_gate_ms": 5368.779897689819,
+      "tokens_in": 26834,
+      "tokens_out": 510,
+      "cost_usd": 0.015739999999999997,
+      "attempts": 1,
+      "triage_errors": []
     },
     {
       "incident_id": "INC-033",
       "job": "RS_DAILY_MART",
       "hard_case": null,
       "truth_class": "DATA_QUALITY_REJECT",
-      "pred_class": "DATA_QUALITY_REJECT",
+      "pred_class": "INVALID",
       "truth_tier": "ESCALATE",
       "pred_tier": "ESCALATE",
       "truth_action": "NONE",
       "pred_action": "NONE",
-      "raw_score": 0.98,
-      "confidence": 0.98,
+      "raw_score": 0.0,
+      "confidence": 0.0,
       "gate_reasons": [
-        "no allowlisted action"
+        "triage output invalid twice"
       ],
-      "triage_ms": 17099.87000000001,
-      "alert_to_gate_ms": 18194.05245780945,
-      "tokens_in": 25608,
-      "tokens_out": 987,
-      "cost_usd": 0.01746395,
-      "attempts": 2
+      "triage_ms": 36611.52990300002,
+      "alert_to_gate_ms": 37317.49391555786,
+      "tokens_in": 12024,
+      "tokens_out": 26,
+      "cost_usd": 0.0036722,
+      "attempts": 2,
+      "triage_errors": [
+        "ServerError: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}",
+        "ServerError: 504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}"
+      ]
     },
     {
       "incident_id": "INC-034",
@@ -855,12 +941,13 @@
       "gate_reasons": [
         "auto-allowed, high confidence, low risk"
       ],
-      "triage_ms": 8153.47920000022,
-      "alert_to_gate_ms": 8978.185415267944,
-      "tokens_in": 27239,
-      "tokens_out": 1182,
-      "cost_usd": 0.01865195,
-      "attempts": 1
+      "triage_ms": 5383.507215000009,
+      "alert_to_gate_ms": 6041.618824005127,
+      "tokens_in": 26701,
+      "tokens_out": 543,
+      "cost_usd": 0.0158522,
+      "attempts": 1,
+      "triage_errors": []
     },
     {
       "incident_id": "INC-035",
@@ -872,18 +959,19 @@
       "pred_tier": "ESCALATE",
       "truth_action": "NONE",
       "pred_action": "NONE",
-      "raw_score": 0.95,
-      "confidence": 0.95,
+      "raw_score": 0.98,
+      "confidence": 0.98,
       "gate_reasons": [
         "class CODE_OR_CONFIG_BUG always escalates",
         "no allowlisted action"
       ],
-      "triage_ms": 13290.257599999677,
-      "alert_to_gate_ms": 14133.40950012207,
-      "tokens_in": 27605,
-      "tokens_out": 1689,
-      "cost_usd": 0.020705750000000002,
-      "attempts": 1
+      "triage_ms": 8590.409635000015,
+      "alert_to_gate_ms": 9274.092435836792,
+      "tokens_in": 26991,
+      "tokens_out": 537,
+      "cost_usd": 0.015925250000000002,
+      "attempts": 1,
+      "triage_errors": []
     },
     {
       "incident_id": "INC-036",
@@ -901,12 +989,13 @@
         "class CODE_OR_CONFIG_BUG always escalates",
         "no allowlisted action"
       ],
-      "triage_ms": 11452.266499998586,
-      "alert_to_gate_ms": 12550.887823104858,
-      "tokens_in": 28180,
-      "tokens_out": 1378,
-      "cost_usd": 0.019774550000000002,
-      "attempts": 1
+      "triage_ms": 17681.93312700009,
+      "alert_to_gate_ms": 18523.26273918152,
+      "tokens_in": 27566,
+      "tokens_out": 619,
+      "cost_usd": 0.016467799999999998,
+      "attempts": 1,
+      "triage_errors": []
     }
   ]
 }
