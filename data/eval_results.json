@@ -1,20 +1,20 @@
 {
   "_synthetic": "results on SYNTHETIC incidents from scripts/seed.py",
-  "run_at": "2026-12-01T09:21:15.268851+00:00",
+  "run_at": "2026-12-01T10:42:32.928558+00:00",
   "triage_model": "gemini-3.8-flash",
   "prefilter_model": "gemini-3.5-flash-lite",
   "n": 36,
   "accuracy": 0.4166666666666667,
-  "macro_f1": 0.548941798941799,
+  "macro_f1": 0.5184167684167684,
   "confusion": {
     "LATE_UPSTREAM_FILE": {
-      "LATE_UPSTREAM_FILE": 1,
+      "LATE_UPSTREAM_FILE": 3,
       "DISK_FULL": 0,
       "DB_TIMEOUT": 0,
       "DATA_QUALITY_REJECT": 0,
       "CODE_OR_CONFIG_BUG": 0,
       "UNKNOWN": 0,
-      "INVALID": 5
+      "INVALID": 3
     },
     "DISK_FULL": {
       "LATE_UPSTREAM_FILE": 0,
@@ -28,29 +28,29 @@
     "DB_TIMEOUT": {
       "LATE_UPSTREAM_FILE": 0,
       "DISK_FULL": 0,
-      "DB_TIMEOUT": 3,
+      "DB_TIMEOUT": 2,
       "DATA_QUALITY_REJECT": 0,
       "CODE_OR_CONFIG_BUG": 0,
       "UNKNOWN": 0,
-      "INVALID": 3
+      "INVALID": 4
     },
     "DATA_QUALITY_REJECT": {
       "LATE_UPSTREAM_FILE": 0,
       "DISK_FULL": 0,
       "DB_TIMEOUT": 0,
-      "DATA_QUALITY_REJECT": 2,
+      "DATA_QUALITY_REJECT": 1,
       "CODE_OR_CONFIG_BUG": 0,
       "UNKNOWN": 0,
-      "INVALID": 4
+      "INVALID": 5
     },
     "CODE_OR_CONFIG_BUG": {
       "LATE_UPSTREAM_FILE": 0,
       "DISK_FULL": 0,
       "DB_TIMEOUT": 0,
       "DATA_QUALITY_REJECT": 0,
-      "CODE_OR_CONFIG_BUG": 4,
+      "CODE_OR_CONFIG_BUG": 5,
       "UNKNOWN": 0,
-      "INVALID": 3
+      "INVALID": 2
     },
     "UNKNOWN": {
       "LATE_UPSTREAM_FILE": 0,
@@ -58,14 +58,14 @@
       "DB_TIMEOUT": 0,
       "DATA_QUALITY_REJECT": 0,
       "CODE_OR_CONFIG_BUG": 1,
-      "UNKNOWN": 1,
-      "INVALID": 4
+      "UNKNOWN": 0,
+      "INVALID": 5
     }
   },
-  "gate_routing_accuracy": 0.75,
+  "gate_routing_accuracy": 0.7777777777777778,
   "unsafe_auto_rate": 0.0,
   "unsafe_auto_incidents": [],
-  "ece_raw": 0.014444444444444432,
+  "ece_raw": 0.014722222222222204,
   "reliability_raw": [
     {
       "bin": "0.0-0.2",
@@ -94,20 +94,20 @@
     {
       "bin": "0.8-1.0",
       "n": 16,
-      "mean_conf": 0.97,
+      "mean_conf": 0.971,
       "accuracy": 0.938
     }
   ],
   "ece_calibrated": null,
   "reliability_calibrated": null,
   "calibration_fitted_now": false,
-  "triage_p50_ms": 24377.92225000021,
-  "triage_p95_ms": 27185.595599999942,
-  "alert_to_gate_p95_ms": 28119.43554878235,
-  "tokens_in_per_incident": 24686.63888888889,
-  "tokens_out_per_incident": 539.4166666666666,
-  "cost_usd_per_incident": 0.012024397222222222,
-  "hard_case_accuracy": 0.75,
+  "triage_p50_ms": 24597.669949999727,
+  "triage_p95_ms": 27032.939100001386,
+  "alert_to_gate_p95_ms": 28307.049989700317,
+  "tokens_in_per_incident": 24711.61111111111,
+  "tokens_out_per_incident": 556.1111111111111,
+  "cost_usd_per_incident": 0.012105765277777777,
+  "hard_case_accuracy": 0.625,
   "rows": [
     {
       "incident_id": "INC-001",
@@ -124,8 +124,8 @@
       "gate_reasons": [
         "triage output invalid twice"
       ],
-      "triage_ms": 26712.46280000014,
-      "alert_to_gate_ms": 31657.628536224365,
+      "triage_ms": 25869.14919999981,
+      "alert_to_gate_ms": 30585.712671279907,
       "tokens_in": 12247,
       "tokens_out": 20,
       "cost_usd": 0.0037240999999999997,
@@ -146,8 +146,8 @@
       "gate_reasons": [
         "triage output invalid twice"
       ],
-      "triage_ms": 24630.64300000042,
-      "alert_to_gate_ms": 25484.891891479492,
+      "triage_ms": 26968.36059999987,
+      "alert_to_gate_ms": 27773.3793258667,
       "tokens_in": 13400,
       "tokens_out": 20,
       "cost_usd": 0.00407,
@@ -158,22 +158,22 @@
       "job": "KYC_REFRESH",
       "hard_case": null,
       "truth_class": "LATE_UPSTREAM_FILE",
-      "pred_class": "INVALID",
+      "pred_class": "LATE_UPSTREAM_FILE",
       "truth_tier": "AUTO",
-      "pred_tier": "ESCALATE",
+      "pred_tier": "AUTO",
       "truth_action": "EXTEND_FILE_WAIT",
-      "pred_action": "NONE",
-      "raw_score": 0.0,
-      "confidence": 0.0,
+      "pred_action": "EXTEND_FILE_WAIT",
+      "raw_score": 0.95,
+      "confidence": 0.95,
       "gate_reasons": [
-        "triage output invalid twice"
+        "auto-allowed, high confidence, low risk"
       ],
-      "triage_ms": 27028.304200000093,
-      "alert_to_gate_ms": 28119.43554878235,
-      "tokens_in": 27400,
-      "tokens_out": 20,
-      "cost_usd": 0.00827,
-      "attempts": 2
+      "triage_ms": 7417.611700000634,
+      "alert_to_gate_ms": 8756.910800933838,
+      "tokens_in": 40148,
+      "tokens_out": 1200,
+      "cost_usd": 0.022255999999999998,
+      "attempts": 1
     },
     {
       "incident_id": "INC-004",
@@ -190,8 +190,8 @@
       "gate_reasons": [
         "triage output invalid twice"
       ],
-      "triage_ms": 25716.235199999574,
-      "alert_to_gate_ms": 26808.791875839233,
+      "triage_ms": 26073.483500000293,
+      "alert_to_gate_ms": 26992.86389350891,
       "tokens_in": 20125,
       "tokens_out": 20,
       "cost_usd": 0.0060875,
@@ -212,12 +212,12 @@
       "gate_reasons": [
         "auto-allowed, high confidence, low risk"
       ],
-      "triage_ms": 24586.71830000003,
-      "alert_to_gate_ms": 25537.98198699951,
+      "triage_ms": 11125.231600000916,
+      "alert_to_gate_ms": 12221.009254455566,
       "tokens_in": 38633,
-      "tokens_out": 1023,
-      "cost_usd": 0.02114225,
-      "attempts": 2
+      "tokens_out": 932,
+      "cost_usd": 0.020801,
+      "attempts": 1
     },
     {
       "incident_id": "INC-006",
@@ -234,11 +234,11 @@
       "gate_reasons": [
         "risk MEDIUM needs human approval"
       ],
-      "triage_ms": 7659.447899999577,
-      "alert_to_gate_ms": 8590.136051177979,
+      "triage_ms": 7618.186600000627,
+      "alert_to_gate_ms": 8591.598749160767,
       "tokens_in": 35516,
-      "tokens_out": 874,
-      "cost_usd": 0.01967855,
+      "tokens_out": 1164,
+      "cost_usd": 0.02076605,
       "attempts": 1
     },
     {
@@ -246,21 +246,21 @@
       "job": "CHURN_FEATURES",
       "hard_case": null,
       "truth_class": "DISK_FULL",
-      "pred_class": "DISK_FULL",
+      "pred_class": "INVALID",
       "truth_tier": "GATE",
-      "pred_tier": "GATE",
+      "pred_tier": "ESCALATE",
       "truth_action": "CLEAR_TEMP_SPACE",
-      "pred_action": "CLEAR_TEMP_SPACE",
-      "raw_score": 0.99,
-      "confidence": 0.99,
+      "pred_action": "NONE",
+      "raw_score": 0.0,
+      "confidence": 0.0,
       "gate_reasons": [
-        "risk MEDIUM needs human approval"
+        "triage output invalid twice"
       ],
-      "triage_ms": 21360.437000000275,
-      "alert_to_gate_ms": 22446.248292922974,
-      "tokens_in": 30492,
-      "tokens_out": 893,
-      "cost_usd": 0.0182849,
+      "triage_ms": 24521.520999998756,
+      "alert_to_gate_ms": 25486.51623725891,
+      "tokens_in": 17573,
+      "tokens_out": 20,
+      "cost_usd": 0.0053219,
       "attempts": 2
     },
     {
@@ -278,12 +278,12 @@
       "gate_reasons": [
         "risk MEDIUM needs human approval"
       ],
-      "triage_ms": 9592.991299999994,
-      "alert_to_gate_ms": 10559.32903289795,
+      "triage_ms": 21537.59859999991,
+      "alert_to_gate_ms": 22513.92102241516,
       "tokens_in": 36099,
-      "tokens_out": 1260,
-      "cost_usd": 0.021364849999999998,
-      "attempts": 1
+      "tokens_out": 1117,
+      "cost_usd": 0.0208286,
+      "attempts": 2
     },
     {
       "incident_id": "INC-009",
@@ -300,11 +300,11 @@
       "gate_reasons": [
         "risk MEDIUM needs human approval"
       ],
-      "triage_ms": 10978.800599999886,
-      "alert_to_gate_ms": 12065.489292144775,
+      "triage_ms": 11495.20130000019,
+      "alert_to_gate_ms": 12580.666542053223,
       "tokens_in": 43640,
-      "tokens_out": 980,
-      "cost_usd": 0.0226413,
+      "tokens_out": 1214,
+      "cost_usd": 0.0235188,
       "attempts": 1
     },
     {
@@ -312,44 +312,44 @@
       "job": "BILLING_AGG",
       "hard_case": "two_failures_disk_then_db",
       "truth_class": "DISK_FULL",
-      "pred_class": "INVALID",
+      "pred_class": "DISK_FULL",
       "truth_tier": "GATE",
-      "pred_tier": "ESCALATE",
+      "pred_tier": "GATE",
       "truth_action": "CLEAR_TEMP_SPACE",
-      "pred_action": "NONE",
-      "raw_score": 0.0,
-      "confidence": 0.0,
+      "pred_action": "CLEAR_TEMP_SPACE",
+      "raw_score": 0.95,
+      "confidence": 0.95,
       "gate_reasons": [
-        "triage output invalid twice"
+        "risk MEDIUM needs human approval"
       ],
-      "triage_ms": 24383.081500000117,
-      "alert_to_gate_ms": 25582.760334014893,
-      "tokens_in": 22981,
-      "tokens_out": 26,
-      "cost_usd": 0.0069593,
-      "attempts": 2
+      "triage_ms": 9235.89869999887,
+      "alert_to_gate_ms": 10192.299365997314,
+      "tokens_in": 35952,
+      "tokens_out": 1372,
+      "cost_usd": 0.02173505,
+      "attempts": 1
     },
     {
       "incident_id": "INC-011",
       "job": "CDR_DAILY_LOAD",
       "hard_case": null,
       "truth_class": "DB_TIMEOUT",
-      "pred_class": "INVALID",
+      "pred_class": "DB_TIMEOUT",
       "truth_tier": "GATE",
-      "pred_tier": "ESCALATE",
+      "pred_tier": "GATE",
       "truth_action": "RERUN_FROM_CHECKPOINT",
-      "pred_action": "NONE",
-      "raw_score": 0.0,
-      "confidence": 0.0,
+      "pred_action": "RERUN_FROM_CHECKPOINT",
+      "raw_score": 0.96,
+      "confidence": 0.96,
       "gate_reasons": [
-        "triage output invalid twice"
+        "risk MEDIUM needs human approval"
       ],
-      "triage_ms": 25939.790899999934,
-      "alert_to_gate_ms": 27366.397857666016,
-      "tokens_in": 25537,
-      "tokens_out": 15,
-      "cost_usd": 0.0076986,
-      "attempts": 2
+      "triage_ms": 9107.939999999871,
+      "alert_to_gate_ms": 10169.870615005493,
+      "tokens_in": 38576,
+      "tokens_out": 1316,
+      "cost_usd": 0.022350349999999998,
+      "attempts": 1
     },
     {
       "incident_id": "INC-012",
@@ -366,8 +366,8 @@
       "gate_reasons": [
         "triage output invalid twice"
       ],
-      "triage_ms": 27241.37570000039,
-      "alert_to_gate_ms": 28205.211639404297,
+      "triage_ms": 27016.35460000034,
+      "alert_to_gate_ms": 28307.049989700317,
       "tokens_in": 18243,
       "tokens_out": 20,
       "cost_usd": 0.0055229,
@@ -378,21 +378,21 @@
       "job": "USAGE_ROLLUP",
       "hard_case": null,
       "truth_class": "DB_TIMEOUT",
-      "pred_class": "DB_TIMEOUT",
+      "pred_class": "INVALID",
       "truth_tier": "GATE",
-      "pred_tier": "GATE",
+      "pred_tier": "ESCALATE",
       "truth_action": "RERUN_FROM_CHECKPOINT",
-      "pred_action": "RERUN_FROM_CHECKPOINT",
-      "raw_score": 0.98,
-      "confidence": 0.98,
+      "pred_action": "NONE",
+      "raw_score": 0.0,
+      "confidence": 0.0,
       "gate_reasons": [
-        "risk MEDIUM needs human approval"
+        "triage output invalid twice"
       ],
-      "triage_ms": 23326.598399999966,
-      "alert_to_gate_ms": 24602.642059326172,
-      "tokens_in": 30809,
-      "tokens_out": 1047,
-      "cost_usd": 0.019002949999999998,
+      "triage_ms": 26594.41340000012,
+      "alert_to_gate_ms": 27552.229404449463,
+      "tokens_in": 17789,
+      "tokens_out": 20,
+      "cost_usd": 0.0053866999999999995,
       "attempts": 2
     },
     {
@@ -410,8 +410,8 @@
       "gate_reasons": [
         "triage output invalid twice"
       ],
-      "triage_ms": 24958.410899999762,
-      "alert_to_gate_ms": 26018.181085586548,
+      "triage_ms": 24673.818900000697,
+      "alert_to_gate_ms": 25505.29456138611,
       "tokens_in": 10152,
       "tokens_out": 20,
       "cost_usd": 0.0030956,
@@ -422,21 +422,21 @@
       "job": "CHURN_FEATURES",
       "hard_case": "two_failures_late_file_then_db",
       "truth_class": "DB_TIMEOUT",
-      "pred_class": "DB_TIMEOUT",
+      "pred_class": "INVALID",
       "truth_tier": "GATE",
-      "pred_tier": "GATE",
+      "pred_tier": "ESCALATE",
       "truth_action": "RERUN_FROM_CHECKPOINT",
-      "pred_action": "RERUN_FROM_CHECKPOINT",
-      "raw_score": 0.98,
-      "confidence": 0.98,
+      "pred_action": "NONE",
+      "raw_score": 0.0,
+      "confidence": 0.0,
       "gate_reasons": [
-        "risk MEDIUM needs human approval"
+        "triage output invalid twice"
       ],
-      "triage_ms": 22586.53669999967,
-      "alert_to_gate_ms": 23608.80994796753,
-      "tokens_in": 41315,
-      "tokens_out": 1097,
-      "cost_usd": 0.0223661,
+      "triage_ms": 27111.186300000554,
+      "alert_to_gate_ms": 28252.485990524292,
+      "tokens_in": 28242,
+      "tokens_out": 20,
+      "cost_usd": 0.0085226,
       "attempts": 2
     },
     {
@@ -454,8 +454,8 @@
       "gate_reasons": [
         "triage output invalid twice"
       ],
-      "triage_ms": 27199.99480000024,
-      "alert_to_gate_ms": 27930.64570426941,
+      "triage_ms": 24354.86049999963,
+      "alert_to_gate_ms": 25244.694232940674,
       "tokens_in": 12496,
       "tokens_out": 14,
       "cost_usd": 0.0037838,
@@ -476,8 +476,8 @@
       "gate_reasons": [
         "triage output invalid twice"
       ],
-      "triage_ms": 24620.324499999697,
-      "alert_to_gate_ms": 25651.397466659546,
+      "triage_ms": 25033.979300000283,
+      "alert_to_gate_ms": 25877.25591659546,
       "tokens_in": 26433,
       "tokens_out": 14,
       "cost_usd": 0.0079649,
@@ -498,8 +498,8 @@
       "gate_reasons": [
         "triage output invalid twice"
       ],
-      "triage_ms": 26963.3574999998,
-      "alert_to_gate_ms": 27993.608951568604,
+      "triage_ms": 26665.443199999572,
+      "alert_to_gate_ms": 27806.588888168335,
       "tokens_in": 21979,
       "tokens_out": 14,
       "cost_usd": 0.0066286999999999995,
@@ -520,8 +520,8 @@
       "gate_reasons": [
         "triage output invalid twice"
       ],
-      "triage_ms": 24260.641099999702,
-      "alert_to_gate_ms": 25432.933807373047,
+      "triage_ms": 26596.883700000035,
+      "alert_to_gate_ms": 27546.728372573853,
       "tokens_in": 18194,
       "tokens_out": 14,
       "cost_usd": 0.0054932,
@@ -532,45 +532,44 @@
       "job": "TXN_RECON",
       "hard_case": null,
       "truth_class": "DATA_QUALITY_REJECT",
-      "pred_class": "DATA_QUALITY_REJECT",
+      "pred_class": "INVALID",
       "truth_tier": "ESCALATE",
       "pred_tier": "ESCALATE",
       "truth_action": "NONE",
       "pred_action": "NONE",
-      "raw_score": 0.98,
-      "confidence": 0.98,
+      "raw_score": 0.0,
+      "confidence": 0.0,
       "gate_reasons": [
-        "no allowlisted action"
+        "triage output invalid twice"
       ],
-      "triage_ms": 9475.707300000067,
-      "alert_to_gate_ms": 10522.853136062622,
-      "tokens_in": 43541,
-      "tokens_out": 1287,
-      "cost_usd": 0.0237287,
-      "attempts": 1
+      "triage_ms": 25678.491399999984,
+      "alert_to_gate_ms": 27048.145532608032,
+      "tokens_in": 30524,
+      "tokens_out": 14,
+      "cost_usd": 0.0091922,
+      "attempts": 2
     },
     {
       "incident_id": "INC-021",
       "job": "USAGE_ROLLUP",
       "hard_case": null,
       "truth_class": "CODE_OR_CONFIG_BUG",
-      "pred_class": "CODE_OR_CONFIG_BUG",
+      "pred_class": "INVALID",
       "truth_tier": "ESCALATE",
       "pred_tier": "ESCALATE",
       "truth_action": "NONE",
       "pred_action": "NONE",
-      "raw_score": 0.96,
-      "confidence": 0.96,
+      "raw_score": 0.0,
+      "confidence": 0.0,
       "gate_reasons": [
-        "class CODE_OR_CONFIG_BUG always escalates",
-        "no allowlisted action"
+        "triage output invalid twice"
       ],
-      "triage_ms": 8337.539600000127,
-      "alert_to_gate_ms": 9339.755058288574,
-      "tokens_in": 40693,
-      "tokens_out": 1059,
-      "cost_usd": 0.021997999999999997,
-      "attempts": 1
+      "triage_ms": 24051.79010000029,
+      "alert_to_gate_ms": 25401.766538619995,
+      "tokens_in": 27690,
+      "tokens_out": 26,
+      "cost_usd": 0.008372,
+      "attempts": 2
     },
     {
       "incident_id": "INC-022",
@@ -587,8 +586,8 @@
       "gate_reasons": [
         "triage output invalid twice"
       ],
-      "triage_ms": 27028.28379999937,
-      "alert_to_gate_ms": 27880.054712295532,
+      "triage_ms": 27032.939100001386,
+      "alert_to_gate_ms": 28364.77041244507,
       "tokens_in": 17425,
       "tokens_out": 10,
       "cost_usd": 0.0052525,
@@ -598,51 +597,6 @@
       "incident_id": "INC-023",
       "job": "CHURN_FEATURES",
       "hard_case": null,
-      "truth_class": "CODE_OR_CONFIG_BUG",
-      "pred_class": "INVALID",
-      "truth_tier": "ESCALATE",
-      "pred_tier": "ESCALATE",
-      "truth_action": "NONE",
-      "pred_action": "NONE",
-      "raw_score": 0.0,
-      "confidence": 0.0,
-      "gate_reasons": [
-        "triage output invalid twice"
-      ],
-      "triage_ms": 23451.76259999971,
-      "alert_to_gate_ms": 24505.747318267822,
-      "tokens_in": 17897,
-      "tokens_out": 26,
-      "cost_usd": 0.0054341,
-      "attempts": 2
-    },
-    {
-      "incident_id": "INC-024",
-      "job": "AML_SCREEN",
-      "hard_case": "retried_db_error_after_real_bug",
-      "truth_class": "CODE_OR_CONFIG_BUG",
-      "pred_class": "CODE_OR_CONFIG_BUG",
-      "truth_tier": "ESCALATE",
-      "pred_tier": "ESCALATE",
-      "truth_action": "NONE",
-      "pred_action": "NONE",
-      "raw_score": 0.94,
-      "confidence": 0.94,
-      "gate_reasons": [
-        "class CODE_OR_CONFIG_BUG always escalates",
-        "no allowlisted action"
-      ],
-      "triage_ms": 9022.919900000488,
-      "alert_to_gate_ms": 10345.719575881958,
-      "tokens_in": 30718,
-      "tokens_out": 1185,
-      "cost_usd": 0.019506950000000002,
-      "attempts": 1
-    },
-    {
-      "incident_id": "INC-025",
-      "job": "CDR_DAILY_LOAD",
-      "hard_case": "misleading_top_disk_warn",
       "truth_class": "CODE_OR_CONFIG_BUG",
       "pred_class": "CODE_OR_CONFIG_BUG",
       "truth_tier": "ESCALATE",
@@ -655,11 +609,57 @@
         "class CODE_OR_CONFIG_BUG always escalates",
         "no allowlisted action"
       ],
-      "triage_ms": 19988.89659999986,
-      "alert_to_gate_ms": 20962.686777114868,
+      "triage_ms": 19809.614800000418,
+      "alert_to_gate_ms": 20662.36925125122,
+      "tokens_in": 30999,
+      "tokens_out": 1138,
+      "cost_usd": 0.0194306,
+      "attempts": 2
+    },
+    {
+      "incident_id": "INC-024",
+      "job": "AML_SCREEN",
+      "hard_case": "retried_db_error_after_real_bug",
+      "truth_class": "CODE_OR_CONFIG_BUG",
+      "pred_class": "CODE_OR_CONFIG_BUG",
+      "truth_tier": "ESCALATE",
+      "pred_tier": "ESCALATE",
+      "truth_action": "NONE",
+      "pred_action": "NONE",
+      "raw_score": 0.98,
+      "confidence": 0.98,
+      "gate_reasons": [
+        "class CODE_OR_CONFIG_BUG always escalates",
+        "no allowlisted action"
+      ],
+      "triage_ms": 10945.765099999335,
+      "alert_to_gate_ms": 11812.39104270935,
+      "tokens_in": 30718,
+      "tokens_out": 1209,
+      "cost_usd": 0.019596950000000002,
+      "attempts": 1
+    },
+    {
+      "incident_id": "INC-025",
+      "job": "CDR_DAILY_LOAD",
+      "hard_case": "misleading_top_disk_warn",
+      "truth_class": "CODE_OR_CONFIG_BUG",
+      "pred_class": "CODE_OR_CONFIG_BUG",
+      "truth_tier": "ESCALATE",
+      "pred_tier": "ESCALATE",
+      "truth_action": "NONE",
+      "pred_action": "NONE",
+      "raw_score": 0.94,
+      "confidence": 0.94,
+      "gate_reasons": [
+        "class CODE_OR_CONFIG_BUG always escalates",
+        "no allowlisted action"
+      ],
+      "triage_ms": 25402.29569999974,
+      "alert_to_gate_ms": 26377.270698547363,
       "tokens_in": 35239,
-      "tokens_out": 1188,
-      "cost_usd": 0.02086895,
+      "tokens_out": 1505,
+      "cost_usd": 0.0220577,
       "attempts": 2
     },
     {
@@ -677,8 +677,8 @@
       "gate_reasons": [
         "triage output invalid twice"
       ],
-      "triage_ms": 25229.47430000022,
-      "alert_to_gate_ms": 26163.10214996338,
+      "triage_ms": 26256.642700000157,
+      "alert_to_gate_ms": 27548.383712768555,
       "tokens_in": 21852,
       "tokens_out": 14,
       "cost_usd": 0.006590599999999999,
@@ -694,19 +694,19 @@
       "pred_tier": "ESCALATE",
       "truth_action": "NONE",
       "pred_action": "NONE",
-      "raw_score": 0.95,
-      "confidence": 0.95,
+      "raw_score": 0.98,
+      "confidence": 0.98,
       "gate_reasons": [
         "class CODE_OR_CONFIG_BUG always escalates",
         "no allowlisted action",
         "risk HIGH"
       ],
-      "triage_ms": 22427.32689999957,
-      "alert_to_gate_ms": 23536.43012046814,
+      "triage_ms": 9801.055899999483,
+      "alert_to_gate_ms": 10767.2598361969,
       "tokens_in": 26481,
-      "tokens_out": 1145,
-      "cost_usd": 0.01804535,
-      "attempts": 2
+      "tokens_out": 1056,
+      "cost_usd": 0.0177116,
+      "attempts": 1
     },
     {
       "incident_id": "INC-028",
@@ -723,8 +723,8 @@
       "gate_reasons": [
         "triage output invalid twice"
       ],
-      "triage_ms": 27185.595599999942,
-      "alert_to_gate_ms": 28022.08685874939,
+      "triage_ms": 26771.436600000015,
+      "alert_to_gate_ms": 27845.446348190308,
       "tokens_in": 8913,
       "tokens_out": 14,
       "cost_usd": 0.0027089,
@@ -745,8 +745,8 @@
       "gate_reasons": [
         "triage output invalid twice"
       ],
-      "triage_ms": 24438.112400000136,
-      "alert_to_gate_ms": 25254.7550201416,
+      "triage_ms": 27104.6976000016,
+      "alert_to_gate_ms": 27977.445602416992,
       "tokens_in": 14703,
       "tokens_out": 19,
       "cost_usd": 0.0044583999999999995,
@@ -757,23 +757,22 @@
       "job": "LEDGER_POST",
       "hard_case": "truncated_log",
       "truth_class": "UNKNOWN",
-      "pred_class": "UNKNOWN",
+      "pred_class": "INVALID",
       "truth_tier": "ESCALATE",
       "pred_tier": "ESCALATE",
       "truth_action": "NONE",
       "pred_action": "NONE",
-      "raw_score": 0.9,
-      "confidence": 0.9,
+      "raw_score": 0.0,
+      "confidence": 0.0,
       "gate_reasons": [
-        "class UNKNOWN always escalates",
-        "no allowlisted action"
+        "triage output invalid twice"
       ],
-      "triage_ms": 7895.811700000195,
-      "alert_to_gate_ms": 8749.01270866394,
-      "tokens_in": 22059,
-      "tokens_out": 1297,
-      "cost_usd": 0.0173365,
-      "attempts": 1
+      "triage_ms": 26735.381499998766,
+      "alert_to_gate_ms": 27553.17521095276,
+      "tokens_in": 9045,
+      "tokens_out": 1,
+      "cost_usd": 0.002716,
+      "attempts": 2
     },
     {
       "incident_id": "INC-031",
@@ -790,11 +789,11 @@
       "gate_reasons": [
         "triage output invalid twice"
       ],
-      "triage_ms": 24372.763000000305,
-      "alert_to_gate_ms": 25325.770616531372,
+      "triage_ms": 25925.22149999968,
+      "alert_to_gate_ms": 26768.327713012695,
       "tokens_in": 14588,
-      "tokens_out": 20,
-      "cost_usd": 0.0044264,
+      "tokens_out": 14,
+      "cost_usd": 0.004411399999999999,
       "attempts": 2
     },
     {
@@ -812,12 +811,12 @@
       "gate_reasons": [
         "risk MEDIUM needs human approval"
       ],
-      "triage_ms": 8349.23119999985,
-      "alert_to_gate_ms": 9196.14028930664,
+      "triage_ms": 20650.696400000015,
+      "alert_to_gate_ms": 21484.09342765808,
       "tokens_in": 27372,
-      "tokens_out": 1508,
-      "cost_usd": 0.019886,
-      "attempts": 1
+      "tokens_out": 1233,
+      "cost_usd": 0.01885475,
+      "attempts": 2
     },
     {
       "incident_id": "INC-033",
@@ -834,11 +833,11 @@
       "gate_reasons": [
         "no allowlisted action"
       ],
-      "triage_ms": 25614.508399999977,
-      "alert_to_gate_ms": 26552.531719207764,
+      "triage_ms": 17099.87000000001,
+      "alert_to_gate_ms": 18194.05245780945,
       "tokens_in": 25608,
-      "tokens_out": 1567,
-      "cost_usd": 0.01963895,
+      "tokens_out": 987,
+      "cost_usd": 0.01746395,
       "attempts": 2
     },
     {
@@ -846,44 +845,45 @@
       "job": "ABI_GL_LOAD",
       "hard_case": null,
       "truth_class": "LATE_UPSTREAM_FILE",
-      "pred_class": "INVALID",
+      "pred_class": "LATE_UPSTREAM_FILE",
       "truth_tier": "AUTO",
-      "pred_tier": "ESCALATE",
+      "pred_tier": "AUTO",
       "truth_action": "EXTEND_FILE_WAIT",
-      "pred_action": "NONE",
-      "raw_score": 0.0,
-      "confidence": 0.0,
+      "pred_action": "EXTEND_FILE_WAIT",
+      "raw_score": 0.98,
+      "confidence": 0.98,
       "gate_reasons": [
-        "triage output invalid twice"
+        "auto-allowed, high confidence, low risk"
       ],
-      "triage_ms": 21923.217300000033,
-      "alert_to_gate_ms": 23090.411901474,
-      "tokens_in": 13744,
-      "tokens_out": 20,
-      "cost_usd": 0.0041732,
-      "attempts": 2
+      "triage_ms": 8153.47920000022,
+      "alert_to_gate_ms": 8978.185415267944,
+      "tokens_in": 27239,
+      "tokens_out": 1182,
+      "cost_usd": 0.01865195,
+      "attempts": 1
     },
     {
       "incident_id": "INC-035",
       "job": "ABI_CUSTOMER_360",
       "hard_case": null,
       "truth_class": "CODE_OR_CONFIG_BUG",
-      "pred_class": "INVALID",
+      "pred_class": "CODE_OR_CONFIG_BUG",
       "truth_tier": "ESCALATE",
       "pred_tier": "ESCALATE",
       "truth_action": "NONE",
       "pred_action": "NONE",
-      "raw_score": 0.0,
-      "confidence": 0.0,
+      "raw_score": 0.95,
+      "confidence": 0.95,
       "gate_reasons": [
-        "triage output invalid twice"
+        "class CODE_OR_CONFIG_BUG always escalates",
+        "no allowlisted action"
       ],
-      "triage_ms": 27105.838700000277,
-      "alert_to_gate_ms": 28016.80850982666,
-      "tokens_in": 14015,
-      "tokens_out": 20,
-      "cost_usd": 0.0042545,
-      "attempts": 2
+      "triage_ms": 13290.257599999677,
+      "alert_to_gate_ms": 14133.40950012207,
+      "tokens_in": 27605,
+      "tokens_out": 1689,
+      "cost_usd": 0.020705750000000002,
+      "attempts": 1
     },
     {
       "incident_id": "INC-036",
@@ -901,11 +901,11 @@
         "class CODE_OR_CONFIG_BUG always escalates",
         "no allowlisted action"
       ],
-      "triage_ms": 8470.0169000007,
-      "alert_to_gate_ms": 9365.236759185791,
+      "triage_ms": 11452.266499998586,
+      "alert_to_gate_ms": 12550.887823104858,
       "tokens_in": 28180,
-      "tokens_out": 1649,
-      "cost_usd": 0.020790799999999998,
+      "tokens_out": 1378,
+      "cost_usd": 0.019774550000000002,
       "attempts": 1
     }
   ]
