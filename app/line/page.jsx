@@ -223,6 +223,15 @@ export default function OfficeLine() {
     api("/incidents").then(setIncidents).catch(() => {});
   }, []);
   useEffect(() => {
+    const show = (e) => {
+      const st = e?.detail ?? new URLSearchParams(window.location.search).get("station");
+      if (st) setPicked(st);
+    };
+    show();
+    window.addEventListener("nw-station", show);
+    return () => window.removeEventListener("nw-station", show);
+  }, []);
+  useEffect(() => {
     refresh();
     api("/seed").then(setNwSeed).catch(() => {});
     const t = setInterval(refresh, POLL_MS);

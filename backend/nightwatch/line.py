@@ -309,7 +309,8 @@ class OfficeLine:
             return self._release(item["id"], "gate:AUTO")
         return item
 
-    def decide(self, item_id, choice, note=None):
+    def decide(self, item_id, choice, note=None, channel="button"):
+        actor = f"human:{channel}"
         with self.store.locked():
             item = self.store.get("line", item_id)
             if not item:
@@ -318,16 +319,16 @@ class OfficeLine:
                 if item["state"] not in ("GATE", "HELD"):
                     raise NotReleased(f"state {item['state']} cannot be held")
                 item["state"] = "HELD"
-                self.audit.append("line_held", item_id, {"note": note}, actor="human:button")
+                self.audit.append("line_held", item_id, {"note": note}, actor=actor)
             elif choice == "escalate":
                 if item["state"] == "DONE":
                     raise NotReleased("already released")
                 item["state"] = "HUMAN"
-                self.audit.append("line_escalated", item_id, {"note": note}, actor="human:button")
+                self.audit.append("line_escalated", item_id, {"note": note}, actor=actor)
             elif choice != "approve":
                 raise ValueError(choice)
             self.store.set("line", item_id, item)
-        return self._release(item_id, "human:button") if choice == "approve" else item
+        return self._release(item_id, actor) if choice == "approve" else item
 
     def _release(self, item_id, actor):
         """The only place a station's output takes effect. Re-checks state under the lock so nothing runs twice."""

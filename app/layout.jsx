@@ -7,6 +7,7 @@ import { DotPattern } from "@/components/ui/dot-pattern";
 import { Snow, THEME_SCRIPT } from "@/components/theme-toggle";
 import "@fontsource/cinzel/600.css";
 import { cn } from "@/lib/utils";
+import { Autopilot } from "@/components/autopilot";
 
 export const metadata = {
   title: "Night Watch",
@@ -25,7 +26,7 @@ export default function RootLayout({ children }) {
       <body className="min-h-screen bg-background font-sans text-foreground antialiased">
         <DotPattern className="fixed inset-0 -z-10 text-foreground/10 [mask-image:radial-gradient(700px_circle_at_top,white,transparent)]" />
         <Snow />
-        <TooltipProvider delayDuration={150}>{children}</TooltipProvider>
+        <TooltipProvider delayDuration={150}>{children}<Autopilot /></TooltipProvider>
         <Toaster theme="dark" position="bottom-right" />
       </body>
     </html>
