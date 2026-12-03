@@ -21,6 +21,7 @@ const NAV = [
   { href: "/gate", label: "Gate" },
   { href: "/briefing", label: "Briefing" },
   { href: "/metrics", label: "Metrics" },
+  { href: "/welcome", label: "About" },
 ];
 
 function LiveBadge() {

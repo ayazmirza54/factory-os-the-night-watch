@@ -169,3 +169,4 @@
 @media (prefers-reduced-motion: reduce) {
   .conveyor { animation: none; }
 }
+@keyframes nw-rise { from { opacity: 0; transform: translateY(14px); filter: blur(6px); } to { opacity: 1; transform: none; filter: none; } }
