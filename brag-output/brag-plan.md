@@ -6,7 +6,7 @@ can run the whole factory by voice.
 **Sets it apart:** a deterministic gate (evidence must be quoted word for word; approvals need your own confirm
 phrase), seven stations on one line, voice control of everything, and real incidents via FactoryChat.
 **Hook:** `03:07` and `CDR_DAILY_LOAD failed.`, a moment every on-call engineer knows.
-**Tone:** polished (Apple restraint, YC clarity). 50.4 s landscape, 100 BPM, every cut on a bar.
+**Tone:** polished (Apple restraint, YC clarity). 55.2 s landscape, 100 BPM, every cut on a bar.
 **Share caption:** "03:07. A pipeline fails. Night Watch has already read the 658 lines, asks before it acts, and lets
 you run the whole factory by voice."
 

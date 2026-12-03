@@ -1,5 +1,5 @@
 """The film's score and effects as one piece: 100 BPM, D major, every hit on the beat grid.
-python3 score.py out.wav [full]   teaser (index.html, 50.4 s) or the full demo (full.html, 112.8 s)
+python3 score.py out.wav [full]   teaser (index.html, 55.2 s) or the full demo (full.html, 117.6 s)
 (then loudness-normalised with ffmpeg)"""
 import sys
 import wave
@@ -8,9 +8,9 @@ import numpy as np
 
 FULL = sys.argv[2:] == ["full"]
 # scene starts (s) for the effects, and the bar the claim lands on; picture times from index.html / full.html
-AT = ({"fire": 19.2, "gate": 24.0, "line": 36.0, "forge": 43.2, "voice": 50.4, "webmcp": 57.6, "chat": 81.6} if FULL
-      else {"line": 19.2, "voice": 26.4, "webmcp": 33.6, "chat": 38.4})
-CLAIM_BAR = 44 if FULL else 18
+AT = ({"fire": 19.2, "gate": 24.0, "line": 36.0, "forge": 43.2, "voice": 50.4, "webmcp": 57.6, "chat": 81.6, "home": 105.6} if FULL
+      else {"line": 19.2, "voice": 26.4, "webmcp": 33.6, "chat": 38.4, "home": 43.2})
+CLAIM_BAR = 46 if FULL else 20
 QUIET = set(range(39, 42)) if FULL else set()  # full demo: "Why you can trust it" breathes, drums out
 SR, BPM, DUR = 48000, 100, (CLAIM_BAR + 3) * 2.4
 BEAT = 60 / BPM
@@ -170,6 +170,8 @@ for k in range(6):                             # the page's tools arrive, one pl
     add(pluck([74, 78, 81, 85, 81, 78][k], 0.07), AT["webmcp"] + 3.2 + k * BEAT / 4, pan=(k - 2.5) * 0.12)
 add(click(0.5), AT["chat"] + 1.2 + 1 / 30)     # Open incident
 add(whoosh(0.45, 0.16), AT["line"] + 1.3)      # the Office Line floor rises in over the page
+for sec in (1.2, 2.6):                          # the landing page scrolls: product tour, then the pipeline
+    add(whoosh(0.6, 0.15), AT["home"] + sec)
 if FULL:
     add(click(0.5), AT["fire"] + 1.4 + 1 / 30)     # Fire a test failure
     add(whoosh(0.4, 0.14), AT["fire"] + 2.45)      # it lands in the queue

@@ -1,0 +1,28 @@
+<template>
+  <style>
+    #home-root { position: absolute; inset: 0; background: #0a0a0a; overflow: hidden; font-family: Geist; color: #f4f4f5; }
+    #home-page { position: absolute; left: 0; top: 0; width: 1920px; height: 3240px; transform-origin: 0 0; }
+    #home-page img { width: 1920px; height: 3240px; display: block; }
+    #home-chip { position: absolute; right: 150px; top: 120px; font: 500 34px GeistMono; color: #ffb21a; padding: 14px 24px;
+      border-radius: 16px; background: rgba(255,178,26,.12); border: 1px solid rgba(255,178,26,.45); }
+  </style>
+  <div id="home-root" data-composition-id="home" data-width="1920" data-height="1080" data-motion-blur="on">
+    <!-- the live landing page (capture-home.js), scrolled like a visitor would: hero, product tour, the pipeline -->
+    <div id="home-shot" class="clip" data-start="0" data-duration="4.8" data-layout-allow-overflow>
+      <div id="home-page"><img src="assets/ui/home.png" alt="" /></div>
+    </div>
+    <div id="home-chip" class="clip" data-start="0.2" data-duration="1.0">factory-os-night-watch.vercel.app</div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    const cam = (s, cx, cy) => ({ scale: s, x: 960 - s * cx, y: 540 - s * cy }); // CSS px on the 1920x3240 page
+    tl.fromTo("#home-page", { opacity: 0, ...cam(1.04, 960, 540) }, { opacity: 1, ...cam(1, 960, 540), duration: 0.6, ease: "expo.out" }, 0);
+    tl.fromTo("#home-chip", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.18, ease: "power4.out" }, 0.25);
+    tl.to("#home-chip", { opacity: 0, filter: "blur(8px)", duration: 0.2, ease: "power3.in" }, 0.98);
+    // scroll on the beat, leaning in so the page reads at 1080p: the product tour, then the incident pipeline, where it holds
+    tl.to("#home-page", { ...cam(1.08, 960, 1830), duration: 0.9, ease: "power2.inOut" }, 1.2);
+    tl.to("#home-page", { ...cam(1.45, 960, 2650), duration: 0.9, ease: "power2.inOut" }, 2.6);
+    tl.to("#home-shot", { opacity: 0, filter: "blur(8px)", duration: 0.22, ease: "power3.in" }, 4.56);
+    window.__timelines["home"] = tl;
+  </script>
+</template>

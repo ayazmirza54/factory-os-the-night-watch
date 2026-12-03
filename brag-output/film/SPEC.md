@@ -3,7 +3,7 @@
 GOAL:    a stranger understands in one viewing: Night Watch reads failures for you, asks before it acts, and you can run
          the whole factory by voice; they want to try it at factory-os-night-watch.vercel.app
 OUTPUT:  HyperFrames, 1920 x 1080, 30 fps, YouTube landscape
-TIME:    50.4 s x 30 = 1512 frames. 100 BPM = 18 frames per beat, 72 per bar, 21 bars. Every scene boundary on a bar.
+TIME:    55.2 s x 30 = 1656 frames. 100 BPM = 18 frames per beat, 72 per bar, 23 bars (HOME, the landing page scroll, sits before the claim). Every scene boundary on a bar.
 LOOK:    worlds:
            night  #0c0c0e, warm moon light = radial #ffb21a at 9% opacity behind the hero only (the brand tile's own light)
            paper  #ffffff, ink #0b0b0c
