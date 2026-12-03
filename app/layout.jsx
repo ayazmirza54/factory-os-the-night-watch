@@ -8,6 +8,7 @@ import { Snow, THEME_SCRIPT } from "@/components/theme-toggle";
 import "@fontsource/cinzel/600.css";
 import { cn } from "@/lib/utils";
 import { Autopilot } from "@/components/autopilot";
+import { Analytics } from "@vercel/analytics/next";
 
 const SITE = process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
   : "https://factory-os-night-watch.vercel.app";
@@ -41,6 +42,7 @@ export default function RootLayout({ children }) {
           Made by Ayaz × Claude × Gemini × Codex with ✨ and ⚡
         </footer>
         <Toaster theme="dark" position="bottom-right" />
+        <Analytics />
       </body>
     </html>
   );
