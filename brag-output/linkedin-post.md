@@ -22,6 +22,16 @@ How the build went:
 
 🏠 Finally, a front door. The app had no landing page, so I gave it one. The hero says it in one line: the night shift your factory runs on. Below it, a 03:07 failure plays out live: the log is read, the evidence is quoted, the gate holds it, and a person approves it by voice. Same dark theme and spectrum colours as the app, so the landing page and the product feel like one thing.
 
+🛠️ The stack:
+• Gemini 3.8 Flash for triage, with structured output so every answer carries its evidence
+• Gemini Live API for Autopilot's voice, using short-lived tokens so no API key ever reaches the browser
+• WebMCP: every page registers its own tools, so Autopilot can see your screen and press the right buttons
+• Next.js 16, React 19, Tailwind 4 and shadcn/ui on the front end
+• FastAPI and Pydantic on the back end, Neon Postgres for incidents and the audit log
+• Web Push for gate alerts on your phone, and Vercel to host it all
+• HyperFrames for the launch film: HTML and GSAP rendered to video
+• Built with Claude Code and Codex
+
 37 incidents across AWS, Redshift, Ab Initio and IAM. 95 tests. 15 PRs.
 Even the launch film below is code: HTML rendered to video, cut to its own 100 BPM score.
 
