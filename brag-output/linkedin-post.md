@@ -18,9 +18,11 @@ How the build went:
 
 🎙️ Then the hero feature: Autopilot. You can run the whole factory by voice. "What needs me?" "Approve it. Confirm approve." Approvals need your own confirm phrase, checked on the server, and every action is written to a hash-chained audit log.
 
-💬 Finally, FactoryChat: paste a real error, and it redacts secrets, opens an incident, triages it and suggests a fix, 24x7.
+💬 Then FactoryChat: paste a real error, and it redacts secrets, opens an incident, triages it and suggests a fix, 24x7.
 
-37 incidents across AWS, Redshift, Ab Initio and IAM. 94 tests. 11 PRs.
+🏠 Finally, a front door. The app had no landing page, so I gave it one. The hero says it in one line: the night shift your factory runs on. Below it, a 03:07 failure plays out live: the log is read, the evidence is quoted, the gate holds it, and a person approves it by voice. Same dark theme and spectrum colours as the app, so the landing page and the product feel like one thing.
+
+37 incidents across AWS, Redshift, Ab Initio and IAM. 95 tests. 15 PRs.
 Even the launch film below is code: HTML rendered to video, cut to its own 100 BPM score.
 
 The lesson: AI that acts needs a gate, and the gate shouldn't be AI.
