@@ -41,4 +41,4 @@ Try it 👉 https://factory-os-night-watch.vercel.app
 
 Made by Ayaz × Claude × Gemini × Codex with ✨ and ⚡
 
-#AI #DataEngineering #Gemini #ClaudeCode #BuildInPublic #DevOps
+#AI #DataEngineering #Gemini #WebMCP #NextJS #FastAPI #ClaudeCode #BuildInPublic #DevOps
