@@ -114,7 +114,7 @@ Numbered steps, real docs as sources, and it never runs anything itself."
 **SAY (over the trust card, or face cam):** "Three rules: evidence quoted word for word, a gate that isn't AI,
 and approvals in your own words. That's how you let an AI work the night shift."
 
-**FILM 1:45.6–1:52.8** (Run the whole factory by voice → end card with the URL)
+**FILM 1:45.6–1:57.6** (the landing page: hero → product tour → incident pipeline → Run the whole factory by voice → end card with the URL)
 
 ---
 
