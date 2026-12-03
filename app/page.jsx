@@ -47,42 +47,42 @@ const rise = "motion-safe:animate-[nw-rise_.9s_cubic-bezier(.2,.7,.2,1)_both]";
 
 export default function Welcome() {
   return (
-    <div className="bg-[#f6f4ef] text-zinc-900">
+    <div>
       {/* ---------- hero: the night ---------- */}
-      <section className="relative grid min-h-svh place-items-center overflow-hidden bg-[#22346e] px-4 text-white">
-        <div aria-hidden className="absolute inset-0 bg-[radial-gradient(rgba(255,255,255,.14)_1px,transparent_1.2px)] bg-[length:7px_7px] [mask-image:radial-gradient(ellipse_at_center,transparent_20%,black_75%)]" />
-        <div aria-hidden className="absolute inset-0 bg-[radial-gradient(60%_50%_at_50%_45%,rgba(120,150,255,.25),transparent)]" />
+      <section className="relative grid min-h-svh place-items-center overflow-hidden px-4">
+        <div aria-hidden className="absolute inset-0 bg-[radial-gradient(currentColor_1px,transparent_1.2px)] bg-[length:7px_7px] text-foreground/15 [mask-image:radial-gradient(ellipse_at_center,transparent_20%,black_75%)]" />
+        <div aria-hidden className="absolute inset-0 bg-[radial-gradient(35%_30%_at_35%_45%,rgba(255,122,26,.16),transparent),radial-gradient(35%_30%_at_65%_45%,rgba(91,140,255,.18),transparent),radial-gradient(30%_25%_at_50%_60%,rgba(182,92,255,.16),transparent)]" />
         <div className="relative flex flex-col items-center text-center">
           <div className={`flex items-center gap-3 ${rise}`}>
             <LogoMark className="size-12 drop-shadow-[0_0_24px_rgba(182,92,255,.6)]" />
             <span className="text-3xl font-medium tracking-tight">Night Watch</span>
           </div>
           <h1 className={`mt-6 max-w-3xl text-5xl font-medium tracking-tight text-balance sm:text-6xl ${rise} [animation-delay:.25s]`}>
-            The night shift your factory runs on
+            The night shift your factory <span className="bg-[linear-gradient(90deg,#ff7a1a,#ff4fa3_30%,#b65cff_55%,#5b8cff_80%,#2fd6ff)] bg-clip-text text-transparent">runs on</span>
           </h1>
-          <p className={`mt-5 max-w-md text-base text-white/75 ${rise} [animation-delay:.45s]`}>
+          <p className={`mt-5 max-w-md text-base text-muted-foreground ${rise} [animation-delay:.45s]`}>
             Your pipelines. Watched by AI. Approved by your people.
           </p>
           <div className={`mt-8 flex flex-wrap justify-center gap-3 ${rise} [animation-delay:.6s]`}>
-            <Link href="/control" className="rounded-full bg-white px-5 py-2.5 text-sm font-medium text-zinc-900 transition hover:bg-white/90">Open the Control Room</Link>
-            <a href="#film" className="rounded-full px-5 py-2.5 text-sm font-medium text-white ring-1 ring-white/30 transition hover:bg-white/10">Watch the film</a>
+            <Link href="/control" className="rounded-full bg-foreground px-5 py-2.5 text-sm font-medium text-background transition hover:opacity-90">Open the Control Room</Link>
+            <a href="#film" className="rounded-full px-5 py-2.5 text-sm font-medium ring-1 ring-border transition hover:bg-muted">Watch the film</a>
           </div>
         </div>
-        <a href="#start" aria-label="Scroll down" className="absolute bottom-8 text-white/60 motion-safe:animate-bounce">
+        <a href="#start" aria-label="Scroll down" className="absolute bottom-8 text-muted-foreground motion-safe:animate-bounce">
           <svg viewBox="0 0 24 24" className="size-5" fill="none" stroke="currentColor" strokeWidth="2"><path d="m6 9 6 6 6-6" /></svg>
         </a>
       </section>
 
       {/* ---------- nav: sticks once the night is behind you ---------- */}
-      <header className="sticky top-0 z-40 border-b border-black/5 bg-[#f6f4ef]/80 backdrop-blur-xl">
+      <header className="sticky top-0 z-40 border-b bg-background/70 backdrop-blur-xl">
         <div className="mx-auto flex h-14 max-w-6xl items-center gap-6 px-4">
           <Link href="/" className="flex items-center gap-2 font-medium">
             <LogoMark className="size-7" />Night Watch
           </Link>
-          <nav className="hidden gap-5 text-sm text-zinc-500 sm:flex" aria-label="Sections">
-            {NAV.map(([h, l]) => <a key={h} href={h} className="transition hover:text-zinc-900">{l}</a>)}
+          <nav className="hidden gap-5 text-sm text-muted-foreground sm:flex" aria-label="Sections">
+            {NAV.map(([h, l]) => <a key={h} href={h} className="transition hover:text-foreground">{l}</a>)}
           </nav>
-          <Link href="/control" className="ml-auto rounded-full bg-zinc-900 px-4 py-1.5 text-sm font-medium text-white transition hover:bg-zinc-700">Open the app</Link>
+          <Link href="/control" className="ml-auto rounded-full bg-foreground px-4 py-1.5 text-sm font-medium text-background transition hover:opacity-90">Open the app</Link>
         </div>
       </header>
 
@@ -92,11 +92,11 @@ export default function Welcome() {
         </section>
 
         <section className="px-4 py-24">
-          <p className="text-center font-mono text-xs uppercase tracking-[0.2em] text-zinc-500">03:07 · while you sleep</p>
+          <p className="text-center font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground">03:07 · while you sleep</p>
           <h2 className="mx-auto mt-3 max-w-2xl text-center text-4xl font-medium tracking-tight text-balance sm:text-5xl">
             Every failure, read before you wake up
           </h2>
-          <p className="mx-auto mt-4 mb-12 max-w-xl text-center text-zinc-600">
+          <p className="mx-auto mt-4 mb-12 max-w-xl text-center text-muted-foreground">
             A job fails. Night Watch reads the logs, finds the one line that matters, scores the risk and hands the
             decision to the right person, with the evidence attached.
           </p>
@@ -105,44 +105,44 @@ export default function Welcome() {
 
         <section id="stations" className="scroll-mt-14 px-4 py-24">
           <h2 className="mx-auto max-w-2xl text-center text-4xl font-medium tracking-tight text-balance sm:text-5xl">Seven stations. One line.</h2>
-          <p className="mx-auto mt-4 max-w-xl text-center text-zinc-600">
+          <p className="mx-auto mt-4 max-w-xl text-center text-muted-foreground">
             Night Watch is station seven of an office assembly line. AI does the work at every station. A person stamps every gate.
           </p>
           <ol className="mx-auto mt-12 grid max-w-6xl gap-3 sm:grid-cols-2 lg:grid-cols-4">
             {STATIONS.map(([name, does], k) => (
-              <li key={name} className={`rounded-2xl p-5 ${k === 6 ? "bg-[#22346e] text-white" : "bg-white ring-1 ring-black/5"}`}>
-                <span className={`font-mono text-xs ${k === 6 ? "text-white/60" : "text-zinc-400"}`}>Station {k + 1}</span>
-                <h3 className="mt-2 text-lg font-medium">{name}</h3>
-                <p className={`mt-1 text-sm ${k === 6 ? "text-white/75" : "text-zinc-600"}`}>{does}</p>
+              <li key={name} className={`rounded-2xl bg-card p-5 ring-1 ${k === 6 ? "ring-[#b65cff]/50 shadow-[0_0_50px_-15px_#b65cff]" : "ring-border"}`}>
+                <span className={"font-mono text-xs text-muted-foreground"}>Station {k + 1}</span>
+                <h3 className={`mt-2 text-lg font-medium ${k === 6 ? "bg-[linear-gradient(90deg,#ff7a1a,#ff4fa3_30%,#b65cff_55%,#5b8cff_80%,#2fd6ff)] bg-clip-text text-transparent" : ""}`}>{name}</h3>
+                <p className={"mt-1 text-sm text-muted-foreground"}>{does}</p>
               </li>
             ))}
-            <li className="grid place-items-center rounded-2xl p-5 text-center ring-1 ring-dashed ring-black/15">
-              <Link href="/line" className="text-sm font-medium text-zinc-700 hover:text-zinc-900">Walk the Office Line →</Link>
+            <li className="grid place-items-center rounded-2xl p-5 text-center border border-dashed">
+              <Link href="/line" className="text-sm font-medium text-muted-foreground hover:text-foreground">Walk the Office Line →</Link>
             </li>
           </ol>
         </section>
 
         <section id="autopilot" className="scroll-mt-14 px-4 py-24">
-          <div className="mx-auto grid max-w-6xl items-center gap-12 overflow-hidden rounded-3xl bg-zinc-950 p-8 text-white sm:p-12 lg:grid-cols-2">
+          <div className="mx-auto grid max-w-6xl items-center gap-12 overflow-hidden rounded-3xl bg-card p-8 ring-1 ring-border sm:p-12 lg:grid-cols-2">
             <div>
-              <p className="font-mono text-xs uppercase tracking-[0.2em] text-white/50">Autopilot</p>
+              <p className="font-mono text-xs uppercase tracking-[0.2em] text-muted-foreground">Autopilot</p>
               <h2 className="mt-3 text-4xl font-medium tracking-tight text-balance sm:text-5xl">
                 Run the whole factory by{" "}
                 <span className="bg-[linear-gradient(90deg,#ff7a1a,#ff4fa3_30%,#b65cff_55%,#5b8cff_80%,#2fd6ff)] bg-clip-text text-transparent">voice</span>
               </h2>
-              <p className="mt-4 text-white/70">
+              <p className="mt-4 text-muted-foreground">
                 Ears and voice only. Autopilot reads your screen, moves between pages and uses each page&apos;s own tools
                 through WebMCP. In English or हिन्दी.
               </p>
               <ul className="mt-6 flex flex-wrap gap-2 font-mono text-xs">
                 {["highlight", "read_screen", "fire_demo_failure", "show_station", "report_incident", "read_metrics"].map((t) => (
-                  <li key={t} className="rounded-md bg-white/5 px-2.5 py-1 text-white/70 ring-1 ring-white/10 first:text-amber-300 first:ring-amber-300/40">{t}</li>
+                  <li key={t} className="rounded-md bg-muted/50 px-2.5 py-1 text-muted-foreground ring-1 ring-border first:text-tier-yellow first:ring-tier-yellow/40">{t}</li>
                 ))}
               </ul>
             </div>
             <ul className="space-y-2.5">
               {VOICE.map(([who, said]) => (
-                <li key={said} className={`max-w-[85%] rounded-2xl px-4 py-2.5 text-sm ${who === "you" ? "ml-auto rounded-tr-md bg-white text-zinc-900" : "rounded-tl-md bg-white/10 text-white/90"}`}>
+                <li key={said} className={`max-w-[85%] rounded-2xl px-4 py-2.5 text-sm ${who === "you" ? "ml-auto rounded-tr-md bg-foreground text-background" : "rounded-tl-md bg-muted text-foreground"}`}>
                   {said}
                 </li>
               ))}
@@ -154,10 +154,10 @@ export default function Welcome() {
           <h2 className="mx-auto max-w-2xl text-center text-4xl font-medium tracking-tight text-balance sm:text-5xl">AI that acts needs a gate. The gate shouldn&apos;t be AI.</h2>
           <div className="mx-auto mt-12 grid max-w-6xl gap-3 md:grid-cols-3">
             {RULES.map(([t, d], k) => (
-              <div key={t} className="rounded-2xl bg-white p-6 ring-1 ring-black/5">
-                <span className="font-mono text-xs text-zinc-400">Rule {k + 1}</span>
+              <div key={t} className="rounded-2xl bg-card p-6 ring-1 ring-border">
+                <span className="font-mono text-xs text-muted-foreground">Rule {k + 1}</span>
                 <h3 className="mt-2 text-lg font-medium">{t}</h3>
-                <p className="mt-1 text-sm text-zinc-600">{d}</p>
+                <p className="mt-1 text-sm text-muted-foreground">{d}</p>
               </div>
             ))}
           </div>
@@ -167,16 +167,16 @@ export default function Welcome() {
           <div className="mx-auto grid max-w-6xl items-center gap-10 lg:grid-cols-[2fr_3fr]">
             <div>
               <h2 className="text-4xl font-medium tracking-tight sm:text-5xl">Why we built Night Watch</h2>
-              <p className="mt-4 text-zinc-600">
+              <p className="mt-4 text-muted-foreground">
                 03:07. A pipeline fails. Your phone buzzes, and someone half asleep has to read 658 lines of logs to find
                 the one that matters, on line 653.
               </p>
-              <p className="mt-3 text-zinc-600">
+              <p className="mt-3 text-muted-foreground">
                 Night Watch reads it first. It quotes the evidence, lets the safe fixes run, and wakes a person only for
                 the decisions that need one.
               </p>
             </div>
-            <video controls preload="none" poster="/landing/film-poster.jpg" className="w-full rounded-2xl bg-black shadow-xl ring-1 ring-black/10">
+            <video controls preload="none" poster="/landing/film-poster.jpg" className="w-full rounded-2xl bg-black shadow-xl ring-1 ring-border">
               <source src="/landing/night-watch-film.mp4" type="video/mp4" />
             </video>
           </div>
@@ -184,32 +184,32 @@ export default function Welcome() {
 
         <section id="faq" className="scroll-mt-14 px-4 py-24">
           <h2 className="text-center text-4xl font-medium tracking-tight sm:text-5xl">Questions</h2>
-          <div className="mx-auto mt-10 max-w-3xl divide-y divide-black/10 border-y border-black/10">
+          <div className="mx-auto mt-10 max-w-3xl divide-y border-y">
             {FAQ.map(([q, a]) => (
               <details key={q} className="group py-4">
                 <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-medium">
-                  {q}<span className="text-xl text-zinc-400 transition group-open:rotate-45">+</span>
+                  {q}<span className="text-xl text-muted-foreground transition group-open:rotate-45">+</span>
                 </summary>
-                <p className="mt-2 text-zinc-600">{a}</p>
+                <p className="mt-2 text-muted-foreground">{a}</p>
               </details>
             ))}
           </div>
         </section>
 
         <section className="px-4 pb-24">
-          <div className="relative mx-auto max-w-6xl overflow-hidden rounded-3xl bg-[#22346e] px-6 py-16 text-center text-white">
-            <div aria-hidden className="absolute inset-0 bg-[radial-gradient(rgba(255,255,255,.12)_1px,transparent_1.2px)] bg-[length:7px_7px]" />
+          <div className="relative mx-auto max-w-6xl overflow-hidden rounded-3xl bg-card px-6 py-16 text-center ring-1 ring-border">
+            <div aria-hidden className="absolute inset-0 bg-[radial-gradient(35%_30%_at_35%_45%,rgba(255,122,26,.16),transparent),radial-gradient(35%_30%_at_65%_45%,rgba(91,140,255,.18),transparent),radial-gradient(30%_25%_at_50%_60%,rgba(182,92,255,.16),transparent)]" />
             <h2 className="relative text-4xl font-medium tracking-tight text-balance">Let Night Watch take the night shift</h2>
-            <Link href="/control" className="relative mt-8 inline-block rounded-full bg-white px-5 py-2.5 text-sm font-medium text-zinc-900 transition hover:bg-white/90">Open the Control Room</Link>
+            <Link href="/control" className="relative mt-8 inline-block rounded-full bg-foreground px-5 py-2.5 text-sm font-medium text-background transition hover:opacity-90">Open the Control Room</Link>
           </div>
         </section>
       </main>
 
-      <footer className="border-t border-black/10 px-4 py-8 text-sm text-zinc-500">
+      <footer className="border-t px-4 py-8 text-sm text-muted-foreground">
         <div className="mx-auto flex max-w-6xl flex-wrap items-center gap-x-6 gap-y-2">
           <span className="flex items-center gap-2"><LogoMark className="size-5" />© 2026 Night Watch</span>
           {[["/control", "Control Room"], ["/line", "Office Line"], ["/chat", "FactoryChat"], ["/metrics", "Metrics"]].map(([h, l]) => (
-            <Link key={h} href={h} className="hover:text-zinc-900">{l}</Link>
+            <Link key={h} href={h} className="hover:text-foreground">{l}</Link>
           ))}
         </div>
       </footer>
