@@ -39,7 +39,7 @@ const TOOL_LABEL = {
   decide_incident: "deciding an incident", open_page: "opening a page", search_web: "searching the web",
   read_manual: "reading a manual", list_page_tools: "looking at this page", use_page_tool: "using the page",
 };
-const PAGE_PATHS = { office_line: "/line", factory_chat: "/chat", control_room: "/", gate: "/gate", briefing: "/briefing", metrics: "/metrics" };
+const PAGE_PATHS = { office_line: "/line", factory_chat: "/chat", control_room: "/control", gate: "/gate", briefing: "/briefing", metrics: "/metrics" };
 
 // Outlines the on-screen element that best matches `text` and scrolls to it.
 function highlight(text) {
@@ -77,7 +77,7 @@ export function Autopilot() {
   const openPage = async ({ page, station, incident_id: id }) => {
     const st = STATIONS.includes(station) ? station : null;
     const inc = /^NW-\d{4}$/.test(id || "") ? id : null;
-    const path = { office_line: st ? `/line?station=${st}` : "/line", factory_chat: "/chat", control_room: "/", gate: inc ? `/gate/${inc}` : "/gate",
+    const path = { office_line: st ? `/line?station=${st}` : "/line", factory_chat: "/chat", control_room: "/control", gate: inc ? `/gate/${inc}` : "/gate",
       briefing: "/briefing", metrics: "/metrics" }[page];
     if (!path) return { error: `unknown page ${page}` };
     const moving = path.split("?")[0] !== window.location.pathname;

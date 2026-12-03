@@ -132,7 +132,7 @@ function Thread({ inc, onChange }) {
         <p className={cn("text-xs font-medium", TONE[inc.state])}>{ROUTE(inc)}</p>
         <div className="flex flex-wrap gap-2 pt-1 text-[11px]">
           <Link href="/line?station=nightwatch" className="inline-flex items-center gap-1 text-muted-foreground hover:text-foreground">On the Office Line <ArrowUpRight className="size-3" /></Link>
-          <Link href="/" className="inline-flex items-center gap-1 text-muted-foreground hover:text-foreground">In the Control Room <ArrowUpRight className="size-3" /></Link>
+          <Link href="/control" className="inline-flex items-center gap-1 text-muted-foreground hover:text-foreground">In the Control Room <ArrowUpRight className="size-3" /></Link>
         </div>
       </Bot>
 

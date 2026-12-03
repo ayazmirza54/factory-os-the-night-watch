@@ -17,11 +17,11 @@ import { cn } from "@/lib/utils";
 const NAV = [
   { href: "/line", label: "Office Line" },
   { href: "/chat", label: "FactoryChat" },
-  { href: "/", label: "Control Room" },
+  { href: "/control", label: "Control Room" },
   { href: "/gate", label: "Gate" },
   { href: "/briefing", label: "Briefing" },
   { href: "/metrics", label: "Metrics" },
-  { href: "/welcome", label: "About" },
+  { href: "/", label: "About" },
 ];
 
 function LiveBadge() {

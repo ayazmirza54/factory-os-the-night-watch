@@ -8,7 +8,7 @@ const boxes = JSON.parse(fs.readFileSync(`${OUT}/boxes.json`));
   const p = await b.newPage({ viewport: { width: 1920, height: 1080 } });
   const box = async (name, loc) => { const r = await loc.first().boundingBox({ timeout: 3000 }).catch(() => null); boxes[name] = r && Object.fromEntries(Object.entries(r).map(([k, v]) => [k, Math.round(v)])); };
   const card = (t) => p.getByText(t, { exact: true }).locator("xpath=ancestor::div[@data-slot='card'][1]");
-  await p.goto("http://localhost:3000/"); await p.waitForTimeout(2500);
+  await p.goto("http://localhost:3000/control"); await p.waitForTimeout(2500);
   await box("ct-sim", card("Simulate a failure"));
   await box("ct-fire", p.getByRole("button", { name: "Fire" }));
   await p.goto("http://localhost:3000/gate/NW-0003"); await p.waitForTimeout(2500);

@@ -40,7 +40,7 @@ const HIDE_DEV = () => {
   await shot("line-forge");
 
   await p.evaluate(() => localStorage.setItem("nw-lang", "hi"));
-  await p.goto("http://localhost:3000/"); await settle(2500);
+  await p.goto("http://localhost:3000/control"); await settle(2500);
   await top(p.locator(".nw-incident"), 160); await settle(400);
   await box("hi-card", p.locator(".nw-incident").first());
   await shot("control-hindi");

@@ -8,7 +8,7 @@ Times marked **FILM a–b** are timecodes in `brag-full.mp4` (every clip starts 
 
 ## Before you hit record
 
-- [ ] Chrome, 1920×1080, zoom 100%, bookmarks bar hidden, one tab: https://factory-os-night-watch.vercel.app
+- [ ] Chrome, 1920×1080, zoom 100%, bookmarks bar hidden, one tab: https://factory-os-night-watch.vercel.app/control
 - [ ] **Wear headphones.** Night Watch's voice comes out of your speakers otherwise and interrupts itself.
 - [ ] Allow the microphone once (click Autopilot → Start, then end it), so the permission popup isn't in the take.
 - [ ] Language selector (top right) = **English**.

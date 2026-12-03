@@ -21,7 +21,7 @@ const run = (p, name, input) => p.evaluate(async ([n, i]) => {
 (async () => {
   const b = await chromium.launch();
   const p = await b.newPage({ viewport: { width: 1920, height: 1080 }, deviceScaleFactor: 2 });
-  await p.goto("http://localhost:3000/"); await p.waitForTimeout(2500); await p.evaluate(HIDE_DEV);
+  await p.goto("http://localhost:3000/control"); await p.waitForTimeout(2500); await p.evaluate(HIDE_DEV);
   await run(p, "highlight", { text: "NW-0003" }); await p.waitForTimeout(3200);  // scroll lands, outline fully fades
   await p.evaluate(HIDE_DEV);
   await p.screenshot({ path: `${OUT}/webmcp-before.png` });                      // in view, no outline

@@ -138,7 +138,8 @@ No page tool can approve anything. Approvals stay on the server, behind the conf
 | Path | What |
 |---|---|
 | `/line` Office Line | Stations 1–7 side by side: feed inputs, see each gate's reasons, approve / hold / escalate, weekly report total |
-| `/` Control Room | Incident queue by tier, audit timeline, live triage latency, demo trigger buttons and seed picker |
+| `/` Home | Landing page: hero, product tour, live incident pipeline, stations, Autopilot, trust rules, film, FAQ |
+| `/control` Control Room | Incident queue by tier, audit timeline, live triage latency, demo trigger buttons and seed picker |
 | `/gate`, `/gate/NW-xxxx` | Mobile gate: push opt-in, voice session, Approve / Hold / Escalate buttons |
 | `/briefing` | 09:00 briefing pack + spoken briefing |
 | `/metrics` | Eval accuracy, confusion matrix, calibration, latency vs targets, manual vs Night Watch, ROI |
