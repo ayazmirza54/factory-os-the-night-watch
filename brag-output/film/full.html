@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="assets/vendor/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: Geist; src: url("assets/fonts/Geist-Regular.woff2"); font-weight: 400; }
+      @font-face { font-family: Geist; src: url("assets/fonts/Geist-Medium.woff2"); font-weight: 500; }
+      @font-face { font-family: Geist; src: url("assets/fonts/Geist-SemiBold.woff2"); font-weight: 600; }
+      @font-face { font-family: Geist; src: url("assets/fonts/Geist-Bold.woff2"); font-weight: 700; }
+      @font-face { font-family: GeistMono; src: url("assets/fonts/GeistMono-Regular.woff2"); font-weight: 400; }
+      @font-face { font-family: GeistMono; src: url("assets/fonts/GeistMono-Medium.woff2"); font-weight: 500; }
+      :root { --night: #0c0c0e; --ink: #f4f4f5; --amber: #ffb21a; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: var(--night); }
+      #root { width: 100%; height: 100%; font-family: Geist, sans-serif; }
+    </style>
+  </head>
+  <body>
+    <!-- The full demo: 100 BPM, a bar is 2.4 s, every scene starts on a bar line. The teaser is index.html. -->
+    <div id="root" data-composition-id="main" data-start="0" data-duration="112.8" data-width="1920" data-height="1080">
+      <div id="hook" data-composition-id="hook" data-composition-src="compositions/hook.html" data-start="0.0" data-duration="4.8" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="logs" data-composition-id="logs" data-composition-src="compositions/logs.html" data-start="4.8" data-duration="4.8" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="reveal" data-composition-id="reveal" data-composition-src="compositions/reveal.html" data-start="9.6" data-duration="9.6" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="fire" data-composition-id="fire" data-composition-src="compositions/fire.html" data-start="19.2" data-duration="4.8" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="gate" data-composition-id="gate" data-composition-src="compositions/gate.html" data-start="24.0" data-duration="7.2" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="audit" data-composition-id="audit" data-composition-src="compositions/audit.html" data-start="31.2" data-duration="4.8" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="line" data-composition-id="line" data-composition-src="compositions/line.html" data-start="36.0" data-duration="7.2" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="forge" data-composition-id="forge" data-composition-src="compositions/forge.html" data-start="43.2" data-duration="7.2" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="voice" data-composition-id="voice" data-composition-src="compositions/voice.html" data-start="50.4" data-duration="7.2" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="webmcp" data-composition-id="webmcp" data-composition-src="compositions/webmcp.html" data-start="57.6" data-duration="4.8" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="brief" data-composition-id="brief" data-composition-src="compositions/brief.html" data-start="62.4" data-duration="7.2" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="resol" data-composition-id="resol" data-composition-src="compositions/resol.html" data-start="69.6" data-duration="7.2" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="hindi" data-composition-id="hindi" data-composition-src="compositions/hindi.html" data-start="76.8" data-duration="4.8" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="chat" data-composition-id="chat" data-composition-src="compositions/chat.html" data-start="81.6" data-duration="4.8" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="metrics" data-composition-id="metrics" data-composition-src="compositions/metrics.html" data-start="86.4" data-duration="7.2" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="trust" data-composition-id="trust" data-composition-src="compositions/trust.html" data-start="93.6" data-duration="7.2" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="stack" data-composition-id="stack" data-composition-src="compositions/stack.html" data-start="100.8" data-duration="4.8" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="claim" data-composition-id="claim" data-composition-src="compositions/claim.html" data-start="105.6" data-duration="2.4" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <div id="endcard" data-composition-id="endcard" data-composition-src="compositions/endcard.html" data-start="108.0" data-duration="4.8" data-track-index="1" data-track-kind="graphics" data-width="1920" data-height="1080"></div>
+      <audio id="score" class="clip" src="assets/audio/score-full.wav" data-start="0" data-duration="112.8" data-track-index="5" data-volume="1"></audio>
+    </div>
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

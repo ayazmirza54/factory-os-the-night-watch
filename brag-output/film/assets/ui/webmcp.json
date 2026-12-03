@@ -1,0 +1,17 @@
+{
+ "card": {
+  "x": 336,
+  "y": 387.953125,
+  "width": 844,
+  "height": 304.5
+ },
+ "tools": [
+  "fire_demo_failure",
+  "highlight",
+  "list_demo_failures",
+  "list_incidents",
+  "open_page",
+  "read_screen",
+  "set_language"
+ ]
+}

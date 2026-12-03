@@ -1,0 +1,31 @@
+// Viewport boxes (CSS px) of the elements the full-demo scenes zoom to, at the same scroll as the captures.
+const { chromium } = require("playwright");
+const fs = require("fs");
+const OUT = process.argv[2];
+const boxes = JSON.parse(fs.readFileSync(`${OUT}/boxes.json`));
+(async () => {
+  const b = await chromium.launch();
+  const p = await b.newPage({ viewport: { width: 1920, height: 1080 } });
+  const box = async (name, loc) => { const r = await loc.first().boundingBox({ timeout: 3000 }).catch(() => null); boxes[name] = r && Object.fromEntries(Object.entries(r).map(([k, v]) => [k, Math.round(v)])); };
+  const card = (t) => p.getByText(t, { exact: true }).locator("xpath=ancestor::div[@data-slot='card'][1]");
+  await p.goto("http://localhost:3000/control"); await p.waitForTimeout(2500);
+  await box("ct-sim", card("Simulate a failure"));
+  await box("ct-fire", p.getByRole("button", { name: "Fire" }));
+  await p.goto("http://localhost:3000/gate/NW-0003"); await p.waitForTimeout(2500);
+  await box("gate-start", p.getByText("Start voice gate", { exact: true }).locator("xpath=preceding::button[1]"));
+  await box("gate-panel", p.getByText("Start voice gate").locator("xpath=ancestor::div[@data-slot='card'][1]"));
+  await p.goto("http://localhost:3000/briefing"); await p.waitForTimeout(2500);
+  await box("br-table", card("Overnight incidents"));
+  await box("br-kpis", p.getByText("Auto / fixed").locator("xpath=ancestor::div[@data-slot='card'][1]/.."));
+  await box("br-play", p.getByText("Play the 09:00 briefing").locator("xpath=ancestor::div[@data-slot='card'][1]"));
+  await p.goto("http://localhost:3000/metrics"); await p.waitForTimeout(2500);
+  await box("mt-unsafe", p.getByText(/Unsafe auto/).locator("xpath=ancestor::div[@data-slot='card'][1]"));
+  await box("mt-kpis", p.getByText(/Unsafe auto/).locator("xpath=ancestor::div[@data-slot='card'][1]/.."));
+  await p.goto("http://localhost:3000/line?station=forge"); await p.waitForTimeout(2500);
+  await p.evaluate(([y]) => window.scrollTo(0, y), [(await p.getByRole("region", { name: "Factory floor" }).evaluate((el) => el.getBoundingClientRect().top + window.scrollY)) - 40]);
+  await p.waitForTimeout(500);
+  await box("forge-floor", p.getByRole("region", { name: "Factory floor" }));
+  await box("forge-gate", p.getByText(/A change moves on only with tests/));
+  fs.writeFileSync(`${OUT}/boxes.json`, JSON.stringify(boxes, null, 2));
+  await b.close();
+})();

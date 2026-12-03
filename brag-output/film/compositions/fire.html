@@ -1,0 +1,41 @@
+<template>
+  <style>
+    #fire-root { position: absolute; inset: 0; background: #0a0a0a; overflow: hidden; font-family: Geist; color: #f4f4f5; }
+    #fire-shot { position: absolute; inset: 0; clip-path: inset(272px 0px 0px 0px round 0px); }
+    #fire-cam { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; transform-origin: 0 0; }
+    #fire-cam img { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+    #fire-title { position: absolute; left: 150px; top: 120px; font: 700 104px/1 Geist; letter-spacing: -0.045em; }
+    #fire-root .cap { position: absolute; left: 150px; top: 772px; font: 700 92px/1.05 Geist; letter-spacing: -0.045em; }
+    #fire-root span { display: inline-block; }
+    #fire-root .sp { background: linear-gradient(90deg, #ff7a1a, #ff4fa3 30%, #b65cff 55%, #5b8cff 80%, #2fd6ff);
+      -webkit-background-clip: text; background-clip: text; color: transparent; padding-bottom: 6px; }
+    #fire-root .chip { position: absolute; right: 150px; top: 138px; font: 500 34px GeistMono; color: #ffb21a; padding: 14px 24px;
+      border-radius: 16px; background: rgba(255,178,26,.12); border: 1px solid rgba(255,178,26,.45); }
+    #fire-cursor { position: absolute; left: 0; top: 0; width: 46px; height: 66px; transform-origin: 0 0; filter: drop-shadow(0 6px 14px rgba(0,0,0,.45)); }
+  </style>
+  <div id="fire-root" data-composition-id="fire" data-width="1920" data-height="1080" data-motion-blur="on">
+    <div id="fire-shot" class="clip" data-start="0" data-duration="4.8" data-layout-allow-overflow>
+      <div id="fire-cam"><img id="fire-i0" src="assets/ui/control-top.png" alt="" /><img id="fire-i1" src="assets/ui/control-queue.png" alt="" /></div>
+    </div>
+    <div id="fire-title" class="clip" data-start="0" data-duration="2.4"><span>Fire</span> <span>a</span> <span>test</span> <span>failure.</span></div>
+    <img id="fire-cursor" class="clip" src="assets/ui/cursor.svg" alt="" data-start="0" data-duration="1.9" data-layout-ignore /><div id="fire-cap" class="clip cap" data-start="2.4" data-duration="2.4"><span>It</span> <span>lands</span> <span>in</span> <span>the</span> <span>queue,</span> <span class="sp">triaged.</span></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    gsap.set("#fire-cam", {"scale": 1.35, "x": -336.0, "y": -228.5});
+    gsap.set("#fire-i1", { opacity: 0 });
+    tl.fromTo("#fire-title span", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.15, stagger: 0.07, ease: "power4.out" }, 0.08);
+    tl.fromTo("#fire-cursor", { x: 1990, y: 1120 }, { x: 1734, y: 716, duration: 0.75, ease: "expo.out" }, 0.5999999999999999);
+    tl.to("#fire-cursor", { scale: 0.86, duration: 0.07, ease: "power2.in" }, 1.3299999999999998);
+    tl.to("#fire-cursor", { scale: 1, duration: 0.12, ease: "power2.out" }, 1.4);
+    tl.to("#fire-cursor", { opacity: 0, duration: 0.2, ease: "power3.in" }, 1.65);
+    tl.to("#fire-i0", { opacity: 0, duration: 0.09, ease: "power2.in" }, 2.6);
+    tl.to("#fire-i1", { opacity: 1, duration: 0.14, ease: "power2.out" }, 2.69);
+    tl.to("#fire-title", { opacity: 0, filter: "blur(8px)", duration: 0.22, ease: "power3.in" }, 2.15);
+    tl.to("#fire-cam", { ...{"scale": 1.3, "x": -25.4, "y": 58.1}, duration: 0.8, ease: "power2.inOut" }, 2.4);
+    tl.to("#fire-shot", { clipPath: "inset(110px 280px 360px 280px round 18px)", duration: 0.8, ease: "power2.inOut" }, 2.4);
+    tl.fromTo("#fire-cap span", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.15, stagger: 0.07, ease: "power4.out" }, 2.85);
+    tl.to(["#fire-shot", "#fire-cap"], { opacity: 0, filter: "blur(8px)", duration: 0.22, ease: "power3.in" }, 4.56);
+    window.__timelines["fire"] = tl;
+  </script>
+</template>

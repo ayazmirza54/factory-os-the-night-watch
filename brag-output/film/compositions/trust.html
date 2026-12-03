@@ -1,0 +1,27 @@
+<template>
+  <style>
+    #trust-root { position: absolute; inset: 0; background: #ffffff; overflow: hidden; font-family: Geist; color: #0b0b0c; }
+    #trust-k { position: absolute; left: 150px; top: 150px; font: 700 120px/1 Geist; letter-spacing: -0.045em; }
+    #trust-root span { display: inline-block; }
+    #trust-lines { position: absolute; left: 150px; top: 380px; }
+    #trust-root .ln { font: 600 64px/1.2 Geist; letter-spacing: -0.03em; margin-bottom: 44px; }
+    #trust-root .ln b { display: inline-block; width: 92px; font: 500 48px GeistMono; color: #71717a; }
+    #trust-chips { position: absolute; left: 150px; top: 380px; width: 1620px; display: flex; flex-wrap: wrap; gap: 22px; }
+    #trust-chips i { font: 500 52px Geist; font-style: normal; letter-spacing: -0.02em; padding: 18px 32px; border-radius: 22px;
+      background: #17171a; border: 1px solid rgba(255,255,255,.1); }
+  </style>
+  <div id="trust-root" data-composition-id="trust" data-width="1920" data-height="1080">
+    <div id="trust-k" class="clip" data-start="0" data-duration="7.2"><span>Why</span> <span>you</span> <span>can</span> <span>trust</span> <span>it.</span></div>
+    <div id="trust-lines" class="clip" data-start="0" data-duration="7.2"><div class="ln" id="trust-l0"><b>1</b><span>Evidence</span> <span>is</span> <span>quoted</span> <span>word</span> <span>for</span> <span>word.</span></div><div class="ln" id="trust-l1"><b>2</b><span>A</span> <span>deterministic</span> <span>gate</span> <span>sets</span> <span>the</span> <span>risk.</span></div><div class="ln" id="trust-l2"><b>3</b><span>Approvals</span> <span>need</span> <span>your</span> <span>own</span> <span>words.</span></div></div>
+    
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#trust-k span", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.15, stagger: 0.07, ease: "power4.out" }, 0.08);
+    tl.fromTo("#trust-l0", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.2, ease: "power4.out" }, 0.9);
+    tl.fromTo("#trust-l1", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.2, ease: "power4.out" }, 2.1);
+    tl.fromTo("#trust-l2", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.2, ease: "power4.out" }, 3.3);
+    tl.to("#trust-root > .clip", { opacity: 0, filter: "blur(8px)", duration: 0.22, ease: "power3.in" }, 6.96);
+    window.__timelines["trust"] = tl;
+  </script>
+</template>

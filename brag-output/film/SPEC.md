@@ -3,7 +3,7 @@
 GOAL:    a stranger understands in one viewing: Night Watch reads failures for you, asks before it acts, and you can run
          the whole factory by voice; they want to try it at factory-os-night-watch.vercel.app
 OUTPUT:  HyperFrames, 1920 x 1080, 30 fps, YouTube landscape
-TIME:    45.6 s x 30 = 1368 frames. 100 BPM = 18 frames per beat, 72 per bar, 19 bars. Every scene boundary on a bar.
+TIME:    50.4 s x 30 = 1512 frames. 100 BPM = 18 frames per beat, 72 per bar, 21 bars. Every scene boundary on a bar.
 LOOK:    worlds:
            night  #0c0c0e, warm moon light = radial #ffb21a at 9% opacity behind the hero only (the brand tile's own light)
            paper  #ffffff, ink #0b0b0c
@@ -33,10 +33,13 @@ SHOTS:   f0-143    HOOK     "03:07" 220px on night + "CDR_DAILY_LOAD failed." th
          f792-1007 PROOF 3  cursor clicks Autopilot Start (real hero) -> zoom through the button into the
                             voice world; wave reacts; captions "What needs me?" -> answer chip ->
                             "Approve it. Confirm approve." -> "Done by voice."  Title "Or just say it."| click, whoosh
-         f1008-1151 PROOF 4 real FactoryChat: the error pasted -> triage card + suggested fix;
+         f1008-1151 PROOF 4 night: "Show me NW-0003." -> the real Control Room; Autopilot runs the page's WebMCP
+                            highlight tool, the card's amber outline lands; "It sees your screen." + tool chip;
+                            card settles in a window: "Every page is a toolbox." + the real tool names      | whoosh, click, plucks
+         f1152-1295 PROOF 5 real FactoryChat: the error pasted -> triage card + suggested fix;
                             "Real incidents too."                                                     | pop
-         f1152-1223 CLAIM   paper: "Run the whole factory" + "by voice." (spectrum)                   | riser
-         f1224-1367 END     night: the mark builds (moon, then pixels column by column), wordmark
+         f1296-1367 CLAIM   paper: "Run the whole factory" + "by voice." (spectrum)                   | riser
+         f1368-1511 END     night: the mark builds (moon, then pixels column by column), wordmark
                             "Night Watch" + "FACTORY OS", URL, credits; hold 2.5 s                    | impact, fade
 BANNED:  dark void with small floating cards; glow orbs, particles, lens flares; purple/blue mesh gradients, glass
          cards; cream paper + serif; three cards in a row; KPI grids; a title over a dimmed screenshot; the logo docked

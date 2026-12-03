@@ -1,0 +1,31 @@
+<template>
+  <style>
+    #hindi-root { position: absolute; inset: 0; background: #0a0a0a; overflow: hidden; font-family: Geist; color: #f4f4f5; }
+    #hindi-shot { position: absolute; inset: 0; clip-path: inset(272px 0px 0px 0px round 0px); }
+    #hindi-cam { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; transform-origin: 0 0; }
+    #hindi-cam img { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+    #hindi-title { position: absolute; left: 150px; top: 120px; font: 700 104px/1 Geist; letter-spacing: -0.045em; }
+    #hindi-root .cap { position: absolute; left: 150px; top: 772px; font: 700 92px/1.05 Geist; letter-spacing: -0.045em; }
+    #hindi-root span { display: inline-block; }
+    #hindi-root .sp { background: linear-gradient(90deg, #ff7a1a, #ff4fa3 30%, #b65cff 55%, #5b8cff 80%, #2fd6ff);
+      -webkit-background-clip: text; background-clip: text; color: transparent; padding-bottom: 6px; }
+    #hindi-root .chip { position: absolute; right: 150px; top: 138px; font: 500 34px GeistMono; color: #ffb21a; padding: 14px 24px;
+      border-radius: 16px; background: rgba(255,178,26,.12); border: 1px solid rgba(255,178,26,.45); }
+    #hindi-cursor { position: absolute; left: 0; top: 0; width: 46px; height: 66px; transform-origin: 0 0; filter: drop-shadow(0 6px 14px rgba(0,0,0,.45)); }
+  </style>
+  <div id="hindi-root" data-composition-id="hindi" data-width="1920" data-height="1080" data-motion-blur="on">
+    <div id="hindi-shot" class="clip" data-start="0" data-duration="4.8" data-layout-allow-overflow>
+      <div id="hindi-cam"><img id="hindi-i0" src="assets/ui/control-hindi.png" alt="" /></div>
+    </div>
+    <div id="hindi-title" class="clip" data-start="0" data-duration="4.8"><span>In</span> <span>English</span> <span>or</span> <span>Hindi.</span></div>
+    
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    gsap.set("#hindi-cam", {"scale": 1.5, "x": -177.0, "y": 207.2});
+    tl.fromTo("#hindi-title span", { opacity: 0, filter: "blur(8px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.15, stagger: 0.07, ease: "power4.out" }, 0.08);
+    tl.to("#hindi-cam", { ...{"scale": 1.62, "x": -12.0, "y": 170.6}, duration: 0.8, ease: "power2.inOut" }, 1.2);
+    tl.to(["#hindi-shot", "#hindi-title"], { opacity: 0, filter: "blur(8px)", duration: 0.22, ease: "power3.in" }, 4.56);
+    window.__timelines["hindi"] = tl;
+  </script>
+</template>

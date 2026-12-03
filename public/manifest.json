@@ -1,7 +1,7 @@
 {
   "name": "Night Watch \u00b7 Factory OS",
   "short_name": "Night Watch",
-  "start_url": "/",
+  "start_url": "/control",
   "display": "standalone",
   "background_color": "#0c0c0e",
   "theme_color": "#0c0c0e",
