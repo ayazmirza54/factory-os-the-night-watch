@@ -50,5 +50,5 @@ export function Snow() {
     return () => window.removeEventListener(EVENT, sync);
   }, []);
   if (!on) return null;
-  return <Particles className="pointer-events-none fixed inset-0 -z-10" quantity={140} size={0.9} staticity={80} ease={80} vy={0.35} vx={-0.08} color="#dbeafe" />;
+  return <Particles className="pointer-events-none fixed inset-0 -z-10" quantity={160} size={1.3} staticity={80} ease={80} vy={1} vx={-0.2} color="#e0f2fe" />;
 }
